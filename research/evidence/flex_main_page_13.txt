@@ -1,0 +1,59 @@
+droplet in this image is misshaped by the needle retraction but          3.0      Data Analysis
+assumes the expected spherical shape within approximately 1 s.
+Figure 4(c) shows the views from all three cameras during                   The three camera views are the primary data for the FLEX
+ignition.                                                                experiments. The backlit HiBMs view of the droplet provides
+   Given the large size of the CIR chamber and the need to               the droplet size and droplet dynamics as a function of time. This
+minimize resource utilization, the chamber atmosphere was                camera operated at full resolution (1024 by 1024 pixels) and
+frequently reused. The ambient atmosphere in this report was             30 fps for all but the first few tests documented in this report.
+that computed from the downlink from the pressure and tem-               The images provided to the FLEX team are 12-bit grayscale
+perature data during the FOMA operations and corrected for the           images scaled to 16-bit images. The droplet appears as a dark
+fuel vaporized, oxygen consumed, and carbon dioxide and                  object on a light background. The images from this view also
+water vapor produced during test-point operations.                       allow the determination of the soot volume fraction surrounding
+                                                                         the droplet for tests that produce soot. Those data are not
+                                                                         detailed in this report, but will be available elsewhere (e.g., Suh
+2.4      Experiment Data Downlink and Format
+                                                                         et al., 2011).
+   The CIR diagnostics systems can store the camera data for                The LLUV view provides the flame chemiluminescence from
+several on-orbit tests. The exact number depends on the length           OH• as a function of time. The viewing window for the LLUV
+of recording, the recording format (binned versus unbinned on            camera became dirty or smudged early in the FLEX testing. For
+the cameras), and other factors. Typically after one or two test-        the majority of tests in this report, this contamination showed
+point days, there is a dedicated time to transfer the data between       up as asymmetries in the LLUV view. This coupled with the
+CIR computers and then downlink the image data from the ISS              very dim flames added to the uncertainty in the flame meas-
+to ground computers at the NASA Johnson Space Center. From               urements. The flame sizes documented in this report are the
+Johnson, the data are eventually transferred to the servers at the       dimensions of the flame directly from the TIFF images. No
+TSC at Glenn. This process typically takes approximately 24 hr           effort was made to perform the deconvolution to determine the
+for three to six test points. The data from the CIR cameras is           peak radial location of OH• chemiluminescence (e.g., Marchese
+compressed, and once at the TSC, the CIR staff decompresses              et al., 1996) because of the asymmetrical noisy images that
+and transfers the raw data to the science team.                          resulted from the smudged window.
+   The data transferred to the FLEX science team for analysis               The color camera provided a direct view of the combustion
+consist of a number of text files that contain the following             process. This view provided the size and dynamics of the visual
+information:                                                             flame as a function of time. The following subsections provide
+                                                                         detailed descriptions of the analysis of each view.
+  (1)   HiBMs camera settings
+  (2)   LLUV camera settings
+  (3)   MDCA color camera settings (two files)                           3.1      HiBMS Image Analysis
+  (4)   CIR chamber and pressure data
+                                                                         3.1.1    Procedure
+  (5)   Radiometer data
+  (6)   CIR facility settings                                              The images were analyzed in a semiautomatic manner by
+  (7)   MDCA settings                                                    using the commercially available image-processing packages,
+  (8)   Test comments for any anomalies encountered (e.g.,               Image J (National Institutes of Health, 2011) or Igor Pro
+        missing data) during the acquisition, transfer, and              (http://www.wavemetrics.com). Analysis of the HiBMs images
+        downlink process                                                 proceeded as follows:
+
+   In addition, there are text files for each camera that include           (1) Determine which frames to analyze. The droplets were
+the image number, the image name, and the time of acquisition            typically deployed with some residual velocity. In addition,
+for each camera image. Each frame from the HiBMs and LLUV                g-jitter caused the droplet to drift. In a significant number of
+cameras is stored as a 12-bit tagged-image file format (TIFF)            tests, the droplet drifted out of the HiBMs FOV (and sometimes
+image, and each frame from the color camera is stored as a               back into the FOV) before recording stops. This stage involved
+bitmap (BMP) image.                                                      identifying the frames where the droplet was within the FOV.
+   This represents a large amount of data, much of it                       (2) Crop the image to limit the region to analyze.
+unnecessary for scientific analysis of the FLEX data. For this              (3) Despeckle the image to reduce noise.
+report, the FLEX science team extracted a small subset of the               (4) Adjust the contrast and set the segmentation value.
+total downlinked data—only that which was important for                  This is the value that set the threshold between the background
+scientific analysis.                                                     and the object (droplet). It varied from test to test because the
+
+
+
+
+NASA/TP—2015-216046                                                  7

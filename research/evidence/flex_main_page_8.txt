@@ -1,0 +1,59 @@
+Cleveland, Ohio. During periodically scheduled experiment                descriptions of the problem, thereby enhancing understanding
+intervals, about 4 to 10 droplets are burned in this remote              of experimental results, which becomes much more difficult,
+operation, with use made mainly of the color camera to guide             uncertain, and inaccurate in multidimensional situations.
+the procedure, which involves a number of manual steps.                  Natural convection, however, destroys the spherical symmetry
+   In addressing the experimental procedures and data analysis,          of combustion in normal gravity, as was quite evident in the
+this report details the methods, data downlink, and format, and          earliest experiments of Hall and Diederichsen (1953) and
+it provides error estimates. The results include histories of            Goldsmith (1956). Kumagai and Isoda (1956) were the first to
+droplet diameters obtained from the backlit camera and                   realize that microgravity experiments afforded the opportunity
+histories of flame diameters obtained from both the hydroxyl-            to achieve spherical symmetry—a fact that NASA has taken
+filter camera and the color camera. Both flame diameter                  advantage of in fundamental combustion investigations for a
+measurements are of the outer edge of the flame, and the                 number of years (Williams, 1981; Dietrich et al., 1996;
+diameters in the color-camera images are the smaller of the two,         Nayagam et al., 1998).
+approximately three-fourths of the LLUV results. Average                    The Flame Extinguishment Experiment (FLEX) is a droplet
+burning-rate constants for each burn also are reported, as are           combustion experiment performed on the International Space
+extinction diameters, for the cases where the flame extinguished         Station (ISS). FLEX is the first experiment in the multipurpose
+at a finite droplet size. Both radiative and diffusive extinctions       facility developed at the NASA Glenn Research Center—the
+occurred during the testing.                                             Combustion Integrated Rack (CIR). The CIR provides the
+   The fuels studied in these experiments were methanol and              combustion chamber, most of the diagnostics, the gas-
+n-heptane. The droplets had initial diameters between 2 and              mixing system, and the primary interface between the ISS and
+5 mm, and they were burned in oxidizing atmospheres at ambient           the ground controllers at Glenn. The Multi-User Droplet
+temperature and various pressures between 0.70 and 3.05 atm,             Combustion Apparatus (MDCA) is the hardware that deploys
+over ranges of dilution of oxygen with nitrogen, with carbon             and ignites the liquid fuel droplets and provides some of the
+dioxide, and with mixtures thereof. Most of the tests were               diagnostics. The MDCA is located in the CIR combustion
+conducted at pressures between 0.7 and 1 atm, and many of the            chamber, but it communicates through the CIR to ground
+tests were in air. A principle objective was to determine the            controllers at Glenn.
+limiting oxygen index (LOI), the oxygen percentage below which              The purpose of this report is to detail and permanently
+combustion would not occur. This objective reflected the FLEX            archive the results of a subset of the FLEX experiments, namely
+focus on investigating fire safety in spacecraft. Observed LOI           those occurring between March 2009 and the end of December
+values for these fuels appear to be slightly lower than initially        2011. It is not intended to interpret the data from those experi-
+expected. Besides documenting both radiative extinction at               ments or to draw any scientific conclusions; that will occur
+higher dilutions and diffusive extinctions at lower dilutions for        through future NASA reports and peer-reviewed journal articles
+both fuels, the results exhibited disruptive extinctions and             that reference this report. The next section provides a brief
+provided information pertinent to soot production for heptane.           description of the experimental hardware and test procedures.
+The continuing experiments are providing additional data for             This is followed by a section that provides details of the data
+these two fuels, as well as droplet-combustion data for other            analysis. The last two sections provide details of the
+fuels, and NASA intends to catalog these data in similar reports.        experimental results.
+
+                                                                         2.0      Experiment Setup
+1.0      Introduction
+                                                                           The FLEX experiments are conducted on the ISS in the
+   The spherically symmetrical combustion of a liquid fuel               combustion chamber of the CIR facility—a multipurpose
+droplet in a quiescent ambient gaseous oxidizing atmosphere              facility dedicated to combustion experiments. The CIR, a large
+is a classical problem in combustion research, having been               rack-level experiment in the Destiny module, was developed at
+addressed first more than 50 years ago by Godsave (1952),                Glenn. The FLEX experiments were the first experiments to be
+Hall and Diederichsen (1953), and Spalding (1952, 1953).                 conducted in the CIR.
+Numerous reviews of the subject are now available in the
+literature, among them those of Wise and Agoston (1958),
+                                                                         2.1      Experimental Hardware
+Williams (1973), Faeth (1977), Law (1982), Sirignano (1983),
+and Choi and Dryer (2001). An advantage of spherical sym-                  The CIR facility (Fig. 1), described in detail elsewhere (Banu,
+metry is that only one spatial dimension enters the description          2008), consists of a 90-liter combustion chamber that can
+of the combustion process, so that one-dimensional (spherically          operate at pressures of approximately 0 to 9 atm. Although the
+symmetrical) time-dependent conservation equations apply.                chamber can operate at a working pressure of 9 atm, the
+This greatly facilitates both computational and theoretical              maximum pressure for a given experiment is frequently much
+
+
+
+
+NASA/TP—2015-216046                                                  2

@@ -1,0 +1,54 @@
+test-point operations, the crew removed the alignment guides to             the science team). The needles were together at this point,
+the Passive Rack Isolation System (PaRIS). PaRIS isolated the               and the dispensed fuel bridged the small gap between the
+CIR from the lower level, higher frequency vibrations or g-jitter           needles.
+of the ISS to provide a cleaner gravitational environment for                    (b) Stretch the fuel droplet. The MDCA operator
+the FLEX experiments. The CIR rack had accelerometer heads                  slowly moved the needles apart to a distance slightly smaller
+to monitor the gravitational (g) and vibrational environment                than that where the fuel would spontaneously pull off. This
+during testing. For all of the experiments in this report, the              distance was a function of the fuel type and fuel volume and
+g-environment was low enough that buoyant flow could be                     was performed manually according to the judgment of the
+considered to be negligible; however, g-jitter was evident when             MDCA operator.
+the droplet began to move in a particular direction and potentially              (c) Burn the droplet. The MDCA computer could per-
+out of the camera FOV (particularly with the HiBMs).                        form steps (1) to (5)(b) in a preprogrammed manner. Early
+   Once the fuel reservoirs and gas bottles were in place and the           testing, however, showed that manual operation was more
+alignment guides removed, the test operations began. Personnel              efficient. Consequently, for these tests, once the droplet had
+at the Telescience Support Center (TSC) at Glenn controlled all             the appropriate stretch, the MDCA operator zoomed out the
+functions of the FLEX experiments. Test-point operations typi-              color camera, turned off the illumination from the LED (the
+cally required three operators, two controlling the functions of            backlight for the HiBMs, however, remained on), and turned
+the CIR, and one dedicated to the MDCA. In addition, for most               over control to the MDCA onboard computer. The MDCA
+tests a representative of the science team was present to help              computer then performed the following steps in a rapid
+make any necessary real-time decisions regarding the testing.               progression:
+The sequence for test-point operations follows:                                      (i) Start data recording. The CIR HiBMs and
+                                                                                 LLUV and the MDCA color camera began recording
+   (1) Activate the CIR. The CIR operators activated the rack                    images.
+and performed all housekeeping necessary for test-point                              (ii) Deploy the droplet. The needles were rapidly
+operations.                                                                      and simultaneously retracted.
+   (2) Operate the FOMA. The CIR operators operated the                              (iii) Ignite the droplet. The small hot-wire igniters
+FOMA to fill the CIR chamber to the appropriate ambient                          located nearly orthogonal to the deployment needles and
+pressure and gas composition. During these operations, the CIR                   close to the droplet (a ground-controllable distance) were
+and ground computers recorded in detail the pressure history                     turned on for a preset time and power level (a ground-
+during the fill and evacuation procedures so that the actual                     controllable voltage).
+chamber composition could be computed a posteriori.                                  (iv) Retract the igniter. The igniters were turned
+   (3) Activate the MDCA. Once the ambient environment                           off and rapidly retracted a relatively large distance from
+was set, the MDCA was activated. The MDCA console operator                       the droplet.
+at the TSC then performed all necessary housekeeping on the                          (v) Stop data recording. The CIR and MDCA
+MDCA to prepare for test-point operations. All commands to                       cameras stopped recording data after a preset time
+and from the MDCA passed through the CIR computers.                              (typically on the order of 40 s).
+   (4) Open the fuel valve and purge line. Typically, all the               (6) Conduct posttest operations. The CIR and MDCA
+fuel in the fuel lines between the reservoir and needle tip had           operators then performed a number of housekeeping operations
+evaporated. The MDCA operator then slowly dispensed fuel                  to prepare for the next test-point operations (if necessary). If
+(advances the linear stepper motor attached to the fuel syringe           another test was to be performed in the same ambient
+containing the fuel) until fuel visually appeared from the fuel           environment, the circulation fan located in the chamber was
+needle.                                                                   turned on for a brief period of time (approximately 1 min) to
+   (5) Perform the test-point operation.                                  mix the gases uniformly inside the chamber.
+        (a) Dispense the fuel droplet. The MDCA operator
+   slowly dispensed fuel to form a droplet of the appropriate               Figure 4 shows sequence (1) to (6) as recorded by the HiBMs,
+   size. In theory, the operator could just advance the stepper           LLUV, and MDCA color cameras. Figure 4(a) (HiBMs and
+   motor the theoretical amount to dispense the fuel volume for           MDCA color cameras only) shows the droplet stretched
+   a given droplet size. In practice, however, the MDCA                   between the fuel needles just before the automated sequence
+   operator used the stepper motor counts as a guide and                  was run. Figure 4(b) (HiBMs only) shows the droplet
+   estimated the appropriate droplet size (with consultation from         immediately after the deployment needles had retracted. The
+
+
+
+
+NASA/TP—2015-216046                                                   5

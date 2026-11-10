@@ -1,0 +1,61 @@
+background intensity varied between tests. The value was set              emission. The damage to the CIR window, coupled with
+manually to optimally distinguish between the droplet and                 the very dim images, precluded the deconvolution of the LLUV
+background for the entire test. Detailed analysis of a single test        images (e.g., Marchese et al., 1996) to get the radial distribu-
+showed that within reasonable limits the threshold value had              tion of the OH• chemiluminescence. The flame dimension
+little impact on the droplet size and, thus, was not a major              detailed in this report represents the outer edge of the OH•
+source of error.                                                          chemiluminescence.
+   (5) Fill holes and manually remove stray objects. If there                The image sequences were analyzed in a semiautomatic
+was a bright spot in the middle of the droplet, this step made            manner using the commercially available image-processing
+that region the same average intensity as the surrounding                 packages, Image J (National Institutes of Health, 2011) or Igor
+droplet. This step also involved manually removing stray                  Pro (http://www.wavemetrics.com). Analysis of the LLUV
+objects that might interfere with the droplet size measurement.           images proceeded as follows.
+   (6) Measure the area, center of mass, and perimeter of
+the flame in the image. The measurement was converted to a                   (1) Determine which frames to analyze.
+flame size using the appropriate scale factor (32.5 pixels/mm)               (2) Perform a gaussian blur to reduce the noise in the
+for most of the tests herein.                                             image.
+   (7) Perform steps 2 through 6 for each image identified                   (3) Remove outliers. This process removed any pixel values
+in step 1.                                                                that were near saturation. These values were not from the flame
+                                                                          but were a result of the intensifier on the LLUV camera.
+3.1.2    Error Analysis
+                                                                             (4) Adjust the contrast, and set the threshold value. This
+   The error or uncertainty in the measurement of droplet                 was the value that set the threshold between the background and
+diameter comes from a few sources. The first is the spatial               the object (flame). The value was manually set to optimally
+resolution of the camera. The FOV for the HiBMs is 30.25 mm2.             distinguish between the flame and the background for an
+For all but the first few tests, the HiBMs operated at full frame         individual image. For some tests a constant threshold value could
+(not binned), or 1024 by 1024 pixels. Therefore, the minimum              be used for the entire test. For others the threshold value was a
+spatial resolution was ±29.5 µm.                                          function of the flame luminosity with brighter flames using a
+   There was additional uncertainty in estimating the appro-              higher threshold value. The segmentation (threshold) value was
+priate segmentation value, especially since the background gray           typically relatively low (compared with the maximum in an
+level in the HiBMs view was not spatially uniform. The FLEX               image) and, therefore, represented a very dim part of the flame or
+science team performed extensive ground testing in the func-              the very outer edge of the flame. The value is likely somewhat
+tionally identical (to the CIR HiBMs on the ISS) Ground
+                                                                          larger than a flame diameter based on the dimension of maximum
+Interface Unit (GIU) HiBMs system with precision spheres of
+                                                                          temperature or OH• chemiluminescence.
+known size. This testing provided the guidelines for setting the
+                                                                             (5) Fill holes, and manually remove stray objects. There
+appropriate threshold (segmentation) value to determine the
+                                                                          was a darker region inside the flame, and this “hole” was
+edge of the droplet.
+   Also, it was obvious that there was noise in the image that            included in the area measurement of the flame.
+could contribute to the uncertainty in droplet size. The uncer-              (6) Measure the area, center of mass, and perimeter of
+tainty as a result of these last two sources was greatly reduced          the droplet in the image. The measurement was converted to
+by measuring the projected area (as opposed to a single spatial           a droplet size using the appropriate scale factor (8.86 pixels/mm
+dimension) of the droplet. As a result, we estimated the                  for most of the tests herein).
+uncertainty in the droplet size to be ±50 µm.                                (7) Perform steps 2 through 6 for each image identified
+                                                                          in step 1.
+3.2      LLUV Image Analysis
+                                                                          3.2.2    Error Analysis
+3.2.1    Procedure                                                          The error or uncertainty in the measurement of flame
+   The flame size is much more difficult to measure than the              diameter is more difficult to determine than the droplet size
+droplet size. The flames are quite dim, and as a result, there is a       measurement. The FOV for the LLUV is 57.8 mm2. For all of
+significant amount of noise in the LLUV images. The damage                the tests in this report, the LLUV operated with 2 by 2 binning
+to the window in the CIR chamber for the LLUV camera made                 or a resolution of 512 by 512 pixels. Therefore, the minimum
+the noise worse for the tests in this report. There was also              spatial resolution was ±113 µm.
+ambiguity in the flame definition, the peak in flame tem-                   There is additional uncertainty in estimating the appropriate
+perature, the peak in OH• emission, or the outer edge of OH•              segmentation value. The value represents the outer edge of the
+
+
+
+
+NASA/TP—2015-216046                                                   8

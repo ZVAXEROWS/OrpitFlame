@@ -1,0 +1,1177 @@
+{
+  "audit_date": "2026-11-07",
+  "datasets": {
+    "69": {
+      "source_url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-69",
+      "file": "sources/psi_69_table.csv",
+      "encoding": "cp1252-compatible",
+      "sha256": "37c88ce8ae9391b7544ff630a45ce87543d04d317cdbfbed104fe7d5c27e1b96",
+      "data_rows": 274,
+      "columns": [
+        "FLEX Test #",
+        "FLEX Identifier",
+        "Test Date",
+        "Test GMT",
+        "Fuel",
+        "Ambient pressure; mmHg",
+        "O initial ambient composition; mole fraction",
+        "N initial ambient composition; mole fraction",
+        "CO initial ambient composition; mole fraction",
+        "He initial ambient composition; mole fraction",
+        "Droplet initial diameter; mm",
+        "Visible flame extinction diameter; mm",
+        "Burning rate; mm",
+        "Burn time; s",
+        "Test end"
+      ],
+      "exact_distinct_rows": 274,
+      "exact_duplicate_excess": 0,
+      "blank_counts": {
+        "FLEX Test #": 0,
+        "FLEX Identifier": 0,
+        "Test Date": 0,
+        "Test GMT": 1,
+        "Fuel": 0,
+        "Ambient pressure; mmHg": 0,
+        "O initial ambient composition; mole fraction": 0,
+        "N initial ambient composition; mole fraction": 0,
+        "CO initial ambient composition; mole fraction": 0,
+        "He initial ambient composition; mole fraction": 0,
+        "Droplet initial diameter; mm": 6,
+        "Visible flame extinction diameter; mm": 49,
+        "Burning rate; mm": 16,
+        "Burn time; s": 6,
+        "Test end": 0
+      },
+      "nonnumeric_nonblank_tokens": {
+        "Ambient pressure; mmHg": [],
+        "O initial ambient composition; mole fraction": [],
+        "N initial ambient composition; mole fraction": [],
+        "CO initial ambient composition; mole fraction": [],
+        "He initial ambient composition; mole fraction": [],
+        "Droplet initial diameter; mm": [
+          "\u2013"
+        ],
+        "Visible flame extinction diameter; mm": [
+          "\u2013"
+        ],
+        "Burning rate; mm": []
+      },
+      "verification": "verified_file_contents; scientific_mapping_requires_review"
+    },
+    "26": {
+      "source_url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-26",
+      "file": "sources/psi_26_table.csv",
+      "encoding": "utf-8-sig",
+      "sha256": "ccfc3c54d948b64a1c5d2596a63c7c8019e51df0c91a1d62f039f48fa28c300f",
+      "data_rows": 122,
+      "columns": [
+        "Date",
+        "GMT",
+        "As Run Test #",
+        "Test #",
+        "Sample #",
+        "Fuel Sample Material"
+      ],
+      "exact_distinct_rows": 122,
+      "exact_duplicate_excess": 0,
+      "blank_counts": {
+        "Date": 0,
+        "GMT": 0,
+        "As Run Test #": 1,
+        "Test #": 1,
+        "Sample #": 1,
+        "Fuel Sample Material": 0
+      },
+      "nonnumeric_nonblank_tokens": {},
+      "verification": "verified_file_contents; scientific_mapping_requires_review"
+    },
+    "25": {
+      "source_url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-25",
+      "file": "sources/psi_25_table.csv",
+      "encoding": "utf-8-sig",
+      "sha256": "71e792bf6b5fb5ea620c5dd70fbbac05515992e12aefcf5dff47312caa48c042",
+      "data_rows": 129,
+      "columns": [
+        "PI",
+        "Test #",
+        "Date",
+        "GMT",
+        "Sample #",
+        "Fuel Sample Material",
+        "Flow restrictor",
+        "Fan display",
+        "Air display",
+        "Radiometer gain   (1000   250   50   10)",
+        "Total Frames Shot",
+        "Calibrated  initial O2 % by vol ",
+        "Calibrated final O2 % by vol",
+        "Initial CO2 % by vol",
+        "Final CO2 % by vol",
+        "Initial CO (ppm)",
+        "Final CO (ppm)"
+      ],
+      "exact_distinct_rows": 129,
+      "exact_duplicate_excess": 0,
+      "blank_counts": {
+        "PI": 0,
+        "Test #": 0,
+        "Date": 0,
+        "GMT": 0,
+        "Sample #": 0,
+        "Fuel Sample Material": 0,
+        "Flow restrictor": 0,
+        "Fan display": 13,
+        "Air display": 4,
+        "Radiometer gain   (1000   250   50   10)": 0,
+        "Total Frames Shot": 0,
+        "Calibrated  initial O2 % by vol ": 0,
+        "Calibrated final O2 % by vol": 0,
+        "Initial CO2 % by vol": 0,
+        "Final CO2 % by vol": 1,
+        "Initial CO (ppm)": 0,
+        "Final CO (ppm)": 1
+      },
+      "nonnumeric_nonblank_tokens": {
+        "Calibrated  initial O2 % by vol ": [],
+        "Calibrated final O2 % by vol": [
+          "none"
+        ],
+        "Initial CO2 % by vol": [
+          "none"
+        ],
+        "Final CO2 % by vol": [
+          "none"
+        ],
+        "Initial CO (ppm)": [
+          "OR",
+          "none"
+        ],
+        "Final CO (ppm)": [
+          ">500",
+          "OR",
+          "none",
+          "over"
+        ]
+      },
+      "verification": "verified_file_contents; scientific_mapping_requires_review"
+    },
+    "107": {
+      "source_url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "file": "sources/psi_107_table.csv",
+      "encoding": "utf-8-sig",
+      "sha256": "fb0d7e60cf5367afb429089e9901d27288f78038efd26c8de1db4fbe04117136",
+      "data_rows": 469,
+      "columns": [
+        "GMT date",
+        "GMT ignition",
+        "GMT  Flame Off ",
+        "Fuel",
+        "Nozzle (mm)",
+        "Fuel Rate (sccm)",
+        "Fuel Rate (mg/s)",
+        "HC Fuel Rate (mg/s)",
+        "Air Rate (cm/s)"
+      ],
+      "exact_distinct_rows": 435,
+      "exact_duplicate_excess": 34,
+      "blank_counts": {
+        "GMT date": 0,
+        "GMT ignition": 0,
+        "GMT  Flame Off ": 11,
+        "Fuel": 0,
+        "Nozzle (mm)": 0,
+        "Fuel Rate (sccm)": 12,
+        "Fuel Rate (mg/s)": 12,
+        "HC Fuel Rate (mg/s)": 0,
+        "Air Rate (cm/s)": 25
+      },
+      "nonnumeric_nonblank_tokens": {
+        "Fuel Rate (sccm)": [],
+        "Fuel Rate (mg/s)": [],
+        "HC Fuel Rate (mg/s)": [],
+        "Air Rate (cm/s)": []
+      },
+      "verification": "verified_file_contents; scientific_mapping_requires_review"
+    },
+    "flex_report": {
+      "table_ix_rows_detected": 276,
+      "largest_table_test_number": 280,
+      "absent_ids_within_1_to_280": [
+        156,
+        205,
+        213,
+        228
+      ],
+      "abstract_test_count": 284,
+      "duplicate_cir_identifiers": {
+        "193F001": [
+          "FLEX-070",
+          "FLEX-073"
+        ]
+      },
+      "psi_identifiers_missing_from_report": [],
+      "report_identifiers_absent_from_psi": [
+        "H01H103",
+        "N03H201"
+      ],
+      "unique_payload_matches": 274,
+      "unmatched_payloads": [],
+      "renumbered_payloads": [
+        {
+          "csv_record_index": 156,
+          "psi_test_number": "156",
+          "cir_identifier": "C03H401",
+          "report_tests": [
+            "FLEX-157"
+          ]
+        },
+        {
+          "csv_record_index": 157,
+          "psi_test_number": "157",
+          "cir_identifier": "C05M101",
+          "report_tests": [
+            "FLEX-158"
+          ]
+        },
+        {
+          "csv_record_index": 158,
+          "psi_test_number": "158",
+          "cir_identifier": "C05M201",
+          "report_tests": [
+            "FLEX-159"
+          ]
+        },
+        {
+          "csv_record_index": 159,
+          "psi_test_number": "159",
+          "cir_identifier": "C05M301",
+          "report_tests": [
+            "FLEX-160"
+          ]
+        },
+        {
+          "csv_record_index": 160,
+          "psi_test_number": "160",
+          "cir_identifier": "C05M401",
+          "report_tests": [
+            "FLEX-161"
+          ]
+        },
+        {
+          "csv_record_index": 161,
+          "psi_test_number": "161",
+          "cir_identifier": "C06M101",
+          "report_tests": [
+            "FLEX-162"
+          ]
+        },
+        {
+          "csv_record_index": 162,
+          "psi_test_number": "162",
+          "cir_identifier": "C06M201",
+          "report_tests": [
+            "FLEX-163"
+          ]
+        },
+        {
+          "csv_record_index": 163,
+          "psi_test_number": "163",
+          "cir_identifier": "C06M301",
+          "report_tests": [
+            "FLEX-164"
+          ]
+        },
+        {
+          "csv_record_index": 164,
+          "psi_test_number": "164",
+          "cir_identifier": "C06M401",
+          "report_tests": [
+            "FLEX-165"
+          ]
+        },
+        {
+          "csv_record_index": 165,
+          "psi_test_number": "165",
+          "cir_identifier": "C03H302",
+          "report_tests": [
+            "FLEX-166"
+          ]
+        },
+        {
+          "csv_record_index": 166,
+          "psi_test_number": "166",
+          "cir_identifier": "C07M101",
+          "report_tests": [
+            "FLEX-167"
+          ]
+        },
+        {
+          "csv_record_index": 167,
+          "psi_test_number": "167",
+          "cir_identifier": "C07M201",
+          "report_tests": [
+            "FLEX-168"
+          ]
+        },
+        {
+          "csv_record_index": 168,
+          "psi_test_number": "168",
+          "cir_identifier": "C15M101",
+          "report_tests": [
+            "FLEX-169"
+          ]
+        },
+        {
+          "csv_record_index": 169,
+          "psi_test_number": "169",
+          "cir_identifier": "C15M201",
+          "report_tests": [
+            "FLEX-170"
+          ]
+        },
+        {
+          "csv_record_index": 170,
+          "psi_test_number": "170",
+          "cir_identifier": "C15M301",
+          "report_tests": [
+            "FLEX-171"
+          ]
+        },
+        {
+          "csv_record_index": 171,
+          "psi_test_number": "171",
+          "cir_identifier": "C03H501",
+          "report_tests": [
+            "FLEX-172"
+          ]
+        },
+        {
+          "csv_record_index": 172,
+          "psi_test_number": "172",
+          "cir_identifier": "C03H601",
+          "report_tests": [
+            "FLEX-173"
+          ]
+        },
+        {
+          "csv_record_index": 173,
+          "psi_test_number": "173",
+          "cir_identifier": "C03H701",
+          "report_tests": [
+            "FLEX-174"
+          ]
+        },
+        {
+          "csv_record_index": 174,
+          "psi_test_number": "174",
+          "cir_identifier": "C08H502",
+          "report_tests": [
+            "FLEX-175"
+          ]
+        },
+        {
+          "csv_record_index": 175,
+          "psi_test_number": "175",
+          "cir_identifier": "C08H601",
+          "report_tests": [
+            "FLEX-176"
+          ]
+        },
+        {
+          "csv_record_index": 176,
+          "psi_test_number": "176",
+          "cir_identifier": "C08M501",
+          "report_tests": [
+            "FLEX-177"
+          ]
+        },
+        {
+          "csv_record_index": 177,
+          "psi_test_number": "177",
+          "cir_identifier": "C08M601",
+          "report_tests": [
+            "FLEX-178"
+          ]
+        },
+        {
+          "csv_record_index": 178,
+          "psi_test_number": "178",
+          "cir_identifier": "C09H501",
+          "report_tests": [
+            "FLEX-179"
+          ]
+        },
+        {
+          "csv_record_index": 179,
+          "psi_test_number": "179",
+          "cir_identifier": "C09H601",
+          "report_tests": [
+            "FLEX-180"
+          ]
+        },
+        {
+          "csv_record_index": 180,
+          "psi_test_number": "180",
+          "cir_identifier": "C02H101",
+          "report_tests": [
+            "FLEX-181"
+          ]
+        },
+        {
+          "csv_record_index": 181,
+          "psi_test_number": "181",
+          "cir_identifier": "C02H201",
+          "report_tests": [
+            "FLEX-182"
+          ]
+        },
+        {
+          "csv_record_index": 182,
+          "psi_test_number": "182",
+          "cir_identifier": "C02H202",
+          "report_tests": [
+            "FLEX-183"
+          ]
+        },
+        {
+          "csv_record_index": 183,
+          "psi_test_number": "183",
+          "cir_identifier": "C09M501",
+          "report_tests": [
+            "FLEX-184"
+          ]
+        },
+        {
+          "csv_record_index": 184,
+          "psi_test_number": "184",
+          "cir_identifier": "C09M502",
+          "report_tests": [
+            "FLEX-185"
+          ]
+        },
+        {
+          "csv_record_index": 185,
+          "psi_test_number": "185",
+          "cir_identifier": "C09M601",
+          "report_tests": [
+            "FLEX-186"
+          ]
+        },
+        {
+          "csv_record_index": 186,
+          "psi_test_number": "186",
+          "cir_identifier": "C09M701",
+          "report_tests": [
+            "FLEX-187"
+          ]
+        },
+        {
+          "csv_record_index": 187,
+          "psi_test_number": "187",
+          "cir_identifier": "C02M101",
+          "report_tests": [
+            "FLEX-188"
+          ]
+        },
+        {
+          "csv_record_index": 188,
+          "psi_test_number": "188",
+          "cir_identifier": "C02M201",
+          "report_tests": [
+            "FLEX-189"
+          ]
+        },
+        {
+          "csv_record_index": 189,
+          "psi_test_number": "189",
+          "cir_identifier": "C03M501",
+          "report_tests": [
+            "FLEX-190"
+          ]
+        },
+        {
+          "csv_record_index": 190,
+          "psi_test_number": "190",
+          "cir_identifier": "C03M601",
+          "report_tests": [
+            "FLEX-191"
+          ]
+        },
+        {
+          "csv_record_index": 191,
+          "psi_test_number": "191",
+          "cir_identifier": "C03M701",
+          "report_tests": [
+            "FLEX-192"
+          ]
+        },
+        {
+          "csv_record_index": 192,
+          "psi_test_number": "192",
+          "cir_identifier": "C04M101",
+          "report_tests": [
+            "FLEX-193"
+          ]
+        },
+        {
+          "csv_record_index": 193,
+          "psi_test_number": "193",
+          "cir_identifier": "C04M201",
+          "report_tests": [
+            "FLEX-194"
+          ]
+        },
+        {
+          "csv_record_index": 194,
+          "psi_test_number": "194",
+          "cir_identifier": "C04H101",
+          "report_tests": [
+            "FLEX-195"
+          ]
+        },
+        {
+          "csv_record_index": 195,
+          "psi_test_number": "195",
+          "cir_identifier": "C04H201",
+          "report_tests": [
+            "FLEX-196"
+          ]
+        },
+        {
+          "csv_record_index": 196,
+          "psi_test_number": "196",
+          "cir_identifier": "C01H501",
+          "report_tests": [
+            "FLEX-197"
+          ]
+        },
+        {
+          "csv_record_index": 197,
+          "psi_test_number": "197",
+          "cir_identifier": "C01H601",
+          "report_tests": [
+            "FLEX-198"
+          ]
+        },
+        {
+          "csv_record_index": 198,
+          "psi_test_number": "198",
+          "cir_identifier": "C01H701",
+          "report_tests": [
+            "FLEX-199"
+          ]
+        },
+        {
+          "csv_record_index": 199,
+          "psi_test_number": "199",
+          "cir_identifier": "C01M501",
+          "report_tests": [
+            "FLEX-200"
+          ]
+        },
+        {
+          "csv_record_index": 200,
+          "psi_test_number": "200",
+          "cir_identifier": "C01M602",
+          "report_tests": [
+            "FLEX-201"
+          ]
+        },
+        {
+          "csv_record_index": 201,
+          "psi_test_number": "201",
+          "cir_identifier": "C01M603",
+          "report_tests": [
+            "FLEX-202"
+          ]
+        },
+        {
+          "csv_record_index": 202,
+          "psi_test_number": "202",
+          "cir_identifier": "N01M101",
+          "report_tests": [
+            "FLEX-203"
+          ]
+        },
+        {
+          "csv_record_index": 203,
+          "psi_test_number": "203",
+          "cir_identifier": "N01M201",
+          "report_tests": [
+            "FLEX-204"
+          ]
+        },
+        {
+          "csv_record_index": 204,
+          "psi_test_number": "204",
+          "cir_identifier": "N01H101",
+          "report_tests": [
+            "FLEX-206"
+          ]
+        },
+        {
+          "csv_record_index": 205,
+          "psi_test_number": "205",
+          "cir_identifier": "N01H102",
+          "report_tests": [
+            "FLEX-207"
+          ]
+        },
+        {
+          "csv_record_index": 206,
+          "psi_test_number": "206",
+          "cir_identifier": "N01H201",
+          "report_tests": [
+            "FLEX-208"
+          ]
+        },
+        {
+          "csv_record_index": 207,
+          "psi_test_number": "207",
+          "cir_identifier": "N01H202",
+          "report_tests": [
+            "FLEX-209"
+          ]
+        },
+        {
+          "csv_record_index": 208,
+          "psi_test_number": "208",
+          "cir_identifier": "N01H301",
+          "report_tests": [
+            "FLEX-210"
+          ]
+        },
+        {
+          "csv_record_index": 209,
+          "psi_test_number": "209",
+          "cir_identifier": "N02H101",
+          "report_tests": [
+            "FLEX-211"
+          ]
+        },
+        {
+          "csv_record_index": 210,
+          "psi_test_number": "210",
+          "cir_identifier": "N02H201",
+          "report_tests": [
+            "FLEX-212"
+          ]
+        },
+        {
+          "csv_record_index": 211,
+          "psi_test_number": "211",
+          "cir_identifier": "N02H203",
+          "report_tests": [
+            "FLEX-214"
+          ]
+        },
+        {
+          "csv_record_index": 212,
+          "psi_test_number": "212",
+          "cir_identifier": "N03H101",
+          "report_tests": [
+            "FLEX-215"
+          ]
+        },
+        {
+          "csv_record_index": 213,
+          "psi_test_number": "213",
+          "cir_identifier": "N04H101",
+          "report_tests": [
+            "FLEX-217"
+          ]
+        },
+        {
+          "csv_record_index": 214,
+          "psi_test_number": "214",
+          "cir_identifier": "N04H201",
+          "report_tests": [
+            "FLEX-218"
+          ]
+        },
+        {
+          "csv_record_index": 215,
+          "psi_test_number": "215",
+          "cir_identifier": "N04M101",
+          "report_tests": [
+            "FLEX-219"
+          ]
+        },
+        {
+          "csv_record_index": 216,
+          "psi_test_number": "216",
+          "cir_identifier": "N04M201",
+          "report_tests": [
+            "FLEX-220"
+          ]
+        },
+        {
+          "csv_record_index": 217,
+          "psi_test_number": "217",
+          "cir_identifier": "N05M101",
+          "report_tests": [
+            "FLEX-221"
+          ]
+        },
+        {
+          "csv_record_index": 218,
+          "psi_test_number": "218",
+          "cir_identifier": "N05M201",
+          "report_tests": [
+            "FLEX-222"
+          ]
+        },
+        {
+          "csv_record_index": 219,
+          "psi_test_number": "219",
+          "cir_identifier": "N06M101",
+          "report_tests": [
+            "FLEX-223"
+          ]
+        },
+        {
+          "csv_record_index": 220,
+          "psi_test_number": "220",
+          "cir_identifier": "N06M201",
+          "report_tests": [
+            "FLEX-224"
+          ]
+        },
+        {
+          "csv_record_index": 221,
+          "psi_test_number": "221",
+          "cir_identifier": "N06M202",
+          "report_tests": [
+            "FLEX-225"
+          ]
+        },
+        {
+          "csv_record_index": 222,
+          "psi_test_number": "222",
+          "cir_identifier": "H01M102",
+          "report_tests": [
+            "FLEX-226"
+          ]
+        },
+        {
+          "csv_record_index": 223,
+          "psi_test_number": "223",
+          "cir_identifier": "H01M104",
+          "report_tests": [
+            "FLEX-227"
+          ]
+        },
+        {
+          "csv_record_index": 224,
+          "psi_test_number": "224",
+          "cir_identifier": "H01H102",
+          "report_tests": [
+            "FLEX-229"
+          ]
+        },
+        {
+          "csv_record_index": 225,
+          "psi_test_number": "225",
+          "cir_identifier": "H02M101",
+          "report_tests": [
+            "FLEX-231"
+          ]
+        },
+        {
+          "csv_record_index": 226,
+          "psi_test_number": "226",
+          "cir_identifier": "H03M101",
+          "report_tests": [
+            "FLEX-232"
+          ]
+        },
+        {
+          "csv_record_index": 227,
+          "psi_test_number": "227",
+          "cir_identifier": "H03M201",
+          "report_tests": [
+            "FLEX-233"
+          ]
+        },
+        {
+          "csv_record_index": 228,
+          "psi_test_number": "228",
+          "cir_identifier": "N01H401",
+          "report_tests": [
+            "FLEX-234"
+          ]
+        },
+        {
+          "csv_record_index": 229,
+          "psi_test_number": "229",
+          "cir_identifier": "N01H502",
+          "report_tests": [
+            "FLEX-235"
+          ]
+        },
+        {
+          "csv_record_index": 230,
+          "psi_test_number": "230",
+          "cir_identifier": "N01H601",
+          "report_tests": [
+            "FLEX-236"
+          ]
+        },
+        {
+          "csv_record_index": 231,
+          "psi_test_number": "231",
+          "cir_identifier": "H02H101",
+          "report_tests": [
+            "FLEX-237"
+          ]
+        },
+        {
+          "csv_record_index": 232,
+          "psi_test_number": "232",
+          "cir_identifier": "H03H101",
+          "report_tests": [
+            "FLEX-238"
+          ]
+        },
+        {
+          "csv_record_index": 233,
+          "psi_test_number": "233",
+          "cir_identifier": "H03H201",
+          "report_tests": [
+            "FLEX-239"
+          ]
+        },
+        {
+          "csv_record_index": 234,
+          "psi_test_number": "234",
+          "cir_identifier": "H03H202",
+          "report_tests": [
+            "FLEX-240"
+          ]
+        },
+        {
+          "csv_record_index": 235,
+          "psi_test_number": "235",
+          "cir_identifier": "H04H101",
+          "report_tests": [
+            "FLEX-241"
+          ]
+        },
+        {
+          "csv_record_index": 236,
+          "psi_test_number": "236",
+          "cir_identifier": "H04H201",
+          "report_tests": [
+            "FLEX-242"
+          ]
+        },
+        {
+          "csv_record_index": 237,
+          "psi_test_number": "237",
+          "cir_identifier": "H04H302",
+          "report_tests": [
+            "FLEX-243"
+          ]
+        },
+        {
+          "csv_record_index": 238,
+          "psi_test_number": "238",
+          "cir_identifier": "H04H303",
+          "report_tests": [
+            "FLEX-244"
+          ]
+        },
+        {
+          "csv_record_index": 239,
+          "psi_test_number": "239",
+          "cir_identifier": "H04M101",
+          "report_tests": [
+            "FLEX-245"
+          ]
+        },
+        {
+          "csv_record_index": 240,
+          "psi_test_number": "240",
+          "cir_identifier": "H04M202",
+          "report_tests": [
+            "FLEX-246"
+          ]
+        },
+        {
+          "csv_record_index": 241,
+          "psi_test_number": "241",
+          "cir_identifier": "H05M102",
+          "report_tests": [
+            "FLEX-247"
+          ]
+        },
+        {
+          "csv_record_index": 242,
+          "psi_test_number": "242",
+          "cir_identifier": "H05M202",
+          "report_tests": [
+            "FLEX-248"
+          ]
+        },
+        {
+          "csv_record_index": 243,
+          "psi_test_number": "243",
+          "cir_identifier": "H05H103",
+          "report_tests": [
+            "FLEX-249"
+          ]
+        },
+        {
+          "csv_record_index": 244,
+          "psi_test_number": "244",
+          "cir_identifier": "H06M102",
+          "report_tests": [
+            "FLEX-250"
+          ]
+        },
+        {
+          "csv_record_index": 245,
+          "psi_test_number": "245",
+          "cir_identifier": "H06M201",
+          "report_tests": [
+            "FLEX-251"
+          ]
+        },
+        {
+          "csv_record_index": 246,
+          "psi_test_number": "246",
+          "cir_identifier": "H07M101",
+          "report_tests": [
+            "FLEX-252"
+          ]
+        },
+        {
+          "csv_record_index": 247,
+          "psi_test_number": "247",
+          "cir_identifier": "H07M202",
+          "report_tests": [
+            "FLEX-253"
+          ]
+        },
+        {
+          "csv_record_index": 248,
+          "psi_test_number": "248",
+          "cir_identifier": "H08M101",
+          "report_tests": [
+            "FLEX-254"
+          ]
+        },
+        {
+          "csv_record_index": 249,
+          "psi_test_number": "249",
+          "cir_identifier": "H10H101",
+          "report_tests": [
+            "FLEX-255"
+          ]
+        },
+        {
+          "csv_record_index": 250,
+          "psi_test_number": "250",
+          "cir_identifier": "H11H101",
+          "report_tests": [
+            "FLEX-256"
+          ]
+        },
+        {
+          "csv_record_index": 251,
+          "psi_test_number": "251",
+          "cir_identifier": "H10M101",
+          "report_tests": [
+            "FLEX-257"
+          ]
+        },
+        {
+          "csv_record_index": 252,
+          "psi_test_number": "252",
+          "cir_identifier": "H10M102",
+          "report_tests": [
+            "FLEX-258"
+          ]
+        },
+        {
+          "csv_record_index": 253,
+          "psi_test_number": "253",
+          "cir_identifier": "H11M101",
+          "report_tests": [
+            "FLEX-259"
+          ]
+        },
+        {
+          "csv_record_index": 254,
+          "psi_test_number": "254",
+          "cir_identifier": "H11M102",
+          "report_tests": [
+            "FLEX-260"
+          ]
+        },
+        {
+          "csv_record_index": 255,
+          "psi_test_number": "255",
+          "cir_identifier": "H12M101",
+          "report_tests": [
+            "FLEX-261"
+          ]
+        },
+        {
+          "csv_record_index": 256,
+          "psi_test_number": "256",
+          "cir_identifier": "H12M102",
+          "report_tests": [
+            "FLEX-262"
+          ]
+        },
+        {
+          "csv_record_index": 257,
+          "psi_test_number": "257",
+          "cir_identifier": "H12M201",
+          "report_tests": [
+            "FLEX-263"
+          ]
+        },
+        {
+          "csv_record_index": 258,
+          "psi_test_number": "258",
+          "cir_identifier": "H12H101",
+          "report_tests": [
+            "FLEX-264"
+          ]
+        },
+        {
+          "csv_record_index": 259,
+          "psi_test_number": "259",
+          "cir_identifier": "H12H201",
+          "report_tests": [
+            "FLEX-265"
+          ]
+        },
+        {
+          "csv_record_index": 260,
+          "psi_test_number": "260",
+          "cir_identifier": "H13H101",
+          "report_tests": [
+            "FLEX-266"
+          ]
+        },
+        {
+          "csv_record_index": 261,
+          "psi_test_number": "261",
+          "cir_identifier": "H13H201",
+          "report_tests": [
+            "FLEX-267"
+          ]
+        },
+        {
+          "csv_record_index": 262,
+          "psi_test_number": "262",
+          "cir_identifier": "H13M102",
+          "report_tests": [
+            "FLEX-268"
+          ]
+        },
+        {
+          "csv_record_index": 263,
+          "psi_test_number": "263",
+          "cir_identifier": "H13M201",
+          "report_tests": [
+            "FLEX-269"
+          ]
+        },
+        {
+          "csv_record_index": 264,
+          "psi_test_number": "264",
+          "cir_identifier": "H14M101",
+          "report_tests": [
+            "FLEX-270"
+          ]
+        },
+        {
+          "csv_record_index": 265,
+          "psi_test_number": "265",
+          "cir_identifier": "H14M201",
+          "report_tests": [
+            "FLEX-271"
+          ]
+        },
+        {
+          "csv_record_index": 266,
+          "psi_test_number": "266",
+          "cir_identifier": "H14M202",
+          "report_tests": [
+            "FLEX-272"
+          ]
+        },
+        {
+          "csv_record_index": 267,
+          "psi_test_number": "267",
+          "cir_identifier": "H14H101",
+          "report_tests": [
+            "FLEX-273"
+          ]
+        },
+        {
+          "csv_record_index": 268,
+          "psi_test_number": "268",
+          "cir_identifier": "H14H201",
+          "report_tests": [
+            "FLEX-274"
+          ]
+        },
+        {
+          "csv_record_index": 269,
+          "psi_test_number": "269",
+          "cir_identifier": "H15H101",
+          "report_tests": [
+            "FLEX-275"
+          ]
+        },
+        {
+          "csv_record_index": 270,
+          "psi_test_number": "270",
+          "cir_identifier": "H15H201",
+          "report_tests": [
+            "FLEX-276"
+          ]
+        },
+        {
+          "csv_record_index": 271,
+          "psi_test_number": "271",
+          "cir_identifier": "H15M102",
+          "report_tests": [
+            "FLEX-277"
+          ]
+        },
+        {
+          "csv_record_index": 272,
+          "psi_test_number": "272",
+          "cir_identifier": "H15M201",
+          "report_tests": [
+            "FLEX-278"
+          ]
+        },
+        {
+          "csv_record_index": 273,
+          "psi_test_number": "273",
+          "cir_identifier": "H19H101",
+          "report_tests": [
+            "FLEX-279"
+          ]
+        },
+        {
+          "csv_record_index": 274,
+          "psi_test_number": "274",
+          "cir_identifier": "H19H201",
+          "report_tests": [
+            "FLEX-280"
+          ]
+        }
+      ],
+      "note": "Table IX uses initial nominal mixture fractions; do not substitute for detailed atmosphere histories."
+    }
+  }
+}

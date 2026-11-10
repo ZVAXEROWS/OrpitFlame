@@ -1,0 +1,57 @@
+4.2      Analyzed Data                                                       The great majority of the tests were of free-floating droplets
+                                                                          (no support tether). For these tests, the droplets were rarely
+   The digital image data from the FLEX experiments yielded a             completely motionless; they had some residual velocity from
+wealth of information regarding the combustion of liquid fuel             deployment and ignition and then drifted more as a result of the
+droplets in quiescent and subbuoyant flow (achieved by                    residual acceleration of the spacecraft (g-jitter). As a result of
+translating the fiber) microgravity environments. The data                this, the droplets did drift out of the FOV of one (typically the
+archived in this report include the following:                            HiBMs) or more of the CIR cameras. For tests where the droplet
+                                                                          drifted out of the FOV of the camera, the data end abruptly (e.g.,
+  (1) Droplet size as a function of time                                  the droplet regression during the FLEX–011 test). This does not
+  (2) LLUV flame size as a function of time                               correspond to the end of the test, just to the end of the data from
+  (3) Color camera flame size as a function of time                       that particular view (note that the flame histories continue
+                                                                          during the FLEX–011 test). For a minority of tests, the droplet
+  The video records also provide qualitative information of the           drifted out of the HiBMs FOV as a result of the deployment,
+combustion process including, but not limited to,                         ignition, and/or g-jitter. However, it then actually drifted back
+                                                                          into the FOV. In this case, there is a gap in the history of that
+  (1) Droplet shape as a function of time                                 view (e.g., the droplet history for the FLEX–013 test). The
+  (2) Qualitative sooting propensity as a function of time                sharp decline in the droplet size on either side of that gap
+  (3) Flame shape and flame dynamics as a function of time                corresponds to the time when the droplet (usually) or flame
+  (4) Disruptive burning                                                  (rarely) was partially in and partially out of the FOV.
+  (5) Droplet/fiber interactions                                             For some tests, some of the CIR cameras failed to record data
+  (6) Postcombustion vaporization and vapor cloud formation               for a portion of the test, and for other tests, none of the test was
+                                                                          recorded. These show up in the plots in Appendix A as either
+   In an effort to document and archive the results from the              missing traces or gaps in the data (e.g., the FLEX–024 test, for
+FLEX experiments, all data for (1) to (6) are archived in this            which the HiBMs failed to record any data).
+report. Appendix A gives the detailed results of the                         The detailed data plots in Appendix B show two different
+experiments. The data are also available electronically as text           measurements of flame diameter, one from the LLUV camera
+files and compressed video recordings of the HiBMs and color              and the other from the color camera. For almost all of the tests,
+camera views.                                                             the diameter measured by the LLUV is larger than that
+                                                                          measured by the color camera. The flame diameters from the
+5.0      Observations and Discussion                                      color camera are typically about three-fourths of those from the
+                                                                          LLUV camera. This discrepancy is not unusual and is a result
+5.1      General Observations                                             of the LLUV being sensitive to the OH• chemiluminescence,
+                                                                          which typically peaks outside of the visible flame. For heptane
+   The primary objective for this report was to detail and archive        tests, where there is significant soot luminosity (which is not
+the results from the FLEX experiments from March 2009 to                  visible in the LLUV, but dominates the color camera), the
+December 2010. Appendix B presents the detailed results for               discrepancy is even larger because the peak of the soot
+the droplet size (droplet diameter squared) and flame sizes               luminosity is typically inside the blue flame envelope.
+(from both the LLUV and color camera views) as functions of
+time. These results, along with the raw experiment data, are              5.2      Fuel Needle Contamination
+available from the NASA Physical Science Informatics data
+repository (psi.nasa.gov, registration required).                            During the assembly of the MDCA hardware, a conformal
+   In each test, there is a clear ambiguity in the droplet size           coating was applied to the fuel-dispensing needles. The product
+during ignition (after deployment and before the igniters                 was applied in two layers, a primer (Dow Corning 1204) and a
+withdraw). This was the result of the broadband glow from the             conformal coat (Dow Corning 3140 RTV (MIL–A–46146)
+igniters changing the discrimination between the droplet and              coating). Subsequent testing showed that the coating can both
+the background. This was especially present from the FLEX–                dissolve and “flake” off in both methanol and heptane. When
+001 test to the FLEX–009 test. For these tests, the shutter speed         this occurred, the deployed fuel droplet was clearly not pure but
+(integration time of the array) was 1/30 s (inverse of the framing        contained an unknown amount of the conformal coating. Once
+rate). After the FLEX–009 test, the shutter speed decreased to a          this problem was discovered, the mitigation was to prepare and
+much smaller value (1/1000 s) with a corresponding increase in            fly new uncoated needles. All tests subsequent to these (to be
+the illumination level. This minimized the image distortion               reported in the future) will not have contamination. From
+caused by the igniters and the broadband flame radiation (from            extensive testing, careful analysis of the experimental data,
+soot for heptane), resulting in more accurate droplet size data.          comparison with space-based data from uncontaminated
+
+
+
+NASA/TP—2015-216046                                                  16

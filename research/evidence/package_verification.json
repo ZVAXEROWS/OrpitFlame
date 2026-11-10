@@ -1,0 +1,15 @@
+{
+  "scope": "research_package_only",
+  "product_benchmarks": "not_run",
+  "date": "2026-11-07",
+  "status": "passed",
+  "checks": [
+    "12 unique source-qualified sample records",
+    "independent Table IX sample values, nulls, mixtures and source locations",
+    "file counts, duplicate counts and FLEX full-payload linkage",
+    "27 source/extract checksum matches",
+    "14-table SQLite DDL, unit factor and representative integrity constraints",
+    "20 distinctly labeled evaluation specifications and reference subtraction",
+    "18 required report sections, closed code fences and local deliverable links"
+  ]
+}

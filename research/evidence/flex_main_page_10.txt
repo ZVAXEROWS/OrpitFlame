@@ -1,0 +1,58 @@
+   During each FLEX test, the syringe assembly dispensed the                  burning droplet. The LLUV package was a 1024 by 1024
+fluid between the horizontally opposed needles. The needles                   monochrome frame-transfer charged-coupled device (CCD)
+then slowly stretched to a distance slightly smaller than the                 array with 12-bit digital imaging capability. The CCD array was
+distance where the fluid would pull off one of the needles. Just              directly coupled to an 18-mm Gen II–UV microchannel plate
+before ignition, the needles rapidly retracted, ideally leaving a             intensifier to provide maximum response at short wavelengths.
+motionless droplet floating in the middle of the CIR combustion               The intensifier included intensifier and gating control that
+chamber.                                                                      allowed varied exposure times depending on the expected
+   Once the needles retracted, the control computer energized                 brightness of the flames. The LLUV also had a spectral notch
+two hot-wire igniters located 180° to each other and in the same              filter integrated to image the chemiluminescence at 310 nm (the
+plane as the deployment needles. After a preset time, the control             filter had a 10-nm full width at half maximum (FWHM)
+computer deenergized the igniters and activated the linear                    bandwidth). Ground control of the LLUV enabled pretest setting
+motors to retract them away from the droplet.                                 of the gain, pixel binning, and gate to optimally image the flames
+   The MDCA also performed tests with fiber-supported drop-                   surrounding the droplets. All of the tests reported herein used the
+lets, either for cases where the drift velocity of the droplets               2 by 2 binned (512 by 512) array with a fixed FOV of approxi-
+exceeded values acceptable to the science team or for tests                   mately 50 mm on a side. The framing rate for the majority of the
+where the science team wished to examine the effect of a                      tests was 30 fps, with a smaller number at 15 fps as an attempt to
+subbuoyant convective flow on the combustion process. For                     improve flame contrast for very dim flames. The intensifier gain
+fiber-supported tests, the procedure was exactly the same,                    did vary somewhat over the tests in this report.
+except that the droplets were deployed on a small 80-µm                          The MDCA provided two diagnostics: a color camera and
+support fiber. For tests with translation, after ignition, the                radiometers. The color camera provided a visual overview of
+control computer translated the fiber (in the direction parallel to           the FLEX experiments. This camera view was augmented with
+the orientation of the fiber) at a prescribed speed and for a                 illumination from a white-light-emitting diode (LED) located
+prescribed time duration.                                                     on the MDCA inside the CIR chamber. This camera had a zoom
+                                                                              lens that provided a closeup view of the needles and droplet
+2.2       Experiment Diagnostics                                              during droplet formation. The white LED was turned on at this
+                                                                              time to allow the operator to see the droplet formation process.
+   The primary diagnostics for the FLEX experiment were                       Immediately prior to droplet deployment and ignition, the
+provided by the CIR facility and are described in detail                      camera zoomed out and the white LED turned off to provide an
+elsewhere (Banu, 2008). They included a backlit view of the                   overview of the combustion process. The FOV of this camera
+droplet and an orthogonal view of the flame. The illumination                 was approximately 110 by 90 mm. This view, which provided
+for the backlit view was a laser diode source and a collimating               flame size, shape, and color information, was downlinked to the
+optical system. They provided monochromatic illumination                      ground during nominal test point operations.
+with a center wavelength between 650 to 660 nm. The laser                        The MDCA provided two radiometers: a broadband radiom-
+diode operated below the lasing threshold current and thus acted              eter to detect the total radiative output of the flame and a
+as a noncoherent illumination source. The image system for the                radiometer with a filter to examine the emission from the water
+backlit view was the High-Bit-Depth Multispectral (HiBMs)                     vapor. For the tests reported herein, these radiometers were not
+imaging package. The HiBMs package had a telemetric imag-                     sensitive enough to provide reliable quantitative information
+ing optical system and a high-resolution 12-bit output digital                about flame radiometric output, so the data are not reported. A
+camera.                                                                       replacement radiometer package will be available for future
+   Almost all of the tests reported herein 1 used the full 1024 by            FLEX tests.
+1024 array with a fixed field of view (FOV) of approximately
+30 mm on a side. The images used the full 12-bit output and a                 2.3      Experimental Procedures
+framing rate of approximately 30 frames per second (fps). The
+HiBMs package, when used in conjunction with the illumi-                         During nominal operations, there was very little crew
+nation package, can measure the droplet size as a function of                 involvement in the FLEX experiments. The FLEX experiments
+time and the soot volume fraction for soot-producing flames                   required crew time to replace gas bottles, fuel reservoirs, and
+(i.e., heptane for the tests described in this report).                       fiber assemblies during nominal operations. Crew time also was
+   The CIR also provided a LLUV package to image the                          required during malfunction operations to diagnose hardware
+chemiluminescence from hydroxyl (OH•) emissions from the                      and replace damaged components. Finally, immediately prior to
+
+1The exception is the first few “engineering” test points that used ISS
+
+cabin air as the ambient. The primary purpose of these tests was an
+engineering evaluation of the integrated hardware. These tests used a
+camera configuration that was slightly different.
+
+
+NASA/TP—2015-216046                                                       4

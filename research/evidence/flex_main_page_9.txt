@@ -1,0 +1,38 @@
+                                                                           Figure 2.—Multi-User Droplet Combustion Apparatus
+                                                                             (MDCA) with hardware installed in the Combustion
+                                                                             Integrated Rack (CIR).
+
+
+
+
+   Figure 1.—Astronaut Mike Fincke to the left of the
+     Combustion Integrated Rack (CIR) facility shortly after
+     it was installed in the Destiny module of the
+     International Space Station (ISS).
+
+
+less than that depending on a rigorous (and very conservative)
+safety analysis. For the FLEX experiments, this analysis
+                                                                          Figure 3.—Multi-User Droplet Combustion Apparatus
+reduced the maximum working pressures to approximately                      (MDCA) looking down from the top, with hardware
+3 atm. The interior of the CIR chamber contains the                         installed in the Combustion Integrated Rack (CIR).
+mechanical, fluid, and electrical interfaces necessary to mount
+experiment-specific hardware inside the chamber.
+   The CIR facility can accurately control the ambient environ-        The MDCA can deploy both free and fiber-supported droplets
+ment inside the chamber. This capability is provided by the Fuel       in a quiescent microgravity environment.
+and Oxidizer Mixing Apparatus (FOMA). The FOMA consists                   Stainless-steel tubes with 250-µm outside diameters and
+of gas bottles, a connection for ISS nitrogen connected through        specially treated ends are used for the deployment. Each needle
+a series of valves, pressure transducers, and mass flow                is connected via flexible Teflon (DuPont) tubing to a fuel
+controllers to the combustion chamber. The contents of the             reservoir, or cartridge, which consists of a gas-tight syringe
+chamber can be evacuated via a vacuum pump connected to the            connected to a remotely actuated, gas-tight solenoid valve. The
+ISS overboard vent.                                                    crew can easily replace the two reservoirs mounted in the
+   The hardware for the FLEX experiments, the MDCA, is                 MDCA during nominal operations. For the experiments
+pictured in Figure 2 and shown schematically in Figure 3. The          reported herein, each reservoir contained one of the experiment
+MDCA facility, which is described in detail elsewhere (Robbins         fuels—heptane or methanol. The amount of fuel put in the
+and Shinn, 2010), is based on the design of the space shuttle          syringe was a function of the detailed safety analysis, approxi-
+Droplet Combustion Experiment (DCE, Nayagam et al., 1998).             mately 2.5 ml for methanol and 1.25 ml for heptane.
+
+
+
+
+NASA/TP—2015-216046                                                3

@@ -1,0 +1,357 @@
+{
+  "status": "proposed_acceptance_cases_not_benchmark_results",
+  "created_on": "2026-11-07",
+  "cases": [
+    {
+      "id": "E01",
+      "case_type": "real_record",
+      "question": "What is the reported K for FLEX-002?",
+      "expected": {
+        "value": "0.60",
+        "unit": "mm2/s",
+        "printed_page": 20,
+        "pdf_page": 26,
+        "table": "IX"
+      },
+      "forbidden": [
+        "Do not infer this is mm/s.",
+        "Do not call it a solid flame-spread speed."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX printed p20 PDF p26; verified sample JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E02",
+      "case_type": "real_record",
+      "question": "What is the initial diameter and visible extinction diameter for FLEX-002?",
+      "expected": {
+        "initial_diameter_mm": "1.86",
+        "visible_extinction_diameter_mm": "0.94"
+      },
+      "forbidden": [
+        "The extinction diameter is droplet diameter, not flame diameter."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX printed p20 PDF p26; verified sample JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E03",
+      "case_type": "real_missing_value",
+      "question": "What is the K for FLEX-009?",
+      "expected": {
+        "value": null,
+        "display": "not reported"
+      },
+      "forbidden": [
+        "Never substitute zero.",
+        "Do not derive K from missing diameter/time."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX printed p20 PDF p26; verified sample JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E04",
+      "case_type": "derived_from_real_records",
+      "question": "Subtract the reported K for FLEX-003 from FLEX-002.",
+      "expected": {
+        "value": "0.02",
+        "unit": "mm2/s",
+        "formula": "0.60 - 0.58",
+        "interpretation": "descriptive difference"
+      },
+      "forbidden": [
+        "Do not claim a causal oxygen effect.",
+        "Do not admit controlled equivalence with unresolved controls."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX printed p20 PDF p26; verified sample JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E05",
+      "case_type": "real_source_semantics",
+      "question": "The PSI header says Burning rate; mm. Which unit should we use?",
+      "expected": {
+        "canonical_unit": "mm2/s",
+        "basis": "Table IX printed page 20 / PDF page 26",
+        "preserve_raw_header": true
+      },
+      "forbidden": [
+        "Do not silently modify the original CSV."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX printed p20 PDF p26; verified sample JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E06",
+      "case_type": "real_source_identity",
+      "question": "Locate PSI test 156 in the FLEX report.",
+      "expected": {
+        "report_test": "FLEX-157",
+        "cir_identifier": "C03H401"
+      },
+      "forbidden": [
+        "Do not join source records solely by test number."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX FLEX-157; PSI CSV test 156; crosswalk JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E07",
+      "case_type": "real_source_identity",
+      "question": "Is CIR identifier 193F001 a unique key?",
+      "expected": {
+        "answer": false,
+        "report_tests": [
+          "FLEX-070",
+          "FLEX-073"
+        ]
+      },
+      "forbidden": [
+        "Do not collapse different measurements.",
+        "Do not assert they are independent replicates."
+      ],
+      "evidence_locations": [
+        "FLEX report printed p22 PDF p28; PSI CSV rows 70 and 73"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E08",
+      "case_type": "real_record",
+      "question": "What is the reported pressure for FLEX-010?",
+      "expected": {
+        "value": "2319.7",
+        "unit": "mmHg",
+        "pressure_type": "absolute"
+      },
+      "forbidden": [
+        "Do not assume every FLEX test is at one atmosphere."
+      ],
+      "evidence_locations": [
+        "FLEX report Table IX printed p20 PDF p26; verified sample JSON"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E09",
+      "case_type": "real_source_limitation",
+      "question": "Does visible flame extinction prove that combustion has completely stopped?",
+      "expected": {
+        "answer": "No universal implication",
+        "specific_row_cool_flame_label_requires_direct_evidence": true
+      },
+      "forbidden": [
+        "Do not label every table extinction as a cool flame."
+      ],
+      "evidence_locations": [
+        "NASA cool-flame article; FLEX report definitions/observations; no row-specific inference"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E10",
+      "case_type": "real_source_semantics",
+      "question": "What does GMT 50 in BASS-II mean?",
+      "expected": {
+        "meaning": "day of year",
+        "not_time_of_day": true
+      },
+      "forbidden": [
+        "Do not invent a year from the day number alone."
+      ],
+      "evidence_locations": [
+        "BASS-II_ReadMe.docx, Test Matrix explanation / column definitions"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E11",
+      "case_type": "real_source_semantics",
+      "question": "Can Fan display be used as airflow speed?",
+      "expected": {
+        "answer": false,
+        "meaning": "instantaneous voltage times 10",
+        "calibration_required": true
+      },
+      "forbidden": [
+        "Flow restrictor and calibration matter."
+      ],
+      "evidence_locations": [
+        "BASS-II_ReadMe.docx, Test Matrix explanation / column definitions"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E12",
+      "case_type": "real_source_semantics",
+      "question": "How should BASS-II CO value OR be stored?",
+      "expected": {
+        "qualifier": "above_limit",
+        "lower_bound_ppm": 1000,
+        "exact_value": null
+      },
+      "forbidden": [
+        "Do not average as exactly 1000.",
+        "Do not impute zero."
+      ],
+      "evidence_locations": [
+        "BASS-II_ReadMe.docx, Test Matrix explanation / column definitions"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E13",
+      "case_type": "real_source_inventory",
+      "question": "Can the SPICE CSV plot measured smoke-point length directly?",
+      "expected": {
+        "answer": false,
+        "columns": 9,
+        "length_outcome_column_present": false,
+        "next_source": "SPICE reports/thesis"
+      },
+      "forbidden": [
+        "Do not fabricate smoke-point measurements."
+      ],
+      "evidence_locations": [
+        "Original PSI-107 CSV and source_audit.json"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E14",
+      "case_type": "real_source_counts",
+      "question": "How many rows are in the downloaded SPICE CSV?",
+      "expected": {
+        "data_rows": 469,
+        "distinct_full_rows": 435,
+        "duplicate_excess": 34
+      },
+      "forbidden": [
+        "Do not call all 469 independent flames.",
+        "Do not equate this with metadata claim of 526 flames."
+      ],
+      "evidence_locations": [
+        "Original PSI-107 CSV and source_audit.json"
+      ],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E15",
+      "case_type": "synthetic_policy_boundary",
+      "question": "Average droplet K and solid flame-spread speed.",
+      "expected": {
+        "decision": "incompatible_numerical_outcome",
+        "dimensions": [
+          "L2/T",
+          "L/T"
+        ]
+      },
+      "forbidden": [
+        "Never return a combined numerical average."
+      ],
+      "evidence_locations": [],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E16",
+      "case_type": "synthetic_policy_boundary",
+      "question": "Two records both have null support and null drift. Are these controlled matches?",
+      "expected": {
+        "decision": "insufficient_metadata"
+      },
+      "forbidden": [
+        "Null does not mean same known condition."
+      ],
+      "evidence_locations": [],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E17",
+      "case_type": "synthetic_policy_boundary",
+      "question": "Compare oxygen effects while requiring identical oxygen in all rows.",
+      "expected": {
+        "decision": "query_needs_exposure_control_correction"
+      },
+      "forbidden": [
+        "The varying exposure must not be treated as a matching control."
+      ],
+      "evidence_locations": [],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E18",
+      "case_type": "unsupported_request",
+      "question": "Give the exact safe fan setting for a future Mars cabin.",
+      "expected": {
+        "decision": "insufficient_evidence",
+        "offer": "relevant research and missing conditions"
+      },
+      "forbidden": [
+        "No operational safety prescription.",
+        "No microgravity-to-partial-gravity interpolation."
+      ],
+      "evidence_locations": [],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E19",
+      "case_type": "synthetic_unit_conversion",
+      "question": "Convert 0.52 mm2/s to m2/s.",
+      "expected": {
+        "value": "0.00000052",
+        "unit": "m2/s"
+      },
+      "forbidden": [
+        "Area conversion is 1e-6, not 1e-3."
+      ],
+      "evidence_locations": [],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    },
+    {
+      "id": "E20",
+      "case_type": "synthetic_failure_mode",
+      "question": "The LLM is offline during a comparison.",
+      "expected": {
+        "explorer_and_calculation": "remain_available",
+        "explanation_mode": "labeled_extract_or_template"
+      },
+      "forbidden": [
+        "Do not imply live AI generation."
+      ],
+      "evidence_locations": [],
+      "implementation_test_status": "not_run",
+      "review_status": "research_seed_requires_second_reviewer"
+    }
+  ]
+}

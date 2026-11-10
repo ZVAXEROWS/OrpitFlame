@@ -1,0 +1,68 @@
+flame and likely overestimates a measure based on the maxi-              3.3.2    Error Analysis
+mum radial intensity. Also, it is obvious that there is noise in
+                                                                            The error or uncertainty in the measurement of the flame
+the image that can contribute to the uncertainty in flame size.
+                                                                         diameter is more difficult to determine than the droplet size
+The uncertainty as a result of these last two sources was greatly
+                                                                         measurement. The FOV for the LLUV is 93.2 mm wide, and
+reduced by measuring the projected area (as opposed to a single
+                                                                         the video camera has standard National Television System
+spatial dimension) of the flame. As a result, we estimated the
+                                                                         Committee (NTSC) resolution, or 640 by 480 pixels. Therefore,
+uncertainty in the flame size to be ±200 µm.
+                                                                         the minimum spatial resolution is ±146 µm.
+                                                                            There is additional uncertainty in estimating the appropriate
+3.3      Multi-User Droplet Combustion                                   segmentation value. The value represents the outer edge of the
+         Apparatus Color Camera Analysis                                 flame and likely overestimates a measure based on maximum
+3.3.1    Procedure                                                       radial intensity. Also, it is obvious that there is noise in the
+                                                                         image that can contribute to the uncertainty in flame size. The
+   The procedure to measure the flame size from the MDCA                 uncertainty as a result of these last two sources was greatly
+color camera was almost identical to that used on the LLUV               reduced by measuring the projected area (as opposed to a single
+images. The flames were also quite dim, and as a result, there is
+                                                                         spatial dimension) of the flame. As a result, we estimated the
+a significant amount of noise in the color camera images. There
+                                                                         uncertainty in the flame size to be ±250 µm.
+also is ambiguity as to the definition of the flame. The flame
+dimension detailed in this report represents the outer edge of the
+visible flame.                                                           4.0      Experimental Results
+   The image sequences were analyzed in a semiautomatic
+manner using the commercially available image-processing                 4.1      Test Matrix—March 2009 through
+packages, Image J (National Institutes of Health, 2011) or Igor                   December 2011
+Pro (http://www.wavemetrics.com). The analysis used on the
+MDCA color camera images follows.                                           This report documents the results of the FLEX experiments
+                                                                         from March 2009 through December 2011. The tests were
+                                                                         conducted in numerical order, so there was a small amount of
+   (1) Determine which frames to analyze.
+                                                                         accumulated carbon dioxide, water vapor, and fuel vapor.
+   (2) Crop the image so that it contains only the flame.
+                                                                         Table I outlines the first tests, which were performed in cabin
+   (3) Remove outliers. This process removed any pixel
+                                                                         air on the ISS. The ambient gas composition on the ISS is
+values that were near saturation. These values were not from
+                                                                         nominally that of air (0.21 oxygen mole fraction, 0.005 carbon
+the flame but were a result of the intensifier on the LLUV
+camera.                                                                  dioxide mole fraction, balance nitrogen) at 1.0-atm pressure.
+   (4) Adjust the contrast and set the segmentation value.               Once filled, the atmosphere was not changed for any of these
+This is the value that sets the threshold between the background         tests. These tests were not part of the nominal FLEX test
+and the object (flame). It was constant throughout the test but          matrix, but were performed to determine the proper operation
+varied from test to test. The value was set manually to optimally        of the CIR and MDCA integrated systems. The tests do,
+distinguish between the flame and background for the entire              however, provide scientifically relevant data, so the results are
+test. The segmentation (threshold) value was typically                   reported in this document.
+relatively low and therefore represented a very dim part of the             Table II provides details for the next series of tests, which were
+flame or the very outer edge of the flame. The value was likely          in high-pressure, carbon-dioxide-enriched ambient environ-
+somewhat larger than a flame diameter based on the dimension             ments. These tests were next in sequence in order to optimize the
+of the maximum temperature or OH• chemiluminescence.                     use of limited on-orbit gas resources. During these tests,
+   (5) Fill holes and manually remove stray objects. There               however, the engineering and science teams noticed that the fuel
+was a darker region inside the flame, and this “hole” was                system did not respond well to cycling from high to low
+included in the area measurement of the flame.                           pressures. As a result, after only a few tests were conducted in
+   (6) Measure the area, center of mass, and perimeter of                these ambient environments, the teams decided to change the
+the droplet in the image. The measurement was converted to               order of the tests in the test matrix.
+a droplet size using the appropriate scale factor (6.87 pixels/mm           After the test matrix was reordered, the FLEX experiments
+for most of the tests herein).                                           focused on low-pressure (≤1-atm), nitrogen-diluted, ambient
+   (7) Perform steps 2 through 6 for each image identified               environments. Table III provides details for the initial tests,
+in step 1.                                                               which focused on ambient conditions with higher oxygen mole
+
+
+
+
+NASA/TP—2015-216046                                                  9

@@ -1,0 +1,49 @@
+[
+  {
+    "file": "flex_report.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20150023456/downloads/20150023456.pdf",
+    "status": 200,
+    "bytes": 42900650,
+    "type": "application/pdf"
+  },
+  {
+    "file": "flex_metadata.json",
+    "url": "https://ntrs.nasa.gov/api/citations/20150023456",
+    "status": 200,
+    "bytes": 5520,
+    "type": "application/json; charset=utf-8"
+  },
+  {
+    "file": "challenge.html",
+    "url": "https://www.spaceappschallenge.org/2026/challenges/flame-in-freefall/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>"
+  },
+  {
+    "file": "psi_flex.html",
+    "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-69",
+    "status": 200,
+    "bytes": 954,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "psi_bass.html",
+    "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-26",
+    "status": 200,
+    "bytes": 954,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "psi_bass_ii.html",
+    "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-25",
+    "status": 200,
+    "bytes": 954,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "file": "psi_spice.html",
+    "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+    "status": 200,
+    "bytes": 954,
+    "type": "text/html; charset=utf-8"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-07",
+  "method": "read-only browser accessibility state",
+  "observations": [
+    {
+      "url": "https://www.spaceappschallenge.org/2026/challenges/flame-in-freefall/",
+      "title_observed": "Flame in Freefall: SI-Powered Fire Safety Insights from Microgravity Combustion Data",
+      "detail_body": "not visible in returned accessibility state; only heading, navigation and footer"
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/2026/challenges/flame-in-freefall-ai-powered-fire-safety-insights-from-microgravity-combustion-data/",
+      "heading_observed": "Oops! Page Not Found"
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/resources/",
+      "observed": "Periodic update notice and no resource results in visible page; current central judging guide not verified"
+    }
+  ]
+}
