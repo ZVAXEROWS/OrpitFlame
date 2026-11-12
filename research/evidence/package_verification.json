@@ -1,7 +1,7 @@
 {
   "scope": "research_package_only",
   "product_benchmarks": "not_run",
-  "date": "2026-11-07",
+  "date": "2026-11-11",
   "status": "passed",
   "checks": [
     "12 unique source-qualified sample records",
@@ -10,6 +10,7 @@
     "27 source/extract checksum matches",
     "14-table SQLite DDL, unit factor and representative integrity constraints",
     "20 distinctly labeled evaluation specifications and reference subtraction",
-    "18 required report sections, closed code fences and local deliverable links"
+    "four curated investigation records, evidence IDs and audited source linkage",
+    "historical 18-section report, active plan links and closed code fences"
   ]
 }

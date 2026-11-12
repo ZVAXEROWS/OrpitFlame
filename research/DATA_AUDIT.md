@@ -1,5 +1,7 @@
 # NASA combustion data audit and field dictionary
 
+> Source audit retained from 7 November. For the active hackathon scope, use [PLAN.md](../PLAN.md), updated 11 November. Detailed experimental matching is deferred; the initial product uses a study-level catalog.
+
 Audit date: **7 November 2026**. This is an inspection of downloaded files, not a claim that all records have passed scientific review.
 
 ## Evidence labels

@@ -84,20 +84,37 @@ def main():
     assert Decimal(str(sample[1]['burning_rate_constant_mm2_s'])) - Decimal(str(sample[2]['burning_rate_constant_mm2_s'])) == Decimal('.02')
     checks.append('20 distinctly labeled evaluation specifications and reference subtraction')
 
-    report = (ROOT / 'ORBITFLAME_RESEARCH_AND_PLAN.md').read_text()
+    # Preserve verification of the historical research without treating it as the active plan.
+    report = (ROOT / 'ORBITFLAME_RESEARCH_2026-11-07.md').read_text()
     section_numbers = [int(m.group(1)) for m in re.finditer(r'^## (\d+)\.', report, re.M)]
     assert section_numbers == list(range(1, 19))
-    for path in [ROOT.parent / 'README.md', ROOT / 'DATA_AUDIT.md', ROOT / 'ORBITFLAME_RESEARCH_AND_PLAN.md']:
+    catalog = json.loads((ROOT.parent / 'data/investigations.json').read_text())
+    studies = catalog['investigations']
+    assert {s['id'] for s in studies} == {'PSI-69', 'PSI-26', 'PSI-25', 'PSI-107'}
+    for study in studies:
+        accession = study['id'].split('-')[1]
+        assert study['csvRowCount'] == audit[accession]['data_rows']
+        assert study['localCsvSha256'] == audit[accession]['sha256']
+        assert (ROOT.parent / study['localCsv']).exists()
+        assert (ROOT.parent / study['localMetadata']).exists()
+        evidence_ids = {e['id'] for e in study['evidence']}
+        for reason in study['relevanceReasons'].values():
+            assert set(reason['evidenceIds']) <= evidence_ids
+    checks.append('four curated investigation records, evidence IDs and audited source linkage')
+
+    for path in [ROOT.parent / 'README.md', ROOT.parent / 'PLAN.md', ROOT / 'DATA_AUDIT.md',
+                 ROOT / 'ORBITFLAME_RESEARCH_AND_PLAN.md', ROOT / 'ORBITFLAME_RESEARCH_2026-11-07.md',
+                 ROOT / 'CHALLENGE_REVIEW_2026-11-11.md']:
         content = path.read_text()
         assert content.count('```') % 2 == 0
         for target in re.findall(r'\]\(([^)]+)\)', content):
             if target.startswith(('https://', 'http://', '#')):
                 continue
             assert (path.parent / target.split('#')[0]).exists(), (path, target)
-    checks.append('18 required report sections, closed code fences and local deliverable links')
+    checks.append('historical 18-section report, active plan links and closed code fences')
 
     result = {'scope':'research_package_only', 'product_benchmarks':'not_run',
-              'date':'2026-11-07', 'status':'passed', 'checks':checks}
+              'date':'2026-11-11', 'status':'passed', 'checks':checks}
     (ROOT / 'evidence/package_verification.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))
 

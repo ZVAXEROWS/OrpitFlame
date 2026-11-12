@@ -1,0 +1,9 @@
+{
+  "name": "OrbitFlame Research Workspace",
+  "short_name": "OrbitFlame",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#101d30",
+  "description": "Evidence-linked NASA combustion research."
+}

@@ -353,5 +353,6 @@
       "implementation_test_status": "not_run",
       "review_status": "research_seed_requires_second_reviewer"
     }
-  ]
+  ],
+  "scope": "historical_research_assistant_cases; active_MVP_acceptance_is_in_PLAN.md"
 }

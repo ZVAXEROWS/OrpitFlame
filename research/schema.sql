@@ -1,3 +1,4 @@
+-- Extended research reference; not the active MVP runtime schema. See ../PLAN.md.
 -- Proposed SQLite MVP schema. Validated for DDL execution, not a production migration.
 PRAGMA foreign_keys = ON;
 
