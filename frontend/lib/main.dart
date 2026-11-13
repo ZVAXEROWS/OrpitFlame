@@ -1202,7 +1202,8 @@ class _WorkspaceState extends State<Workspace> {
               maxLines: 4,
               maxLength: 1000,
               decoration: const InputDecoration(
-                hintText: 'For example: What limitations affected FLEX droplet measurements?',
+                hintText:
+                    'For example: What limitations affected FLEX droplet measurements?',
               ),
               onSubmitted: (_) {
                 if (!answering) ask();
