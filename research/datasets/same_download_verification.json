@@ -1,0 +1,28 @@
+{
+  "studies": {
+    "PSI-102": {
+      "downloaded_files": 66,
+      "downloaded_bytes": 234136155,
+      "errors": [
+        "PSI-102_Analyzed Data_16937___9.xml",
+        "PSI-102_Analyzed Data_16904___9.xml",
+        "PSI-102_Analyzed Data_16942___9.xml",
+        "PSI-102_Analyzed Data_16912___9.xml"
+      ],
+      "not_selected": 35
+    },
+    "PSI-101": {
+      "downloaded_files": 92,
+      "downloaded_bytes": 501330570,
+      "errors": [],
+      "not_selected": 251
+    }
+  },
+  "checks": [
+    "download sizes match inventory",
+    "SHA-256 recomputed",
+    "PDF/XLS signatures",
+    "XLSX archive integrity and sheet names"
+  ],
+  "scope": "File integrity only. Measurement values and scientific calibration have not been reviewed."
+}

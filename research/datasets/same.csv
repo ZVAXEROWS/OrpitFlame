@@ -1,0 +1,9 @@
+record_id,source_row,duplicate_of_source_row,sample,sample_material,air_flow_cm_s,weight_loss_rate_mg_min,aging_duration_minutes
+PSI-102:csv:2,2,,1,Teflon,5,2,1
+PSI-102:csv:3,3,,2,Teflon,5,1,1
+PSI-102:csv:4,4,,3,Teflon,5,2,20
+PSI-102:csv:5,5,,4,Teflon,10,2,1
+PSI-102:csv:6,6,,5,Kapton: same conditions as 1-4,,,
+PSI-102:csv:7,7,,6,Silicone Rubber: same conditions as 1-4,,,
+PSI-102:csv:8,8,,7,Lampwick: same conditions as 1-4,,,
+PSI-102:csv:9,9,,8,Dibutyl Phthalate: same conditions as 1-4,,,

@@ -1,0 +1,25 @@
+{
+  "export_cell_roundtrip": "passed in prepare_local_datasets.py",
+  "raw_csv_historical_hashes_match": true,
+  "notebook_code_syntax": "passed",
+  "colab_network_execution": "not_run",
+  "historical_package_check": "failed on existing source checksums",
+  "historical_hash_mismatches": [
+    "sources/bass_ii_readme.txt",
+    "sources/bass_ii_report.txt",
+    "sources/combustion_primer.txt",
+    "sources/flex_report.txt",
+    "sources/flex_report_layout.txt",
+    "sources/psi_107.json",
+    "sources/psi_25.json",
+    "sources/psi_26.json",
+    "sources/psi_60.json",
+    "sources/psi_69.json",
+    "sources/psi_bass.html",
+    "sources/psi_bass_ii.html",
+    "sources/psi_flex.html",
+    "sources/psi_spice.html",
+    "sources/spice_postflight.txt",
+    "sources/spice_thesis.txt"
+  ]
+}

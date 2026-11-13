@@ -1,0 +1,4482 @@
+[
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Experimental table_SAME.csv",
+    "version": 1,
+    "category": "Experimental table",
+    "expected_bytes": 331,
+    "selected": true,
+    "inventory_origin": "experimentalTable"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_metadata_PSI-170_SAME.zip",
+    "version": 5,
+    "category": "metadata",
+    "expected_bytes": 13127,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_SAME_EIRD.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 5378409,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Reports_SAME_Final Science Report.pdf",
+    "version": 2,
+    "category": "Reports",
+    "expected_bytes": 3712845,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_Resistive Heater Coil-TN002.mp4",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 6866548,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_Resistive Heater Coil-TN001.mp4",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 7339333,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT252run1testhkp with plots.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3121152,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT252run1testhkp with plotszgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3315200,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_Run 1 GMT252 testlog.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 26112,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_Run 2 DBP GMT 254 with averages.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2917376,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT254HKPandLOGmultiple runs.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 10293248,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_Run 2 GMT254 testlog.xlsx",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 20970,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT254run2btesthkp with zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1851904,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_Run 2 GMT254 testlog b.xlsx",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 20866,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_DBP run 4 GMT255hkp with zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5205504,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT255 log.xlsx",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 18763,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT255hkp.xlsx",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1563904,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_DBP  GMT257hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1202176,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_dbpGMT257hkp zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1257984,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT262 Run 11 DBP hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1875456,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT262 Run 12 dbp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1707520,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT263 Run 15 DBP.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 645120,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT263 Run 16 DBP.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 713728,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT264 Run 18 DBP.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4993024,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT264dbptest19and20hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4012032,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT264 Run 22 DBP.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5331968,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT264 Run 21 DBP.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5327872,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT276dbp36hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5863936,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT276dbp37.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1187328,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT276dbp38.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 6122496,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT276dbp39hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2551296,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT276dbp40hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4268544,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT277dbp42hkp peak 1.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4574720,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT277dbp42hkp peak 2.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 6299136,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT277DBP43hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3217408,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT277dbp43hkpa.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 6428672,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT277DBPTest44.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 11580928,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT278DBP45.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 6271488,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_kaptonGMT257 zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2234368,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_kaptonGMT257.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2120704,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT263 run 14 kapton avg.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1066496,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT271kapton29.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5160960,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT272kapton30.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2646528,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT273kapton33.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5982720,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT273lampwick34.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3213312,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT256HKP.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4460544,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT256HKP zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4487680,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT256LOG.xlsx",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 28778,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT264 Run 17 lampwick.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1867776,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT272lampwick31.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 1492480,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT272lampwick32.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5031936,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT278Lampwick46.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 4929024,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_Silicone GMT255hkp run 5s.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 11481088,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_Silicone GMT255hkp run 5s zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 12931072,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT267silicon23hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 11317248,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT267silicon test 23 and 24 log.xlsx",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 32397,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT267silicon24hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 9249792,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT269silicon27.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2311168,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT276silicone35.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3540992,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_TeflonGMT257hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2551808,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_TeflonGMT257hkp zgy average.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 2576896,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT262 RUN 13 teflon.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 897536,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT268teflon25.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 5562880,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT268teflon26.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3776512,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_GMT269teflon28hkp.xls",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 3369472,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_16937___9.xml",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 0,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_16904___9.xml",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 0,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_16942___9.xml",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 0,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Analyzed Data_16912___9.xml",
+    "version": 2,
+    "category": "Analyzed Data",
+    "expected_bytes": 0,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Presentations_Detection of Smoke from Microgravity Fires_paper.2005.doc",
+    "version": 2,
+    "category": "Presentations",
+    "expected_bytes": 1608192,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Presentations_SAME2_FlightVSGroundTestResults.pptx",
+    "version": 2,
+    "category": "Presentations",
+    "expected_bytes": 5634955,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Presentations_SAME-2_ParticleMorphology and Size Results.pptx",
+    "version": 2,
+    "category": "Presentations",
+    "expected_bytes": 11483943,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Presentations_SAME_EarlyResults.ppt",
+    "version": 2,
+    "category": "Presentations",
+    "expected_bytes": 26546176,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Presentations_MeasurementofSmokeParticleSizeUnderLowGravityConditions.ppt",
+    "version": 2,
+    "category": "Presentations",
+    "expected_bytes": 7918592,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Presentations_Detection of Smoke from Microgravity Fires.2005.ppt",
+    "version": 2,
+    "category": "Presentations",
+    "expected_bytes": 8259584,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_SAME VPRED Matrix PLN-005 Baseline.xls",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 537600,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_SAME Verification Plan and Engineering Requirements Document (VPRED)_January 2007.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 514208,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA151-B Same Aging Chamber.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 212992,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA150-B Aging Chamber Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 335105,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHD126-B Smoke Generation Tube.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 243826,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHD509 P-Trak Condenser Tube Modification.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 162848,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA417-B Kapton Sample Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 149738,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA432-A Kapton Ignitor Wire Coil Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 169403,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA415 Ignitor Wire Coil Assembly (for 0 .250 OD samples).pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 98186,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA414-A Lampwick Sample Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 151181,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHP0001-C Same Fluids System Schematic.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 258855,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_S1171MFHA401 Pyrell Sample Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 154568,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_80089MFHP000-E SAME Fluids System Schematic.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 333331,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA416-A Silicone Sample Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 152496,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA419 Silicone Ignitor Wire Coil Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 161925,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA410-A Teflon Sample Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 156530,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHD413 Teflon Sample Part.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 150152,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHA411 Teflon Ignitor Wire Coil Assembly.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 175861,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_60089MFHP000-E SAME Fluids System Schematic, right side.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 1611751,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_Fluids Control Unit, Schematic, left side.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 1163952,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_Resistive Heater Coil-TN001.zip",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 168520317,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_Resistive Heater Coil-TN002.zip",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 139833351,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_SAME OPS images.zip",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 25024013,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_SAME_IgnitorWireCharacterizationReport.pdf",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 1852991,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Engineering Documents_SAME_Wire_Test.xls",
+    "version": 2,
+    "category": "Engineering Documents",
+    "expected_bytes": 297984,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Science Documents_SAME_Baseline Concept Description Doc.pdf",
+    "version": 2,
+    "category": "Science Documents",
+    "expected_bytes": 247315,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Reference Data_SAME_Crew Interface Description.pdf",
+    "version": 2,
+    "category": "Reference Data",
+    "expected_bytes": 694482,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Science Documents_SAME_Operations Manual_007.pdf",
+    "version": 2,
+    "category": "Science Documents",
+    "expected_bytes": 699811,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Reference Data_SAME_Software Description Document.pdf",
+    "version": 2,
+    "category": "Reference Data",
+    "expected_bytes": 270540,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-102",
+    "doi": "10.60555/gd4k-8h62",
+    "file_name": "PSI-102_Reference Data_SAME_Software Req Document.pdf",
+    "version": 2,
+    "category": "Reference Data",
+    "expected_bytes": 400833,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Experimental table_SAME-R.csv",
+    "version": 1,
+    "category": "Experimental table",
+    "expected_bytes": 5674,
+    "selected": true,
+    "inventory_origin": "experimentalTable"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_SAME EIRD Rev 2.00 02-25-05 HIgh Q.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 5378409,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Reports_SAME-R_Final Report.pdf",
+    "version": 1,
+    "category": "Reports",
+    "expected_bytes": 4578437,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Presentations_SAME-2_Comparison of Flight and Ground Test Results.pptx",
+    "version": 1,
+    "category": "Presentations",
+    "expected_bytes": 5634955,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Presentations_SAME-R_Particle Morphology and Size Results from the Smoke Aerosol Measurement Experiment-2.pptx",
+    "version": 1,
+    "category": "Presentations",
+    "expected_bytes": 11483943,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Presentations_SAME_Measurement of Smoke Particle Size under Low-Gravity Conditions.ppt",
+    "version": 1,
+    "category": "Presentations",
+    "expected_bytes": 7918592,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Presentations_Detection of Smoke from Microgravity Fires.ppt",
+    "version": 1,
+    "category": "Presentations",
+    "expected_bytes": 8259584,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_SAME VPRED Matrix PLN-005 Baseline.xls",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 537600,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_Drawing_SAME Aging Chamber.PDF",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 212840,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_54 lampwick binneddatacorr from GWM.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 241661,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_TEMflowvsnoflow.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 39936,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_thermal precipitator map updated.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 17138,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_Sample descriptions tables.docx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 28571083,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_55 Lampwick.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 690112,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_60 silicone.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 423378,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_62 Kapton unaged.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 425564,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_62 Kapton aged issue with bins.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 426012,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_63 Pyrell aged.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 711060,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_63 Pyrell unaged.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 853799,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_64 Pyrell aged.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 475108,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_64 Pyrell unaged.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 516572,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_94 Kapton aged- results.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 415552,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_197_13_silicon_run48.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5797888,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_202_14_silcon_run53.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5819904,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_200_12_lampwick_run49.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 4892160,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_201_12_teflon_run50.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6471168,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_202_13_pyrell_run52.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5827072,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_210_10_lampwick_run54.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 7128576,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_210_10_lampwick_run55.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 2990080,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_2010_210_10_lampwick_run55 wrong.xls",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4406784,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_210_10_lampwick_run57_a.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 539444,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_210_10_lampwick_run57.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5050880,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_210_10_teflon_run56.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 4087296,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_211_12_teflon_run58.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6683648,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_211_13_silcon_run59.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6681600,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_2010_211_14_lampwick run 55 corrected.xls",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 6368768,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_211_14_silicon_run60.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5135360,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_211_14_silicon_run60 a.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6913024,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_ISS Coagulation.doc",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 141312,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_214_10_kapton_run61.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6652416,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_214_10_kapton_run62.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6525440,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_9_pyrell_run63.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6210560,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_9_pyrell_run63a.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6212608,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_11_pyrell_run64.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6659072,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_11_pyrell_run64a.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6657536,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_10_silicone_run65.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 7300096,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_10_silicone_run65a.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 7281664,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_235_10_silicone_run66.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6486016,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_Copy of 2010_235_10_silicone_run66 test.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6486016,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_239_13_lampwick_run78.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6881280,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_239_14_teflon_run79.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6196224,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_239_15_lampwick_run80.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6142464,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_239_16_teflon_run81.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6152704,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_239_16_lampwick_run82.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6536192,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_239_17_teflon_run83.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6318592,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_238_17_kapton_run73.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6193152,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_238_17_pyrell_run74.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6240256,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_238_18_kapton_run75.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6082048,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_238_18_pyrell_run76.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6396416,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_238_19_kapton_run77.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6254080,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_236_9_silicone_run67.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6136320,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_236_10_lampwick_run68.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6075904,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_236_10_teflon_run69.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6508032,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_237_12_kapton_run70.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6429184,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_237_13_pyrell_run71.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 7195648,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_237_14_silcone_run72.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5757440,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_242_12_kapton_run85.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6240768,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_242_13_pyrell_run87.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5726720,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_242_14_lampwick_run88.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 8515584,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_242_14_silicone_run86.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6390784,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_242_15_kapton_run90.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6123008,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_242_15_teflon_run89.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5803008,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_2342_11_pyrell_run84.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6522368,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_250_12_silicone_run91.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5535744,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_250_13_kapton_run93.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6305792,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_250_13_kapton_run94.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6554112,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_250_14_pyrell_run95.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6855680,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_250_15_lampwick_run96.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6966784,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_250_16_kapton_run92.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5737472,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_251_10_pyrell_run97.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6767616,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_251_11_lampwick_run98.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6456320,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_251_11_teflon_run100.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6501888,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_251_12_silicone_run99.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6533632,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_251_13_kapton_run101.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6484480,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_251_14_kapton_run102.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6569472,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_252_12_silicone_run104.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 8724992,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_252_13_pyrell_run107.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 8727552,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_252_14_lampwick_run106.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 8719872,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_252_14_teflon_run105.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 8713216,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_252_15_silicone_run103.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 8713216,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_252_16_kapton_run108.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6617600,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_253_13_lampwick_run110.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6128128,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_253_13_silicone_run109.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6092800,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_253_13_teflon_run111.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6220800,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_253_14_kapton_run112.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5930496,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_253_14_pyrell_run113.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 6268928,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_2010_253_15_kapton_run114.xls",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 5825024,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_4K-K01-4 -6x-1y 1350.tif",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 547155,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_4K-K01-10 -6x-1y 10k.tif",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 606532,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_4K-K01-15 -1x-1y 10k.tif",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 634338,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_51 - 4K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1261921,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_K01-4K images.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 8945561,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_K01-4K images.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 19032908,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62 Postage 15K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1568467,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62 Post Kapton - linear for image analysis.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5487298,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62 pre 15K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1076136,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62 pre 15K Kapton.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1023848,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_70-23K Kapton.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5292539,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_70-23K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 11210574,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_73 postage Kapton 26K.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 426321,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_73 preage Kapton 26K.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 940782,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_75 postage Kapton 28K.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3076542,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_75 preage Kapton 28K.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 750884,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_77 postage Kapton 30K.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4690013,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_77 preage Kapton 30K.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4724742,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_85 38K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1576135,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_93 postage 46K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 367139,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_93 Preage 46K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 756899,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_94 postage 47k Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1442904,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_101 postage 54k Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 815606,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_101 Preage 54K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1956308,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_108 Postage 61K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2079091,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_108 Preage 61K Kapton.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2241480,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_49 - 2L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 901205,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_L13 images.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3203423,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_L13 images.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 31178308,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_54 7L Lampwick.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1608893,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_54 7L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1649841,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_54 7L Lampwick new names 4-23-12.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4253960,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_54 Lampwick linear for image analysis.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5417172,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_55 8L Lampwick.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1487063,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_55 8L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4458515,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_68 21L Lampwick.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4235607,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_68 21L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 8981135,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_78 Postage 31L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 836925,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_78 Preage 31l Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 845658,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_80 Preage 33L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1752731,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_82 Postage 35L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1821941,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_82 Preage 35 L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 297490,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_96 48L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1728964,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_98 postage 51l Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1477691,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_98 Preage 51L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3012371,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_106 - 59L Lampwick.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2091716,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_New Microsoft Office PowerPoint Presentation.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 27581,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_54 l quarters.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 615007,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_SPV of 54-7L_21 all quarters (3).xlsx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 47188,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_52-5P Pyrell.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1824143,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_52-5P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5649952,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_63 Postage Pyrell for image analysis.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5689372,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_63 Preage Pyrell for image analysis.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 6897849,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_64 Preage Pyrell for image analysis.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5239509,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_64 Postage Pyrell for image analysis.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5350396,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_63 Postage 16P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1635817,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_63 Preage 16P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1737419,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_64 Postage 17P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2508070,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_64 preage - 17P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1749626,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_71 - 24P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1580310,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_73 preage Kapton (26K).pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4841969,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_74 postage Pyrell 27P.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 5154529,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_74 preage Pyrell 27P.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 412976,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_76 postage Pyrell 29P.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4086823,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_76 preage Pyrell 29P.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3091163,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_84 preage Pyrell (37P).pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4843320,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_84 post 37P Pyrell (26K).pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4500394,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_87 - 40P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2109315,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_95 48P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 668920,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_97 - 50P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1922135,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_107 Postage 60P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1613570,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_107 Preage 60P Pyrell.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1642654,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_53 - 6S Silicone.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1911407,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_60 13S Silicone.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 4717609,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_67 - 20S Silicone.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2057323,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_72 25S Silicone.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1497290,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_50 - 3T Teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 448844,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_T01-3T images.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3342789,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_T01-3T images.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 6753467,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_56 - 9T teflon.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2313158,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_56 - 9T teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2185887,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_58 postage 11T Teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2024203,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_69 - 22T Teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1813728,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_79 Postage 32T Teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 681410,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_79 preage Teflon 32T.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 331634,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_83 postage Teflon 36T.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1343676,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_100 - 53T Teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 688572,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_105 postage 58T Teflon.pptx",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1612238,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_1 Lampwick vlc-record-2010-09-07-16h18m22s-udp___233.1.14.11 _50300-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 303548579,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_4 lampwick vlc-record-2010-09-08-12h10m02s-udp___233.1.14.5 _50000-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 279582511,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_2 Kapton vlc-record-2010-09-07-17h19m24s-udp___233.1.14.11 _50300-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 164650898,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_3 pyrell vlc-record-2010-09-08-11h37m29s-udp___233.1.14.5 _50000-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 463842635,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt211_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 694283,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt211_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 693361,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt211_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 784824,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_2010_211_13_silcon_run60.xls",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 6920704,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt214_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 680383,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt214_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 625909,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt235_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 496614,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt235_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 934806,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt235_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 678028,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt235_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 606228,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt239_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 779694,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt239_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 537510,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt239_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 475594,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt239_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 519128,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt239_5.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 659660,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt238_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 499714,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt238_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 511400,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt238_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 578952,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt238_5.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 524152,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt236_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 521399,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt236_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 492364,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt236_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 652132,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt237_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 576815,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt242_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 625086,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt242_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 509413,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt242_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 300609,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt242_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 570590,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt242_6_run89.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 328895,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt242_7.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 464302,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt250_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 222568,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt250_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 537394,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt250_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 639211,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt250_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 761534,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt250_5.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 809057,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt250_6.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 303771,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt251_1.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 723359,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt251_2.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 597910,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt251_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 620322,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt251_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 629275,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt251_5.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 614400,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt251_6.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 654648,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt252_3.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1533648,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt252_4.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 508552,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt252_5.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1528232,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_HKPData_gmt252_6.csv",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 676593,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_vlc-record-2010-07-30-14h12m08s-udp___233.1.14.7 _50100-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 970563377,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_vlc-record-2010-07-30-13h25m07s-udp___233.1.14.7 _50100-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 970563377,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_vlc-record-2010-07-30-15h06m31s-udp___233.1.14.7 _50100-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 282455755,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_SAME-R_ThermalPrecipitatorUsage.xlsx",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 11054,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "SAME_VPRED.pdf",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 514219,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHD509 P-Trak Condenser Tube Modification.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 162861,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA150-B Aging Chamber Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 335105,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHD126-B Smoke Generation Tube.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 243826,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA417-B Kapton Sample Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 149738,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA432-A Kapton Ignitor Wire Coil Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 169403,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA415 Ignitor Wire Coil Assembly (for 0 .250 OD samples).pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 98185,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA414-A Lampwick Sample Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 151181,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHP000-C SAME Fluids System Schematic.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 258861,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_S1171MFHA401 Pyrell Sample Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 154569,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_80089MFHP000-E SAME Fluids System Schematic.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 333332,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA416-A Silicone Sample Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 152496,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA419 Silicone Ignitor Wire Coil Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 161926,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA410-A Teflon Sample Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 156530,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHD413 Teflon Sample Part.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 150152,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_60089MFHA411 Teflon Ignitor Wire Coil Assembly.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 175857,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_Fluids Control Unit, Schematic, left side-1.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 1163957,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_80089MFHP000-E SAME Fluids System Schematic, right side-1.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 1611750,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_7 kapton vlc-record-2010-09-08-14h26m11s-udp___233.1.14.5 _50000-.mp4",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 251700257,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_2 Kapton vlc-record-2010-09-07-17h19m24s-udp___233.1.14.11 _50300-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 28541664,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_7 kapton vlc-record-2010-09-08-14h26m11s-udp___233.1.14.5 _50000-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 41711655,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_vlc-record-2010-07-30-13h25m07s-udp___233.1.14.7 _50100-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 164070472,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_vlc-record-2010-07-30-14h12m08s-udp___233.1.14.7 _50100-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 36068567,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_vlc-record-2010-07-30-15h06m31s-udp___233.1.14.7 _50100-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 47265860,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_1 Lampwick vlc-record-2010-09-07-16h18m22s-udp___233.1.14.11 _50300-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 44787440,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_4 lampwick vlc-record-2010-09-08-12h10m02s-udp___233.1.14.5 _50000-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 41582320,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_SAME-R Flight Ops photos.zip",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 41201731,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_Run 051 4K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 10060674,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62 Postage Kapton linear.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 11188395,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62-preage 15K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 41931737,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_62_Preage Kapton linear.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 13377910,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_70-23K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 530577,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_73 post 26K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 787886,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_73 preage Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1907387,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_75 postage Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 7341213,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_75 preage-28K.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1497816,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_77 post-30K_Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 10880180,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_77preage Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 9968698,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_85-38K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3083737,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_94 post 47K.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 16286287,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_108 post 61K.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 23004474,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#73 mis labeled pyrellpreage 26K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 66969710,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#73 mislabeled pyrell postage 26K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 64003333,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#93 Preage 46K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 8132002,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#93 Postage 46K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1906334,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#101 Postage 54K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 9248880,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#101 Preage 54K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 22975604,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#108 Preage 61K Kapton.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 26765624,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#49 - 2L - Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 13505560,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_more 54.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 960620,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#54 7L Lampwick - new.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 6778846,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#54 - 7L - Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 52423002,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#54 Lampwick linear 5-2-12.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 12689807,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#55 - 8L Lampwick High RT_RO.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 62839623,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#68 21L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 421460,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#78 Preage 31L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1199289,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#78 Postage 31L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1613620,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#80 Postage 33L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 539968,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#82 Postage 35L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3032217,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#82 Preage 35L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 480179,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#96 - 49L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 20510970,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#98 Postage 51L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 16112726,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#98 Preage 51L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 32561516,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#106 - 59L Lampwick.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 26147859,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#55 Lampwick linear 5-2-12.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 16395536,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_3 pyrell vlc-record-2010-09-08-11h37m29s-udp___233.1.14.5 _50000-.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 76888678,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_# 52 - 5P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2363763,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#63 Postage 16P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 17438901,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#63 Preage 16P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 18016199,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#64 Postage 17P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 28890260,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#64 preage - 16P - Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 47180218,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#71 - 24P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 19490799,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#74 Postage 27P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 11461931,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#74 Preage 27P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 651421,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#76 postage 29P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 7913530,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#76 preage 29P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1497112,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#84 post-age 37P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 64003129,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#84 pre-age 37P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 66969662,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#87 - 40P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 24626532,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#95 - 48P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 7108991,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#97 - 50P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 22559031,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#107 Postage 60P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 20550719,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#107 Preage 60P Pyrell.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 22615239,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_# 53 - 65 Silicone.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 23031718,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#60 13S Silicone.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 7420141,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#67 - 20S Silicone.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 23163931,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#72 - 25S Silicone.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 17862299,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#50 - 3T - Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 2885115,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#56 - 9T - Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 47644631,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#58 Postage 11T Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 23968084,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#69 - 22T Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 22813158,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#79 Postage 32T Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1266188,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#79 Preage 32T Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 1275395,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#81 post age Teflon (34T).zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 8735441,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#81 preage Teflon (34T).zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 21770770,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#83 post age Teflon (36T).zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 15145945,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#100 - 53T Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 8155276,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Raw Data_#105 postage 58T Teflon.zip",
+    "version": 1,
+    "category": "Raw Data",
+    "expected_bytes": 3032821,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_SAME_Wire_Report.pdf",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 1852991,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Engineering Documents_SAME_Wire_Test.xls",
+    "version": 1,
+    "category": "Engineering Documents",
+    "expected_bytes": 297984,
+    "selected": false,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Analyzed Data_SAME, SAME-R_Results.xlsx",
+    "version": 1,
+    "category": "Analyzed Data",
+    "expected_bytes": 4061669,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Science Documents_SAME_Baseline Concept Description Document_001 Rev A.pdf",
+    "version": 1,
+    "category": "Science Documents",
+    "expected_bytes": 247315,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Science Documents_SAME_Operations Manual_007.pdf",
+    "version": 1,
+    "category": "Science Documents",
+    "expected_bytes": 699811,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Reference Data_SAME_Software Description Document_003 Rev A.pdf",
+    "version": 1,
+    "category": "Reference Data",
+    "expected_bytes": 270540,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  },
+  {
+    "accession": "PSI-101",
+    "doi": "10.60555/2np7-jv14",
+    "file_name": "PSI-101_Reference Data_SAME_Software Requirement Document_004 Rev D.pdf",
+    "version": 1,
+    "category": "Reference Data",
+    "expected_bytes": 400833,
+    "selected": true,
+    "inventory_origin": "metadata.added"
+  }
+]

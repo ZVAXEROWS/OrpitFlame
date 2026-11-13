@@ -17,3 +17,7 @@ backend/OrbitFlame.Api/wwwroot/
 
 # FVM Version Cache
 .fvm/
+
+# Downloaded SAME measurement workbooks; regenerate with research/tools/fetch_same.py.
+research/sources/same/PSI-*/
+research/sources/same/*.tmp

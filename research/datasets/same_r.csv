@@ -1,0 +1,110 @@
+record_id,source_row,duplicate_of_source_row,sample_type,same_test,description,date,inlet_velocity_cm_s,rt_r0,duration_sec,primary_aging_time_sec,primary_mixing_time_sec,net_aging_time_sec
+PSI-101:csv:2,2,,Kapton,51,B.L. new formula,21-Jul,8.1,1.38,60,11,8,38
+PSI-101:csv:3,3,,Kapton,51a,B.L. new formula,22-Jul,8.1,1.38,60,,,261
+PSI-101:csv:4,4,,Kapton,61,Baseline Aging,2-Aug,8.1,1.38,60,11,8,38
+PSI-101:csv:5,5,,Kapton,61a,aged,2-Aug,8.1,1.38,,,,807
+PSI-101:csv:6,6,,Kapton,62,High Temp aging,2-Aug,8.1,1.48,60,11,8,39
+PSI-101:csv:7,7,,Kapton,62a,aged,2-Aug,8.1,1.48,,,,808
+PSI-101:csv:8,8,,Kapton,70,High temp aged STS det,24-Aug,8.1,1.48,60,720,8,747
+PSI-101:csv:9,9,,Kapton,73,Baseline Aging,26-Aug,8.1,1.38,60,11,8,33
+PSI-101:csv:10,10,,Kapton,73a,aged,26-Aug,8.1,1.38,,,,560
+PSI-101:csv:11,11,,Kapton,75,Mid Temp aging (no Ptrak),26-Aug,8.1,1.43,60,11,8,32
+PSI-101:csv:12,12,,Kapton,75a,aged,26-Aug,8.1,1.43,,,,563
+PSI-101:csv:13,13,,Kapton,77,High Temp aging,26-Aug,8.1,1.48,60,11,8,31
+PSI-101:csv:14,14,,Kapton,77a,aged,26-Aug,8.1,1.48,,,,559
+PSI-101:csv:15,15,,Kapton,85,Mid Temp aging run. Repeat 75,30-Aug,8.1,1.43,60,11,8,33
+PSI-101:csv:16,16,,Kapton,85a,aged,30-Aug,8.1,1.43,,,,563
+PSI-101:csv:17,17,,Kapton,90,Mid Temp aging reburn 85,30-Aug,8.1,1.43,60,11,8,38
+PSI-101:csv:18,18,,Kapton,90a,aged,30-Aug,8.1,1.43,,,,569
+PSI-101:csv:19,19,,Kapton,92,Baseline STS det,7-Sep,8.1,1.38,60,11,8,35
+PSI-101:csv:20,20,,Kapton,93,Mid Temp aging run 75 repeat,7-Sep,8.1,1.43,60,11,8,36
+PSI-101:csv:21,21,,Kapton,93a,aged,7-Sep,8.1,1.43,,,,568
+PSI-101:csv:22,22,,Kapton,94,Mid Temp aging run mid high,7-Sep,8.1,1.45,60,11,8,42
+PSI-101:csv:23,23,,Kapton,94a,aged,7-Sep,8.1,1.45,,,,567
+PSI-101:csv:24,24,,Kapton,101,No flow run w/ aging,8-Sep,0,1.48,60,11,8,29
+PSI-101:csv:25,25,,Kapton,101a,aged,8-Sep,0,1.48,,,,561
+PSI-101:csv:26,26,,Kapton,102,No flow run w/ aging,8-Sep,0,1.48,120,11,8,28
+PSI-101:csv:27,27,,Kapton,102a,aged,8-Sep,0,1.48,,,,563
+PSI-101:csv:28,28,,Kapton,108,Low flow run w/aging,9-Sep,1,1.48,60,11,8,30
+PSI-101:csv:29,29,,Kapton,108a,aged,9-Sep,1,1.48,,,,560
+PSI-101:csv:30,30,,Kapton,114,low flow run w STS no Ptrak,9-Sep,2,1.43,60,11,8,28
+PSI-101:csv:31,31,,Silicone,48,Low Temp,16-Jul,8,1.304,60,11,8,62
+PSI-101:csv:32,32,,Silicone,53,HighTemp,22-Jul,8.1,1.35,60,1,8,52
+PSI-101:csv:33,33,,Silicone,59,baseline aged,30-Jul,8.1,1.327,60,11,8,24
+PSI-101:csv:34,34,,Silicone,59a,aged,30-Jul,8.1,1.327,,,,856
+PSI-101:csv:35,35,,Silicone,60,Htemp ageing,30-Jul,8.1,1.35,60,11,8,49
+PSI-101:csv:36,36,,Silicone,60a,aged,30-Jul,8.1,1.35,,,,856
+PSI-101:csv:37,37,,Silicone,65,Baseline long aging,23-Aug,8.1,1.327,60,11,8,50
+PSI-101:csv:38,38,,Silicone,65a,aged,23-Aug,8.1,1.327,,,,1923
+PSI-101:csv:39,39,,Silicone,66,High T aging,23-Aug,8.1,1.36,60,11,8,42
+PSI-101:csv:40,40,,Silicone,66a,aged,23-Aug,8.1,1.36,,,,837
+PSI-101:csv:41,41,,Silicone,67,High temp aged,24-Aug,8.1,1.35,60,720,8,751
+PSI-101:csv:42,42,,Silicone,72,Baseline STS det,25-Aug,8.1,1.327,60,11,8,42
+PSI-101:csv:43,43,,Silicone,86,Mid temp aging,30-Aug,8.1,1.345,60,11,8,50
+PSI-101:csv:44,44,,Silicone,86a,aged,30-Aug,8.1,1.345,,,,628
+PSI-101:csv:45,45,,Silicone,91,Baseline STS det,7-Sep,8.1,1.327,60,11,8,46
+PSI-101:csv:46,46,,Silicone,99,No flow run w/aging,8-Sep,0,1.35,60,11,8,48
+PSI-101:csv:47,47,,Silicone,99a,aged,8-Sep,0,1.35,,,,627
+PSI-101:csv:48,48,,Silicone,103,low flow run w/ aging,9-Sep,1,1.35,60,11,8,48
+PSI-101:csv:49,49,,Silicone,103a,aged,9-Sep,1,1.35,,,,619
+PSI-101:csv:50,50,,Silicone,104,No flow run w/ aging,9-Sep,0,1.35,60,11,8,51
+PSI-101:csv:51,51,,Silicone,104a,aged,9-Sep,0,1.35,,,,636
+PSI-101:csv:52,52,,Silicone,109,low flow run w STS,9-Sep,2,1.35,60,11,8,28
+PSI-101:csv:53,53,,Lampwick,49,B.L. High RT/R0,19-Jul,8,1.251,60,11,8,51
+PSI-101:csv:54,54,,Lampwick,54,Baseline,29-Jul,8.1,1.245,60,11,8,57
+PSI-101:csv:55,55,,Lampwick,55,High RT/R0 test aging,29-Jul,8.1,1.245,60,11,8,47
+PSI-101:csv:56,56,,Lampwick,55a,aged,29-Jul,8.1,1.245,,,,218
+PSI-101:csv:57,57,,Lampwick,57,High RT/R0 reburn sample,29-Jul,8.1,1.253,60,11,8,n/a
+PSI-101:csv:58,58,,Lampwick,68,High temp aged STS det,24-Aug,8.1,1.28,60,720,8,747
+PSI-101:csv:59,59,,Lampwick,78,Baseline aging,26-Aug,8.1,1.245,60,11,8,37
+PSI-101:csv:60,60,,Lampwick,78a,aged,26-Aug,8.1,1.245,,,,581
+PSI-101:csv:61,61,,Lampwick,80,High temp aging,26-Aug,8.1,1.28,60,11,8,40
+PSI-101:csv:62,62,,Lampwick,80a,aged,26-Aug,8.1,1.28,,,,580
+PSI-101:csv:63,63,,Lampwick,82,Mid temp aging,26-Aug,8.1,1.265,60,11,8,39
+PSI-101:csv:64,64,,Lampwick,82a,aged,27-Aug,8.1,1.265,,,,579
+PSI-101:csv:65,65,,Lampwick,88,Baseline STS det,30-Aug,8.1,1.245,60,11,8,n/a
+PSI-101:csv:66,66,,Lampwick,96,No flow run w/aging,7-Sep,0,1.245,60,11,8,34
+PSI-101:csv:67,67,,Lampwick,96a,aged,7-Sep,0,1.245,,,,582
+PSI-101:csv:68,68,,Lampwick,98,No flow run w/aging,8-Sep,0,1.28,60,11,8,37
+PSI-101:csv:69,69,,Lampwick,98a,aged,8-Sep,0,1.28,,,,585
+PSI-101:csv:70,70,,Lampwick,106,No flow run w/aging,9-Sep,0,1.28,60,11,8,30
+PSI-101:csv:71,71,,Lampwick,106a,aged,9-Sep,0,1.28,,,,558
+PSI-101:csv:72,72,,Lampwick,110,low flow run w/STS,9-Sep,2,1.28,60,11,8,21
+PSI-101:csv:73,73,,Teflon,50,B.L. High RT/R0,20-Jul,8.1,1.452,60,11,8,33
+PSI-101:csv:74,74,,Teflon,56,Baseline,29-Jul,8.1,1.445,60,11,8,41
+PSI-101:csv:75,75,,Teflon,57,High RT/R0 reburn sample,29-Jul,8.1,1.253,60,11,8,n/a
+PSI-101:csv:76,76,,Teflon,58,Baseline aging,30-Jul,8.1,1.445,60,11,8,34
+PSI-101:csv:77,77,,Teflon,58a,aged,30-Jul,8.1,1.445,,,,805
+PSI-101:csv:78,78,,Teflon,69,High temp aged STS det,24-Aug,8.1,1.45,60,720,8,745
+PSI-101:csv:79,79,,Teflon,79,Baseline aging,26-Aug,8.1,1.445,60,11,8,33
+PSI-101:csv:80,80,,Teflon,79a,aged,26-Aug,8.1,1.445,,,,560
+PSI-101:csv:81,81,,Teflon,81,High temp aging,26-Aug,8.1,1.45,60,11,8,30
+PSI-101:csv:82,82,,Teflon,81a,aged,27-Aug,8.1,1.45,,,,559
+PSI-101:csv:83,83,,Teflon,83,Mid temp aging,26-Aug,8.1,1.448,60,11,8,30
+PSI-101:csv:84,84,,Teflon,83a,aged,27-Aug,8.1,1.448,,,,557
+PSI-101:csv:85,85,,Teflon,89,Baseline STS det,30-Aug,8.1,1.445,60,11,8,31
+PSI-101:csv:86,86,,Teflon,100,No flow run w/ aging,8-Sep,0,1.45,60,11,8,29
+PSI-101:csv:87,87,,Teflon,100a,aged,8-Sep,0,1.45,,,,560
+PSI-101:csv:88,88,,Teflon,105,No flow run w/ aging,9-Sep,0,1.45,60,11,8,24
+PSI-101:csv:89,89,,Teflon,105a,aged,9-Sep,0,1.45,,,,559
+PSI-101:csv:90,90,,Teflon,111,low flow run w/ STS,9-Sep,2,1.45,60,11,8,43
+PSI-101:csv:91,91,,Pyrell,52,Baseline,22-Jul,8.1,1.22,60,11,8,n/a
+PSI-101:csv:92,92,,Pyrell,63,Baseline Aging,23-Aug,8.1,1.22,60,11,8,56
+PSI-101:csv:93,93,,Pyrell,63a,aged,23-Aug,8.1,1.22,,,,840
+PSI-101:csv:94,94,,Pyrell,64,High Temp aging,23-Aug,8.1,1.23,60,11,8,47
+PSI-101:csv:95,95,,Pyrell,64a,aged,23-Aug,8.1,1.23,,,,842
+PSI-101:csv:96,96,,Pyrell,71,High temp aged STS det,24-Aug,8.1,1.23,60,720,8,750
+PSI-101:csv:97,97,,Pyrell,74,Baseline Aging,26-Aug,8.1,1.22,60,11,8,48
+PSI-101:csv:98,98,,Pyrell,74a,aged,26-Aug,8.1,1.22,,,,623
+PSI-101:csv:99,99,,Pyrell,76,High Temp aging,26-Aug,8.1,1.23,60,11,8,51
+PSI-101:csv:100,100,,Pyrell,76a,aged,26-Aug,8.1,1.23,,,,625
+PSI-101:csv:101,101,,Pyrell,84,Mid Temp aging retry,30-Aug,8.1,1.225,60,11,8,53
+PSI-101:csv:102,102,,Pyrell,84a,aged,30-Aug,8.1,1.225,,,,632
+PSI-101:csv:103,103,,Pyrell,87,Baseline STS det,30-Aug,8.1,1.22,60,11,8,45
+PSI-101:csv:104,104,,Pyrell,95,No flow run w/ aging,7-Sep,0,1.22,60,11,8,38
+PSI-101:csv:105,105,,Pyrell,95a,aged,7-Sep,0,1.22,,,,n/a
+PSI-101:csv:106,106,,Pyrell,97,No flow run w/aging,8-Sep,0,1.23,60,11,8,48
+PSI-101:csv:107,107,,Pyrell,97a,aged,8-Sep,0,1.23,,,,624
+PSI-101:csv:108,108,,Pyrell,107,Low flow run w/aging,9-Sep,1,1.23,60,11,8,32
+PSI-101:csv:109,109,,Pyrell,107a,aged,9-Sep,1,1.23,,,,559
+PSI-101:csv:110,110,,Pyrell,113,low flow run w STS,9-Sep,2,1.23,60,11,8,31
