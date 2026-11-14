@@ -20,6 +20,7 @@ COPY research/sources/ research/sources/
 COPY scripts/embedding_worker.py scripts/render_page.py scripts/
 COPY deployment/ deployment/
 RUN /opt/knowledge/bin/python deployment/prepare.py
+COPY output/pdf/OrbitFlame_Project_Description.pdf api/wwwroot/submission/orbitflame-project-description.pdf
 ENV Data__Root=/app/data \
     Data__Python=/opt/knowledge/bin/python \
     Data__CacheRoot=/tmp/orbitflame-cache \

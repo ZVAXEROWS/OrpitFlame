@@ -25,6 +25,9 @@ backend/OrbitFlame.Api/Properties/
 !scripts/
 !scripts/embedding_worker.py
 !scripts/render_page.py
+!output/
+!output/pdf/
+!output/pdf/OrbitFlame_Project_Description.pdf
 **/.env
 **/.env.*
 **/appsettings.Local.json
