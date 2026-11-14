@@ -1,0 +1,6 @@
+sentence-transformers==5.7.0
+transformers==4.57.6
+PyMuPDF==1.26.7
+numpy==2.5.4
+xlrd==2.0.2
+openpyxl==3.1.5

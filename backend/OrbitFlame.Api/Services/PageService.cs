@@ -8,7 +8,8 @@ public sealed class PageService(DataPaths paths, KnowledgeService knowledge, ICo
     public bool Exists(string id, int page) => page > 0 && knowledge.Data.Documents.Any(d => d.Id == id) && File.Exists(paths.Page(id, page));
     public async Task<string> Render(string id, int page, CancellationToken cancellationToken)
     {
-        var target = Path.Combine(paths.Root, "cache", "pages", id, $"{page}.png"); if (File.Exists(target)) return target;
+        var cacheRoot = config["Data:CacheRoot"] ?? Path.Combine(paths.Root, "cache");
+        var target = Path.Combine(cacheRoot, "pages", id, $"{page}.png"); if (File.Exists(target)) return target;
         await _renderGate.WaitAsync(cancellationToken);
         try
         {

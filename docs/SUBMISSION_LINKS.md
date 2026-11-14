@@ -3,7 +3,7 @@
 - Interactive project: https://width-continued-finishing-perfume.trycloudflare.com/
 - Project description PDF: https://width-continued-finishing-perfume.trycloudflare.com/submission/orbitflame-project-description.pdf
 - Public evaluation report: https://width-continued-finishing-perfume.trycloudflare.com/submission/evaluation.html
-- Local final PDF: `output/pdf/OrbitFlame_Project_Description.pdf` (8 English pages).
+- Local final PDF: `output/pdf/OrbitFlame_Project_Description.pdf` (10 English pages; dedicated Research Assistant and Safety Insights pages).
 - Demo slides and official NASA team/project-page URL: supplied separately by the team.
 
 ## Availability
