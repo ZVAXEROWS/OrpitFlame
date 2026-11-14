@@ -11,12 +11,39 @@ class ApiException implements Exception {
 
 class ApiClient {
   final http.Client _client;
-  final String baseUrl;
+  String baseUrl;
+  final bool _runtimeConfiguration;
+  Future<void>? _configuration;
 
   ApiClient({http.Client? client, String? baseUrl})
     : _client = client ?? http.Client(),
+      _runtimeConfiguration = baseUrl == null &&
+          const bool.fromEnvironment('RUNTIME_API_CONFIG'),
       baseUrl = (baseUrl ?? const String.fromEnvironment('API_BASE_URL'))
           .replaceAll(RegExp(r'/$'), '');
+
+  Future<void> _configure() => _configuration ??= _loadConfiguration();
+
+  Future<void> _loadConfiguration() async {
+    if (!_runtimeConfiguration) return;
+    try {
+      final response = await _client.get(
+        Uri.base.resolve('/api-config.json').replace(
+          queryParameters: {'v': DateTime.now().millisecondsSinceEpoch.toString()},
+        ),
+      ).timeout(const Duration(seconds: 5));
+      if (response.statusCode != 200) return;
+      final configured = jsonDecode(response.body);
+      if (configured is! Map || configured['apiBaseUrl'] is! String) return;
+      final origin = Uri.tryParse(configured['apiBaseUrl'] as String);
+      if (origin == null || origin.scheme != 'https' || origin.host.isEmpty ||
+          origin.userInfo.isNotEmpty || origin.hasQuery || origin.hasFragment ||
+          (origin.path.isNotEmpty && origin.path != '/')) return;
+      baseUrl = origin.toString().replaceAll(RegExp(r'/$'), '');
+    } catch (_) {
+      // Preserve the compiled origin when optional hosting configuration fails.
+    }
+  }
 
   Uri uri(String path, [Map<String, String>? query]) =>
       (baseUrl.isEmpty ? Uri.base.resolve(path) : Uri.parse('$baseUrl$path'))
@@ -35,6 +62,7 @@ class ApiClient {
 
   Future<Json> _request(Future<http.Response> Function() send) async {
     try {
+      await _configure();
       final response = await send().timeout(const Duration(seconds: 90));
       if (response.statusCode == 429) {
         throw ApiException('Too many requests. Please wait a minute.');
