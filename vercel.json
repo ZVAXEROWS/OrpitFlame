@@ -1,4 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "container"
+  "framework": "container",
+  "redirects": [
+    {
+      "source": "/api/documents/flex/file",
+      "destination": "https://ntrs.nasa.gov/api/citations/20150023456/downloads/20150023456.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/api/documents/same-9cc54b8ea1b2472c1dd2/file",
+      "destination": "https://psi.nasa.gov/geode-py/ws/studies/PSI-101/download?file=PSI-101_Reports_SAME-R_Final+Report.pdf&version=1",
+      "permanent": false
+    }
+  ]
 }

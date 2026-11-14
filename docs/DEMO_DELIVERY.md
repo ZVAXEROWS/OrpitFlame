@@ -32,6 +32,6 @@ Set privately in the hosting configuration, using absolute server paths:
 - `Retrieval__Worker=<absolute path to scripts/embedding_worker.py>`
 - `Retrieval__ModelPath=<absolute path to data/indexes/model>`
 - `Groq__ApiKey=<set privately; never commit>`
-- `Groq__Model=openai/gpt-oss-120b` and `LlmProvider=groq`
+- `Groq__Model=openai/gpt-oss-120b` and `Llm__Provider=groq`
 
 The app uses same-origin API requests. No API key belongs in Flutter or public assets. Leave the normal generation limit at 12 requests per IP per minute. Grant the process read access to data/model and write access to the page-render cache. Verify `/api/health`, a semantic question, an original PDF page, a figure, and an AI answer before calling deployment complete.
