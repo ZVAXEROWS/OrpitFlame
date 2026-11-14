@@ -23,9 +23,12 @@ class ComparisonBloc extends Bloc<ComparisonEvent, ComparisonState> {
     if (event.investigationIds.length < 2) return;
 
     final version = ++_comparisonVersion;
+    _explanationVersion++;
     emit(
       state.copyWith(
         comparing: true,
+        answering: false,
+        clearComparison: true,
         clearComparisonError: true,
         clearExplanation: true,
       ),

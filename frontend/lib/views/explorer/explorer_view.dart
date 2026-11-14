@@ -1,13 +1,14 @@
-import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/constants/research_constants.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/error_box.dart';
+import '../../core/widgets/design_icon.dart';
 import '../../viewmodels/viewmodels.dart';
 import 'widgets/latest_seen_papers_panel.dart';
 import 'widgets/study_card.dart';
 import 'widgets/top_hero_section.dart';
+import 'widgets/research_topic_tabs.dart';
 
 class ExplorerView extends StatefulWidget {
   final bool isScrolled;
@@ -18,92 +19,200 @@ class ExplorerView extends StatefulWidget {
   State<ExplorerView> createState() => _ExplorerViewState();
 }
 
-class _ExplorerViewState extends State<ExplorerView> {
+class _ExplorerViewState extends State<ExplorerView>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _overviewController;
+  late final Animation<double> _overview;
   late final TextEditingController _searchController;
-  Timer? _debounce;
+  late String _lastStateQuery;
 
   @override
   void initState() {
     super.initState();
+    _overviewController = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 380),
+      value: widget.isScrolled ? 0 : 1,
+    );
+    _overview = CurvedAnimation(
+      parent: _overviewController,
+      curve: Curves.easeInOutCubic,
+    );
     final initialQuery = context.read<ExplorerBloc>().state.searchQuery;
     _searchController = TextEditingController(text: initialQuery);
+    _lastStateQuery = initialQuery;
+  }
+
+  @override
+  void didUpdateWidget(covariant ExplorerView oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.isScrolled != widget.isScrolled) {
+      if (MediaQuery.disableAnimationsOf(context)) {
+        _overviewController.value = widget.isScrolled ? 0 : 1;
+      } else if (widget.isScrolled) {
+        _overviewController.reverse();
+      } else {
+        _overviewController.forward();
+      }
+    }
   }
 
   @override
   void dispose() {
-    _debounce?.cancel();
+    _overviewController.dispose();
     _searchController.dispose();
     super.dispose();
   }
 
   void _onSearchChanged(String query) {
-    _debounce?.cancel();
-    _debounce = Timer(const Duration(milliseconds: 300), () {
-      context.read<ExplorerBloc>().add(ChangeSearchQuery(query));
-    });
+    // Submit complete questions; clearing the field restores the unfiltered catalog.
+    if (query.isEmpty &&
+        context.read<ExplorerBloc>().state.searchQuery.isNotEmpty) {
+      context.read<ExplorerBloc>().add(const ChangeSearchQuery(''));
+    }
+  }
+
+  void _submitSearch() {
+    context.read<ExplorerBloc>().add(
+      ChangeSearchQuery(_searchController.text.trim()),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     return BlocBuilder<ExplorerBloc, ExplorerState>(
       builder: (context, explorerState) {
+        if (_lastStateQuery != explorerState.searchQuery) {
+          _lastStateQuery = explorerState.searchQuery;
+          _searchController.value = TextEditingValue(
+            text: explorerState.searchQuery,
+            selection: TextSelection.collapsed(
+              offset: explorerState.searchQuery.length,
+            ),
+          );
+        }
         return BlocBuilder<SelectionBloc, SelectionState>(
           builder: (context, selectionState) {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Top section (disappears to the top when scrolled)
-                AnimatedSize(
-                  duration: const Duration(milliseconds: 320),
-                  curve: Curves.easeInOutCubic,
-                  child: widget.isScrolled
-                      ? const SizedBox.shrink()
-                      : AnimatedSlide(
-                          duration: const Duration(milliseconds: 320),
-                          curve: Curves.easeInOutCubic,
-                          offset: widget.isScrolled
-                              ? const Offset(0, -1)
-                              : Offset.zero,
-                          child: const Column(
-                            children: [
-                              TopHeroSection(),
-                              SizedBox(height: 24),
-                            ],
+                AnimatedBuilder(
+                  animation: _overview,
+                  child: const Column(
+                    children: [TopHeroSection(), SizedBox(height: 24)],
+                  ),
+                  builder: (context, child) {
+                    if (_overview.value == 0) return const SizedBox.shrink();
+                    return IgnorePointer(
+                      ignoring: widget.isScrolled,
+                      child: ClipRect(
+                        child: Align(
+                          alignment: Alignment.topCenter,
+                          heightFactor: _overview.value,
+                          child: FractionalTranslation(
+                            key: const Key('overview-slide'),
+                            translation: Offset(0, _overview.value - 1),
+                            child: child,
                           ),
                         ),
+                      ),
+                    );
+                  },
                 ),
 
-                // Category Tabs with indicator track
-                _buildCategoryTabs(context, explorerState.topic),
-                const SizedBox(height: 14),
-
-                // Search Bar row with Fuel family and orange badge
-                _buildSearchRow(context, explorerState, selectionState),
-                const SizedBox(height: 20),
-
-                // Main studies grid with optional right side panel
-                if (explorerState.loading)
-                  const LinearProgressIndicator(
-                    minHeight: 2,
-                    color: AppColors.terracotta,
-                  ),
-                if (explorerState.error != null)
-                  ErrorBox(
-                    message: explorerState.error!,
-                    onRetry: () => context
-                        .read<ExplorerBloc>()
-                        .add(const LoadInvestigations()),
-                  ),
-
-                if (!explorerState.loading &&
-                    explorerState.error == null &&
-                    explorerState.studies.isEmpty)
-                  _buildEmptyState(context, explorerState.topic),
-
-                if (!explorerState.loading &&
-                    explorerState.error == null &&
-                    explorerState.studies.isNotEmpty)
-                  _buildContentGrid(context, explorerState),
+                LayoutBuilder(
+                  builder: (context, constraints) {
+                    final wide = constraints.maxWidth >= 900;
+                    return AnimatedBuilder(
+                      animation: _overview,
+                      builder: (context, _) => ClipRect(
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Expanded(
+                              child: Container(
+                                padding: const EdgeInsets.all(18),
+                                decoration: BoxDecoration(
+                                  color: const Color(0xFFF7F7F7),
+                                  borderRadius: BorderRadius.circular(20),
+                                ),
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    _buildCategoryTabs(
+                                      context,
+                                      explorerState.topic,
+                                    ),
+                                    const SizedBox(height: 24),
+                                    _buildSearchRow(
+                                      context,
+                                      explorerState,
+                                      selectionState,
+                                    ),
+                                    const SizedBox(height: 30),
+                                    if (explorerState.loading)
+                                      const LinearProgressIndicator(
+                                        minHeight: 2,
+                                        color: AppColors.terracotta,
+                                      ),
+                                    if (explorerState.error != null)
+                                      ErrorBox(
+                                        message: explorerState.error!,
+                                        onRetry: () => context
+                                            .read<ExplorerBloc>()
+                                            .add(const LoadInvestigations()),
+                                      ),
+                                    if (!explorerState.loading &&
+                                        explorerState.error == null)
+                                      explorerState.studies.isEmpty
+                                          ? _buildEmptyState(
+                                              context,
+                                              explorerState.topic,
+                                            )
+                                          : _buildContentGrid(
+                                              context,
+                                              explorerState,
+                                            ),
+                                  ],
+                                ),
+                              ),
+                            ),
+                            if (wide && _overview.value > 0)
+                              SizedBox(
+                                key: const Key('history-reveal'),
+                                height: 628,
+                                width: 286 * _overview.value,
+                                child: OverflowBox(
+                                  alignment: Alignment.topLeft,
+                                  minWidth: 286,
+                                  maxWidth: 286,
+                                  child: IgnorePointer(
+                                    ignoring: widget.isScrolled,
+                                    child: Padding(
+                                      padding: const EdgeInsets.only(left: 20),
+                                      child: Container(
+                                        padding: const EdgeInsets.all(14),
+                                        decoration: BoxDecoration(
+                                          color: const Color(0xFFF7F7F7),
+                                          borderRadius: BorderRadius.circular(
+                                            20,
+                                          ),
+                                        ),
+                                        child: const SizedBox(
+                                          height: 600,
+                                          child: LatestSeenPapersPanel(),
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
+                ),
               ],
             );
           },
@@ -112,85 +221,15 @@ class _ExplorerViewState extends State<ExplorerView> {
     );
   }
 
-  Widget _buildCategoryTabs(BuildContext context, String currentTopic) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          physics: const BouncingScrollPhysics(),
-          child: Row(
-            children: researchTopics.entries.map((t) {
-              final isSelected = currentTopic == t.key;
-              final label = t.key == 'all' ? 'All researches' : t.value;
-
-              return Padding(
-                padding: const EdgeInsets.only(right: 10),
-                child: InkWell(
-                  onTap: () {
-                    context.read<ExplorerBloc>().add(ChangeTopic(t.key));
-                    context.read<ComparisonBloc>().add(const ResetComparison());
-                  },
-                  borderRadius: BorderRadius.circular(8),
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 18,
-                      vertical: 9,
-                    ),
-                    decoration: BoxDecoration(
-                      color: isSelected ? AppColors.terracotta : Colors.white,
-                      borderRadius: BorderRadius.circular(8),
-                      border: Border.all(
-                        color: isSelected
-                            ? AppColors.terracotta
-                            : AppColors.line,
-                      ),
-                    ),
-                    child: Text(
-                      label,
-                      style: TextStyle(
-                        fontSize: 11.5,
-                        fontWeight:
-                            isSelected ? FontWeight.w700 : FontWeight.w500,
-                        color: isSelected ? Colors.white : AppColors.ink,
-                      ),
-                    ),
-                  ),
-                ),
-              );
-            }).toList(),
-          ),
-        ),
-        const SizedBox(height: 8),
-        // Subtle track line with indicator
-        Container(
-          height: 3,
-          width: double.infinity,
-          decoration: BoxDecoration(
-            color: const Color(0xFFE5E7EB),
-            borderRadius: BorderRadius.circular(2),
-          ),
-          alignment: Alignment.centerLeft,
-          child: Container(
-            width: 110,
-            decoration: BoxDecoration(
-              color: AppColors.terracotta,
-              borderRadius: BorderRadius.circular(2),
-            ),
-          ),
-        ),
-      ],
-    );
-  }
+  Widget _buildCategoryTabs(BuildContext context, String currentTopic) =>
+      ResearchTopicTabs(currentTopic: currentTopic);
 
   Widget _buildSearchRow(
     BuildContext context,
     ExplorerState state,
     SelectionState selectionState,
   ) {
-    final badgeCount = selectionState.count > 0
-        ? selectionState.count
-        : (state.studies.isNotEmpty ? state.studies.length : 3);
+    final badgeCount = selectionState.count;
 
     return Row(
       children: [
@@ -206,10 +245,15 @@ class _ExplorerViewState extends State<ExplorerView> {
             padding: const EdgeInsets.symmetric(horizontal: 14),
             child: Row(
               children: [
-                const Icon(
-                  Icons.search,
-                  size: 18,
-                  color: AppColors.muted,
+                IconButton(
+                  tooltip: 'Search research',
+                  onPressed: _submitSearch,
+                  constraints: const BoxConstraints.tightFor(
+                    width: 30,
+                    height: 30,
+                  ),
+                  padding: EdgeInsets.zero,
+                  icon: const DesignIcon('imgGroup9', size: 21),
                 ),
                 const SizedBox(width: 8),
                 Expanded(
@@ -217,7 +261,7 @@ class _ExplorerViewState extends State<ExplorerView> {
                     controller: _searchController,
                     style: const TextStyle(fontSize: 12),
                     decoration: const InputDecoration(
-                      hintText: 'Search fuel, material, or investigation...',
+                      hintText: 'Ask a research question or search papers…',
                       hintStyle: TextStyle(
                         color: Color(0xFF9CA3AF),
                         fontSize: 12,
@@ -229,10 +273,8 @@ class _ExplorerViewState extends State<ExplorerView> {
                       isDense: true,
                     ),
                     onChanged: _onSearchChanged,
-                    onSubmitted: (val) {
-                      _debounce?.cancel();
-                      context.read<ExplorerBloc>().add(ChangeSearchQuery(val));
-                    },
+                    textInputAction: TextInputAction.search,
+                    onSubmitted: (_) => _submitSearch(),
                   ),
                 ),
                 // Fuel family pill inside/beside search
@@ -245,8 +287,15 @@ class _ExplorerViewState extends State<ExplorerView> {
                   itemBuilder: (context) => const [
                     PopupMenuItem(value: '', child: Text('All fuels')),
                     PopupMenuItem(value: 'solid', child: Text('Solid fuel')),
-                    PopupMenuItem(value: 'droplet', child: Text('Liquid droplets')),
+                    PopupMenuItem(
+                      value: 'droplet',
+                      child: Text('Liquid droplets'),
+                    ),
                     PopupMenuItem(value: 'gas_jet', child: Text('Gas flames')),
+                    PopupMenuItem(
+                      value: 'heated_materials',
+                      child: Text('Overheated materials'),
+                    ),
                   ],
                   child: Container(
                     padding: const EdgeInsets.symmetric(
@@ -312,60 +361,20 @@ class _ExplorerViewState extends State<ExplorerView> {
   Widget _buildContentGrid(BuildContext context, ExplorerState explorerState) {
     return LayoutBuilder(
       builder: (context, constraints) {
-        final wide = constraints.maxWidth >= 900;
-        final showRightPanel = !widget.isScrolled && wide;
-
-        return Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            // Center Studies Grid
-            Expanded(
-              child: LayoutBuilder(
-                builder: (context, c) {
-                  final columnWidth = c.maxWidth > 650
-                      ? (c.maxWidth - 16) / 2
-                      : c.maxWidth;
-
-                  return Wrap(
-                    spacing: 16,
-                    runSpacing: 16,
-                    children: explorerState.studies
-                        .map(
-                          (r) => SizedBox(
-                            width: columnWidth,
-                            child: StudyCard(ranked: r),
-                          ),
-                        )
-                        .toList(),
-                  );
-                },
-              ),
-            ),
-
-            // Right side panel (Latest Seen Papers) - slides right when scrolled
-            AnimatedSize(
-              duration: const Duration(milliseconds: 320),
-              curve: Curves.easeInOutCubic,
-              child: showRightPanel
-                  ? Row(
-                      children: [
-                        const SizedBox(width: 18),
-                        AnimatedSlide(
-                          duration: const Duration(milliseconds: 320),
-                          curve: Curves.easeInOutCubic,
-                          offset: widget.isScrolled
-                              ? const Offset(1.2, 0)
-                              : Offset.zero,
-                          child: const SizedBox(
-                            height: 600,
-                            child: LatestSeenPapersPanel(),
-                          ),
-                        ),
-                      ],
-                    )
-                  : const SizedBox.shrink(),
-            ),
-          ],
+        final columnWidth = constraints.maxWidth > 650
+            ? (constraints.maxWidth - 16) / 2
+            : constraints.maxWidth;
+        return Wrap(
+          spacing: 16,
+          runSpacing: 16,
+          children: explorerState.studies
+              .map(
+                (r) => SizedBox(
+                  width: columnWidth,
+                  child: StudyCard(ranked: r),
+                ),
+              )
+              .toList(),
         );
       },
     );
@@ -384,14 +393,20 @@ class _ExplorerViewState extends State<ExplorerView> {
         const Icon(Icons.travel_explore, color: AppColors.muted, size: 32),
         const SizedBox(height: 12),
         Text(
-          topic == 'detection'
+          topic == 'detection' &&
+                  !context.read<ExplorerBloc>().state.catalog.any(
+                    (s) => s.researchTopics.contains('detection'),
+                  )
               ? 'A research gap, not a guessed answer.'
               : 'No studies match these filters.',
           style: Theme.of(context).textTheme.titleMedium,
         ),
         const SizedBox(height: 8),
         Text(
-          topic == 'detection'
+          topic == 'detection' &&
+                  !context.read<ExplorerBloc>().state.catalog.any(
+                    (s) => s.researchTopics.contains('detection'),
+                  )
               ? 'This catalog does not yet include a detector-performance study. SPICE studies smoke formation, which is a different question.'
               : 'Try a broader term or clear a fuel-family filter. Unknown coverage is shown explicitly.',
           style: const TextStyle(color: AppColors.muted, fontSize: 13),

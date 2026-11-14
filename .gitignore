@@ -21,3 +21,12 @@ backend/OrbitFlame.Api/wwwroot/
 # Downloaded SAME measurement workbooks; regenerate with research/tools/fetch_same.py.
 research/sources/same/PSI-*/
 research/sources/same/*.tmp
+
+# Reproducible knowledge artifacts; rebuild from data/manifest.json.
+data/raw/*.pdf
+data/processed/pages/
+data/processed/figures/
+data/indexes/
+data/cache/
+
+data/raw/same/

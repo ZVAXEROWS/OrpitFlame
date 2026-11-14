@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/error_box.dart';
@@ -18,6 +18,7 @@ class AssistantView extends StatefulWidget {
 
 class _AssistantViewState extends State<AssistantView> {
   late final TextEditingController _questionController;
+  bool restrictToSelection = true;
 
   static const List<String> sampleQuestions = [
     'What caused fuel needle contamination in FLEX?',
@@ -42,7 +43,7 @@ class _AssistantViewState extends State<AssistantView> {
     context.read<AssistantBloc>().add(
       AskQuestion(
         question: _questionController.text,
-        investigationIds: selectionState.studyIds,
+        investigationIds: restrictToSelection ? selectionState.studyIds : [],
       ),
     );
   }
@@ -146,23 +147,28 @@ class _AssistantViewState extends State<AssistantView> {
         ),
         const SizedBox(height: 20),
         Text(
-          selectionState.selectedStudies.isEmpty
-              ? 'Searching all three indexed reports · English questions'
+          (!restrictToSelection || selectionState.selectedStudies.isEmpty)
+              ? 'Searching indexed reports and source tables · English questions'
               : 'Restricted to selected studies: ${selectionState.studiesList.map((s) => s.shortName).join(', ')}',
           style: const TextStyle(color: AppColors.muted, fontSize: 12),
         ),
         if (selectionState.selectedStudies.isNotEmpty)
           TextButton(
             onPressed: () {
-              context.read<SelectionBloc>().add(const ClearSelection());
-              context.read<ComparisonBloc>().add(const ResetComparison());
+              setState(() => restrictToSelection = !restrictToSelection);
+              context.read<AssistantBloc>().add(const ClearAnswer());
             },
-            child: const Text('Search all reports instead'),
+            child: Text(
+              restrictToSelection
+                  ? 'Search all reports instead'
+                  : 'Search selected papers instead',
+            ),
           ),
         const SizedBox(height: 16),
         FilledButton.icon(
-          onPressed:
-              assistantState.answering ? null : () => _submitQuestion(context),
+          onPressed: assistantState.answering
+              ? null
+              : () => _submitQuestion(context),
           icon: assistantState.answering
               ? const SizedBox(
                   width: 16,
@@ -180,4 +186,3 @@ class _AssistantViewState extends State<AssistantView> {
     ),
   );
 }
-

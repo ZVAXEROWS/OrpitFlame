@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -7,6 +7,7 @@ import 'data/repositories/research_repository.dart';
 import 'data/repositories/research_repository_impl.dart';
 import 'data/services/api_client.dart';
 import 'viewmodels/viewmodels.dart';
+import 'viewmodels/library/library_cubit.dart';
 import 'views/workspace_page.dart';
 
 export 'views/workspace_page.dart';
@@ -34,7 +35,8 @@ class _OrbitFlameAppState extends State<OrbitFlameApp> {
   @override
   void initState() {
     super.initState();
-    _repository = widget.repository ??
+    _repository =
+        widget.repository ??
         ResearchRepositoryImpl(apiClient: widget.api ?? ApiClient());
   }
 
@@ -52,15 +54,13 @@ class _OrbitFlameAppState extends State<OrbitFlameApp> {
       value: _repository,
       child: MultiBlocProvider(
         providers: [
-          BlocProvider<NavigationCubit>(
-            create: (_) => NavigationCubit(),
-          ),
-          BlocProvider<SelectionBloc>(
-            create: (_) => SelectionBloc(),
-          ),
+          BlocProvider<LibraryCubit>(create: (_) => LibraryCubit()),
+          BlocProvider<NavigationCubit>(create: (_) => NavigationCubit()),
+          BlocProvider<SelectionBloc>(create: (_) => SelectionBloc()),
           BlocProvider<ExplorerBloc>(
-            create: (_) => ExplorerBloc(repository: _repository)
-              ..add(const LoadInvestigations()),
+            create: (_) =>
+                ExplorerBloc(repository: _repository)
+                  ..add(const LoadInvestigations()),
           ),
           BlocProvider<ComparisonBloc>(
             create: (_) => ComparisonBloc(repository: _repository),
@@ -69,8 +69,9 @@ class _OrbitFlameAppState extends State<OrbitFlameApp> {
             create: (_) => AssistantBloc(repository: _repository),
           ),
           BlocProvider<SourceLibraryBloc>(
-            create: (_) => SourceLibraryBloc(repository: _repository)
-              ..add(const LoadDocuments()),
+            create: (_) =>
+                SourceLibraryBloc(repository: _repository)
+                  ..add(const LoadDocuments()),
           ),
           BlocProvider<FlexBloc>(
             create: (_) => FlexBloc(repository: _repository),

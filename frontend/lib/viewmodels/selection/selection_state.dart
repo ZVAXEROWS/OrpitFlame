@@ -5,10 +5,7 @@ class SelectionState extends Equatable {
   final Map<String, Study> selectedStudies;
   final String? noticeMessage;
 
-  const SelectionState({
-    this.selectedStudies = const {},
-    this.noticeMessage,
-  });
+  const SelectionState({this.selectedStudies = const {}, this.noticeMessage});
 
   bool isSelected(String studyId) => selectedStudies.containsKey(studyId);
   int get count => selectedStudies.length;
@@ -29,4 +26,3 @@ class SelectionState extends Equatable {
   @override
   List<Object?> get props => [selectedStudies, noticeMessage];
 }
-

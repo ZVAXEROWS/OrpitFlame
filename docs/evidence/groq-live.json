@@ -1,0 +1,535 @@
+{
+  "mode": "ai_rag",
+  "status": "Groq (openai/gpt-oss-20b) answer with validated source IDs and verbatim support quotes. Inspect the cited sources.",
+  "sections": [
+    {
+      "heading": "Answer",
+      "text": "In the FLEX experiment, the FOMA is the Fuel and Oxidizer Mixing Apparatus, which supplies and controls the gases that fill the Combustion Integrated Rack chamber.",
+      "evidenceIds": [
+        "flex:p9:c1"
+      ],
+      "figureIds": [],
+      "supports": [
+        {
+          "evidenceId": "flex:p9:c1",
+          "quote": "The CIR facility can accurately control the ambient environ- ment inside the chamber. This capability is provided by the Fuel and Oxidizer Mixing Apparatus (FOMA)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "flex:p9:c1",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 9 / printed page 3",
+      "text": "NASA/TP\u20142015-216046 3 Figure 1.\u2014Astronaut Mike Fincke to the left of the Combustion Integrated Rack (CIR) facility shortly after it was installed in the Destiny module of the International Space Station (ISS). less than that depending on a rigorous (and very conservative) safety analysis. For the FLEX experiments, this analysis reduced the maximum working pressures to approximately 3 atm. The interior of the CIR chamber contains the mechanical, fluid, and electrical interfaces necessary to mount experiment-specific hardware inside the chamber. The CIR facility can accurately control the ambient environ- ment inside the chamber. This capability is provided by the Fuel and Oxidizer Mixing Apparatus (FOMA). The FOMA consists of gas bottles, a connection for ISS nitrogen connected through a series of valves, pressure transducers, and mass flow controllers to the combustion chamber. The contents of the chamber can be evacuated via a vacuum pump connected to the ISS overboard vent.",
+      "documentId": "flex",
+      "pdfPage": 9,
+      "regions": [
+        {
+          "x": 44.04,
+          "y": 743.45,
+          "width": 105.06,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 304.31,
+          "y": 743.45,
+          "width": 4.980000000000018,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 57.6,
+          "y": 406.63,
+          "width": 198.20000000000002,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 65.76,
+          "y": 417.07,
+          "width": 215.16000000000003,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 65.76,
+          "y": 427.39,
+          "width": 172.76,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 65.76,
+          "y": 437.71,
+          "width": 133.54000000000002,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 43.2,
+          "y": 470.69,
+          "width": 251.95,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.2,
+          "y": 482.69,
+          "width": 64.77999999999999,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 114.37,
+          "y": 482.69,
+          "width": 180.74,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.2,
+          "y": 494.81,
+          "width": 252.06,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.2,
+          "y": 506.82,
+          "width": 24.809999999999988,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 76.2,
+          "y": 506.82,
+          "width": 218.97000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.19,
+          "y": 518.94,
+          "width": 251.89,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 531.06,
+          "width": 199.54,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.54,
+          "y": 543.06,
+          "width": 242.6,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 555.18,
+          "width": 98.85999999999999,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 144,
+          "y": 555.18,
+          "width": 151.10999999999996,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 567.3,
+          "width": 168.22,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 213.95,
+          "y": 567.3,
+          "width": 81.25999999999999,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 579.31,
+          "width": 251.94,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 591.43,
+          "width": 252.10999999999996,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 603.43,
+          "width": 164.49,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 212.26,
+          "y": 603.43,
+          "width": 82.90000000000003,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 615.55,
+          "width": 252.02000000000004,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.18,
+          "y": 627.67,
+          "width": 79.65,
+          "height": 13.090000000000032
+        }
+      ],
+      "figures": [
+        {
+          "id": "flex-p9-b2",
+          "documentId": "flex",
+          "pdfPage": 9,
+          "caption": "Figure 1.\u2014Astronaut Mike Fincke to the left of the Combustion Integrated Rack (CIR) facility shortly after it was installed in the Destiny module of the International Space Station (ISS). less than that depending on a rigorous (and very conservative) safety analysis. For the FLEX experiments, this analysis reduced the maximum working pressures to approximately 3 atm. The interior of the CIR chamber contains the mechanical, fluid, and electrical interfaces necessary to mount experiment-specific hardware inside the chamber. The CIR facility can accurately control the ambient environ- ment inside the chamber. This capability is provided by the Fuel and Oxidizer Mixing Apparatus (FOMA). The FOMA consists of gas bottles, a connection for ISS nitrogen connected through a series of valves, pressure transducers, and mass flow controllers to the combustion chamber. The contents of the chamber can be evacuated via a vacuum pump connected to the ISS overboard vent. The hardware for the FLEX experiments, the MDCA, is pictured in Figure 2 and shown schematically in Figure 3. The MDCA facility, which is described in detail elsewhere (Robbins and Shinn, 2010), is based on the design of the space shuttle Droplet Combustion Experiment (DCE, Nayagam et al., 1998).",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "flex-p9-b2.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        },
+        {
+          "id": "flex-p9-b4",
+          "documentId": "flex",
+          "pdfPage": 9,
+          "caption": "Figure 2.\u2014Multi-User Droplet Combustion Apparatus (MDCA) with hardware installed in the Combustion Integrated Rack (CIR).",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "flex-p9-b4.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        },
+        {
+          "id": "flex-p9-b5",
+          "documentId": "flex",
+          "pdfPage": 9,
+          "caption": "Figure 3.\u2014Multi-User Droplet Combustion Apparatus (MDCA) looking down from the top, with hardware installed in the Combustion Integrated Rack (CIR). The MDCA can deploy both free and fiber-supported droplets in a quiescent microgravity environment. Stainless-steel tubes with 250-\u00b5m outside diameters and specially treated ends are used for the deployment. Each needle is connected via flexible Teflon (DuPont) tubing to a fuel reservoir, or cartridge, which consists of a gas-tight syringe connected to a remotely actuated, gas-tight solenoid valve. The crew can easily replace the two reservoirs mounted in the MDCA during nominal operations. For the experiments reported herein, each reservoir contained one of the experiment fuels\u2014heptane or methanol. The amount of fuel put in the syringe was a function of the detailed safety analysis, approxi- mately 2.5 ml for methanol and 1.25 ml for heptane.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "flex-p9-b5.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ],
+      "datasetId": null,
+      "sourceRow": null,
+      "assetId": null
+    },
+    {
+      "id": "flex:p8:c5",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 8 / printed page 2",
+      "text": "This greatly facilitates both computational and theoretical descriptions of the problem, thereby enhancing understanding of experimental results, which becomes much more difficult, uncertain, and inaccurate in multidimensional situations. Natural convection, however, destroys the spherical symmetry of combustion in normal gravity, as was quite evident in the earliest experiments of Hall and Diederichsen (1953) and Goldsmith (1956). Kumagai and Isoda (1956) were the first to realize that microgravity experiments afforded the opportunity to achieve spherical symmetry\u2014a fact that NASA has taken advantage of in fundamental combustion investigations for a number of years (Williams, 1981; Dietrich et al., 1996; Nayagam et al., 1998). The Flame Extinguishment Experiment (FLEX) is a droplet combustion experiment performed on the International Space Station (ISS). FLEX is the first experiment in the multipurpose facility developed at the NASA Glenn Research Center\u2014the Combustion Integrated Rack (CIR).",
+      "documentId": "flex",
+      "pdfPage": 8,
+      "regions": [
+        {
+          "x": 43.19,
+          "y": 692.11,
+          "width": 252.14,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 70.99,
+          "width": 251.92000000000002,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.79,
+          "y": 83.11,
+          "width": 251.96999999999997,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.79,
+          "y": 95.12,
+          "width": 251.95999999999998,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.79,
+          "y": 107.24,
+          "width": 252.07,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.79,
+          "y": 119.24,
+          "width": 251.85999999999996,
+          "height": 13.08999999999999
+        },
+        {
+          "x": 316.79,
+          "y": 131.36,
+          "width": 251.94,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.79,
+          "y": 143.48,
+          "width": 74.37,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 393.94,
+          "y": 143.48,
+          "width": 174.91000000000003,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.8,
+          "y": 155.48,
+          "width": 252.07999999999998,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.8,
+          "y": 167.6,
+          "width": 252.07999999999998,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.81,
+          "y": 179.73,
+          "width": 251.85999999999996,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.81,
+          "y": 191.73,
+          "width": 252.13999999999993,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.81,
+          "y": 203.85,
+          "width": 91.17000000000002,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 326.17,
+          "y": 215.85,
+          "width": 242.65000000000003,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.81,
+          "y": 227.97,
+          "width": 251.97999999999996,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.81,
+          "y": 240.09,
+          "width": 54.329999999999984,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 373.69,
+          "y": 240.09,
+          "width": 195.08999999999997,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.81,
+          "y": 252.1,
+          "width": 251.98999999999995,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 316.82,
+          "y": 264.22,
+          "width": 151.78000000000003,
+          "height": 13.089999999999975
+        }
+      ],
+      "figures": [],
+      "datasetId": null,
+      "sourceRow": null,
+      "assetId": null
+    },
+    {
+      "id": "catalog:PSI-69:1",
+      "title": "Flame Extinguishment Experiment",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-69",
+      "location": "Reviewed investigation metadata",
+      "text": "Flame Extinguishment Experiment (FLEX). Studies liquid-fuel droplet combustion and extinction under controlled atmospheres in microgravity, including suppressant dilution.",
+      "documentId": null,
+      "pdfPage": null,
+      "regions": [],
+      "figures": [],
+      "datasetId": null,
+      "sourceRow": null,
+      "assetId": null
+    },
+    {
+      "id": "flex:p11:c2",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 11 / printed page 5",
+      "text": "Personnel at the Telescience Support Center (TSC) at Glenn controlled all functions of the FLEX experiments. Test-point operations typi- cally required three operators, two controlling the functions of the CIR, and one dedicated to the MDCA. In addition, for most tests a representative of the science team was present to help make any necessary real-time decisions regarding the testing. The sequence for test-point operations follows: (1) Activate the CIR. The CIR operators activated the rack and performed all housekeeping necessary for test-point operations. (2) Operate the FOMA. The CIR operators operated the FOMA to fill the CIR chamber to the appropriate ambient pressure and gas composition. During these operations, the CIR and ground computers recorded in detail the pressure history during the fill and evacuation procedures so that the actual chamber composition could be computed a posteriori. (3) Activate the MDCA.",
+      "documentId": "flex",
+      "pdfPage": 11,
+      "regions": [
+        {
+          "x": 255.72,
+          "y": 215.59,
+          "width": 39.48999999999998,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 43.2,
+          "y": 227.47,
+          "width": 252.01000000000005,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 43.2,
+          "y": 239.35,
+          "width": 143.25,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 188.77,
+          "y": 239.35,
+          "width": 106.38000000000002,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 43.19,
+          "y": 251.12,
+          "width": 252.07,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 263,
+          "width": 167.75,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 213.36,
+          "y": 263,
+          "width": 81.83999999999997,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 274.88,
+          "width": 252.06,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 286.65,
+          "width": 251.82999999999998,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 298.53,
+          "width": 188.53000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 52.53,
+          "y": 322.22,
+          "width": 92.37,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 147.44,
+          "y": 322.41,
+          "width": 147.66000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.16,
+          "y": 334.17,
+          "width": 251.91,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 345.94,
+          "width": 44.13000000000001,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 52.54,
+          "y": 357.39,
+          "width": 107.02000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 163.42,
+          "y": 357.58,
+          "width": 131.74000000000004,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 369.34,
+          "width": 251.91000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.19,
+          "y": 380.92,
+          "width": 120.33000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 165.59,
+          "y": 381.11,
+          "width": 129.65,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.19,
+          "y": 392.87,
+          "width": 252.05,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 404.63,
+          "width": 251.89,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 416.39,
+          "width": 215.25,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 52.53,
+          "y": 427.85,
+          "width": 109.04999999999998,
+          "height": 13.279999999999973
+        }
+      ],
+      "figures": [],
+      "datasetId": null,
+      "sourceRow": null,
+      "assetId": null
+    }
+  ]
+}

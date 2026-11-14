@@ -59,6 +59,24 @@ class Study extends Equatable {
     csvRowCount: json['csvRowCount'] as int,
   );
 
+  Json toJson() => {
+    'id': id,
+    'shortName': shortName,
+    'title': title,
+    'doi': doi,
+    'fuelFamily': fuelFamily,
+    'summary': summary,
+    'dataAvailability': dataAvailability,
+    'researchTopics': researchTopics,
+    'materials': materials,
+    'variables': variables,
+    'measurementTypes': measurementTypes,
+    'csvFields': csvFields,
+    'limitations': limitations,
+    'evidence': evidence.map((e) => e.toJson()).toList(),
+    'csvRowCount': csvRowCount,
+  };
+
   @override
   List<Object?> get props => [
     id,
@@ -78,4 +96,3 @@ class Study extends Equatable {
     csvRowCount,
   ];
 }
-

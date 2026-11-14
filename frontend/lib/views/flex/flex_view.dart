@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/url_launcher_utils.dart';
@@ -22,6 +22,12 @@ class FlexView extends StatelessWidget {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            TextButton.icon(
+              onPressed: () => context.read<NavigationCubit>().setPage(5),
+              icon: const Icon(Icons.arrow_back, size: 18),
+              label: const Text('Back to Safety Insights'),
+            ),
+            const SizedBox(height: 12),
             _buildPageTitle(
               'FLEX measurement explorer',
               'A small, source-checked view of reported droplet burning data.',
@@ -44,9 +50,8 @@ class FlexView extends StatelessWidget {
             if (flexState.error != null)
               ErrorBox(
                 message: flexState.error!,
-                onRetry: () => context
-                    .read<FlexBloc>()
-                    .add(const LoadFlexExperiments()),
+                onRetry: () =>
+                    context.read<FlexBloc>().add(const LoadFlexExperiments()),
               ),
             if (flexState.records == null && flexState.error == null)
               const LinearProgressIndicator(),
@@ -169,4 +174,3 @@ class FlexView extends StatelessWidget {
     ),
   );
 }
-

@@ -10,4 +10,3 @@ abstract class FlexEvent extends Equatable {
 class LoadFlexExperiments extends FlexEvent {
   const LoadFlexExperiments();
 }
-

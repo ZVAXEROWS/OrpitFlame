@@ -22,16 +22,9 @@ class FlexBloc extends Bloc<FlexEvent, FlexState> {
 
     try {
       final records = await _repository.getFlexExperiments();
-      emit(state.copyWith(
-        loading: false,
-        records: records,
-      ));
+      emit(state.copyWith(loading: false, records: records));
     } catch (failure) {
-      emit(state.copyWith(
-        loading: false,
-        error: '$failure',
-      ));
+      emit(state.copyWith(loading: false, error: '$failure'));
     }
   }
 }
-

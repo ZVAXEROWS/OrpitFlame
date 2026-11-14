@@ -11,10 +11,7 @@ class AskQuestion extends AssistantEvent {
   final String question;
   final List<String> investigationIds;
 
-  const AskQuestion({
-    required this.question,
-    required this.investigationIds,
-  });
+  const AskQuestion({required this.question, required this.investigationIds});
 
   @override
   List<Object?> get props => [question, investigationIds];
@@ -23,4 +20,3 @@ class AskQuestion extends AssistantEvent {
 class ClearAnswer extends AssistantEvent {
   const ClearAnswer();
 }
-

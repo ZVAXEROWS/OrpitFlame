@@ -1,0 +1,26 @@
+{
+  "kind": "targeted_regression_only",
+  "notFullRerun": true,
+  "planned": 32,
+  "completed": 32,
+  "passed": 22,
+  "failures": [
+    "in-041",
+    "in-062",
+    "in-065",
+    "in-069",
+    "in-071",
+    "in-074",
+    "in-075",
+    "in-077",
+    "in-078",
+    "in-099"
+  ],
+  "changes": [
+    "named-study source scope",
+    "reviewed metadata expansion",
+    "deduplicated figure context",
+    "larger bounded output budget",
+    "complete recorded-field qualifiers"
+  ]
+}

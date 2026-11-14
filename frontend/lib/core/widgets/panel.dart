@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../theme/app_colors.dart';
 
 class Panel extends StatelessWidget {
@@ -22,4 +22,3 @@ class Panel extends StatelessWidget {
     child: child,
   );
 }
-

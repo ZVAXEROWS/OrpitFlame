@@ -36,4 +36,3 @@ class ExplainComparison extends ComparisonEvent {
 class ResetComparison extends ComparisonEvent {
   const ResetComparison();
 }
-

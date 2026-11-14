@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'app_colors.dart';
 
 ThemeData appTheme() => ThemeData(
@@ -9,7 +9,7 @@ ThemeData appTheme() => ThemeData(
     surface: Colors.white,
   ),
   scaffoldBackgroundColor: AppColors.canvas,
-  fontFamily: 'Arial',
+  fontFamily: 'Inter',
   textTheme: const TextTheme(
     bodyMedium: TextStyle(fontSize: 14, color: AppColors.ink, height: 1.5),
     bodySmall: TextStyle(fontSize: 12, color: AppColors.muted, height: 1.5),
@@ -55,4 +55,3 @@ ThemeData appTheme() => ThemeData(
     ),
   ),
 );
-

@@ -6,6 +6,19 @@ class SelectionBloc extends Bloc<SelectionEvent, SelectionState> {
   static const int maxSelections = 3;
 
   SelectionBloc() : super(const SelectionState()) {
+    on<SetStudySelection>((event, emit) {
+      if (event.studies.map((s) => s.id).toSet().length !=
+              event.studies.length ||
+          event.studies.length > maxSelections) {
+        return;
+      }
+      emit(
+        state.copyWith(
+          selectedStudies: {for (final s in event.studies) s.id: s},
+          clearNotice: true,
+        ),
+      );
+    });
     on<ToggleStudySelection>(_onToggleStudy);
     on<RemoveStudySelection>(_onRemoveStudy);
     on<ClearSelection>(_onClearSelection);
@@ -21,20 +34,12 @@ class SelectionBloc extends Bloc<SelectionEvent, SelectionState> {
 
     if (current.containsKey(study.id)) {
       current.remove(study.id);
-      emit(state.copyWith(
-        selectedStudies: current.cast(),
-        clearNotice: true,
-      ));
+      emit(state.copyWith(selectedStudies: current.cast(), clearNotice: true));
     } else if (current.length < maxSelections) {
       current[study.id] = study;
-      emit(state.copyWith(
-        selectedStudies: current.cast(),
-        clearNotice: true,
-      ));
+      emit(state.copyWith(selectedStudies: current.cast(), clearNotice: true));
     } else {
-      emit(state.copyWith(
-        noticeMessage: 'Select up to three investigations.',
-      ));
+      emit(state.copyWith(noticeMessage: 'Select up to three investigations.'));
     }
   }
 
@@ -44,16 +49,10 @@ class SelectionBloc extends Bloc<SelectionEvent, SelectionState> {
   ) {
     final current = Map<String, dynamic>.from(state.selectedStudies);
     current.remove(event.studyId);
-    emit(state.copyWith(
-      selectedStudies: current.cast(),
-      clearNotice: true,
-    ));
+    emit(state.copyWith(selectedStudies: current.cast(), clearNotice: true));
   }
 
-  void _onClearSelection(
-    ClearSelection event,
-    Emitter<SelectionState> emit,
-  ) {
+  void _onClearSelection(ClearSelection event, Emitter<SelectionState> emit) {
     emit(const SelectionState());
   }
 
@@ -64,4 +63,3 @@ class SelectionBloc extends Bloc<SelectionEvent, SelectionState> {
     emit(state.copyWith(clearNotice: true));
   }
 }
-

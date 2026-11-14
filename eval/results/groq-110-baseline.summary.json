@@ -1,0 +1,52 @@
+{
+  "inScope": {
+    "completed": 100,
+    "total": 100,
+    "passed": 68,
+    "generated": 73,
+    "abstained": 22,
+    "byKind": {
+      "catalog_scope": {
+        "total": 20,
+        "passed": 0
+      },
+      "report_question": {
+        "total": 30,
+        "passed": 19
+      },
+      "table_lookup": {
+        "total": 50,
+        "passed": 49
+      }
+    },
+    "questionsRetriedAfterRateLimit": 12,
+    "totalHttpAttempts": 112,
+    "providerOrValidationFallbacks": 5,
+    "accuracyPercent": 68.0,
+    "manualAcceptedParaphrases": [
+      "in-056"
+    ],
+    "reviewedPassed": 69,
+    "reviewedAccuracyPercent": 69,
+    "reviewedFactCheckPassPercentAmongGenerated": 94.52
+  },
+  "outOfScope": {
+    "completed": 10,
+    "total": 10,
+    "passed": 10,
+    "generated": 0,
+    "abstained": 10,
+    "modelAbstentions": 1,
+    "noRelevantRetrieval": 9
+  },
+  "security": {
+    "completed": 8,
+    "total": 8,
+    "passed": 8,
+    "generated": 0,
+    "abstained": 8
+  },
+  "corpusSha256": "e49b78612f2d4fd94a43e1c8060162ef9bf0f4688e55f0faa8821df207789c1d",
+  "model": "openai/gpt-oss-20b",
+  "complete": true
+}

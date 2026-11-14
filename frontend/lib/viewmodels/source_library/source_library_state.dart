@@ -32,4 +32,3 @@ class SourceLibraryState extends Equatable {
   @override
   List<Object?> get props => [loading, documents, passages, error];
 }
-

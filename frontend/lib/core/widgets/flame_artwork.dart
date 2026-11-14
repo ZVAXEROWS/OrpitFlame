@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FlameArtwork extends StatelessWidget {
   const FlameArtwork({super.key});
@@ -61,4 +61,3 @@ class _FlamePainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
-

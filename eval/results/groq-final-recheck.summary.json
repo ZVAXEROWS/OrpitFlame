@@ -1,0 +1,23 @@
+{
+  "kind": "targeted_regression_only",
+  "notFullRerun": true,
+  "planned": 10,
+  "completed": 10,
+  "passed": 2,
+  "failures": [
+    "in-041",
+    "in-065",
+    "in-069",
+    "in-074",
+    "in-075",
+    "in-077",
+    "in-078",
+    "in-099"
+  ],
+  "changes": [
+    "hypothesis-section prioritization",
+    "contents/figure-list exclusion",
+    "report-vs-row intent weighting",
+    "contiguous support quotes"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "baseline": "groq-110-baseline",
+  "ids": [
+    "in-041",
+    "in-062",
+    "in-065",
+    "in-069",
+    "in-071",
+    "in-074",
+    "in-075",
+    "in-077",
+    "in-078",
+    "in-099"
+  ],
+  "changes": [
+    "hypothesis-section prioritization",
+    "contents/figure-list exclusion",
+    "report-vs-row intent weighting",
+    "contiguous support quotes"
+  ]
+}

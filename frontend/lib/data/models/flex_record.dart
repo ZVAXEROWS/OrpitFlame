@@ -52,4 +52,3 @@ class FlexRecord extends Equatable {
     pdfPage,
   ];
 }
-

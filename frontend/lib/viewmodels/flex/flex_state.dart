@@ -6,11 +6,7 @@ class FlexState extends Equatable {
   final List<FlexRecord>? records;
   final String? error;
 
-  const FlexState({
-    this.loading = false,
-    this.records,
-    this.error,
-  });
+  const FlexState({this.loading = false, this.records, this.error});
 
   FlexState copyWith({
     bool? loading,
@@ -28,4 +24,3 @@ class FlexState extends Equatable {
   @override
   List<Object?> get props => [loading, records, error];
 }
-

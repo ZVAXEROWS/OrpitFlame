@@ -10,4 +10,3 @@ abstract class SourceLibraryEvent extends Equatable {
 class LoadDocuments extends SourceLibraryEvent {
   const LoadDocuments();
 }
-

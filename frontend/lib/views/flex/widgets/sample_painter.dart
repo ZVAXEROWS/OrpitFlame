@@ -1,5 +1,5 @@
 import 'dart:math' as math;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../data/models/models.dart';
 
@@ -73,4 +73,3 @@ class SamplePainter extends CustomPainter {
   bool shouldRepaint(covariant SamplePainter oldDelegate) =>
       oldDelegate.records != records;
 }
-

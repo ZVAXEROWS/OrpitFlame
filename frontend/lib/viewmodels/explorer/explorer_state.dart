@@ -63,4 +63,3 @@ class ExplorerState extends Equatable {
     error,
   ];
 }
-

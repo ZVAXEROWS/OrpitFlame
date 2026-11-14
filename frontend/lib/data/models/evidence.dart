@@ -10,6 +10,11 @@ class Evidence extends Equatable {
   final String text;
   final String? documentId;
   final int? pdfPage;
+  final String? datasetId;
+  final int? sourceRow;
+  final String? assetId;
+  final List<Json> regions;
+  final List<Json> figures;
 
   const Evidence({
     required this.id,
@@ -19,6 +24,11 @@ class Evidence extends Equatable {
     required this.text,
     this.documentId,
     this.pdfPage,
+    this.datasetId,
+    this.sourceRow,
+    this.assetId,
+    this.regions = const [],
+    this.figures = const [],
   });
 
   factory Evidence.fromJson(Json json) => Evidence(
@@ -29,6 +39,11 @@ class Evidence extends Equatable {
     text: json['text'] as String,
     documentId: json['documentId'] as String?,
     pdfPage: json['pdfPage'] as int?,
+    datasetId: json['datasetId'] as String?,
+    sourceRow: json['sourceRow'] as int?,
+    assetId: json['assetId'] as String?,
+    regions: (json['regions'] as List? ?? []).cast<Json>(),
+    figures: (json['figures'] as List? ?? []).cast<Json>(),
   );
 
   Json toJson() => {
@@ -37,8 +52,13 @@ class Evidence extends Equatable {
     'url': url,
     'location': location,
     'text': text,
+    'regions': regions,
+    'figures': figures,
     if (documentId != null) 'documentId': documentId,
     if (pdfPage != null) 'pdfPage': pdfPage,
+    if (datasetId != null) 'datasetId': datasetId,
+    if (sourceRow != null) 'sourceRow': sourceRow,
+    if (assetId != null) 'assetId': assetId,
   };
 
   @override
@@ -50,6 +70,10 @@ class Evidence extends Equatable {
     text,
     documentId,
     pdfPage,
+    datasetId,
+    sourceRow,
+    assetId,
+    regions,
+    figures,
   ];
 }
-

@@ -1,74 +1,107 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import '../../../viewmodels/library/library_cubit.dart';
+import '../../../viewmodels/viewmodels.dart';
+import '../../../data/repositories/research_repository.dart';
+import '../../../core/utils/url_launcher_utils.dart';
+import '../../widgets/evidence_dialog.dart';
 
 class LatestSeenPapersPanel extends StatelessWidget {
   const LatestSeenPapersPanel({super.key});
-
-  static const List<Map<String, String>> papers = [
-    {'title': 'Develop API Endpoints', 'due': 'Due date: Nov 26, 2024'},
-    {'title': 'Onboarding Flow', 'due': 'Due date: Nov 28, 2024'},
-    {'title': 'Build Dashboard', 'due': 'Due date: Nov 30, 2024'},
-    {'title': 'Optimize Page Load', 'due': 'Due date: Dec 5, 2024'},
-    {'title': 'Cross-Browser Testing', 'due': 'Due date: Dec 6, 2024'},
-    {'title': 'Develop API Endpoints', 'due': 'Due date: Nov 26, 2024'},
-    {'title': 'Onboarding Flow', 'due': 'Due date: Nov 28, 2024'},
-    {'title': 'Onboarding Flow', 'due': 'Due date: Nov 28, 2024'},
-    {'title': 'Build Dashboard', 'due': 'Due date: Nov 30, 2024'},
-    {'title': 'Build Dashboard', 'due': 'Due date: Nov 30, 2024'},
-  ];
-
   @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: 210,
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+  Widget build(BuildContext context) => BlocBuilder<LibraryCubit, LibraryState>(
+    builder: (context, library) => Container(
+      width: 238,
+      padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
-        color: const Color(0xFF862705),
-        borderRadius: BorderRadius.circular(16),
+        color: const Color(0xFF953013),
+        borderRadius: BorderRadius.circular(19),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
-            'Latest Seen Papers',
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: 16,
-              fontWeight: FontWeight.w700,
-            ),
+          Row(
+            children: [
+              const Expanded(
+                child: Text(
+                  'History',
+                  style: TextStyle(color: Colors.white, fontSize: 18),
+                ),
+              ),
+              IconButton(
+                tooltip: 'Clear history',
+                onPressed: library.history.isEmpty
+                    ? null
+                    : () => context.read<LibraryCubit>().clearHistory(),
+                icon: const Icon(
+                  Icons.delete_outline,
+                  color: Colors.white,
+                  size: 17,
+                ),
+              ),
+            ],
           ),
-          const SizedBox(height: 18),
+          const Divider(color: Color(0xFFCD8B76)),
+          const SizedBox(height: 14),
+          if (library.history.isEmpty)
+            const Text(
+              'Opened papers and submitted searches appear here.',
+              style: TextStyle(color: Color(0xFFFFD7CC), fontSize: 12),
+            ),
           Expanded(
             child: ListView.separated(
-              itemCount: papers.length,
-              separatorBuilder: (context, index) => const SizedBox(height: 16),
-              itemBuilder: (context, index) {
-                final item = papers[index];
-                return Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      item['title']!,
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 12.5,
-                        fontWeight: FontWeight.w600,
+              itemCount: library.history.length,
+              separatorBuilder: (_, _) => const SizedBox(height: 12),
+              itemBuilder: (context, i) {
+                final entry = library.history[i];
+                return InkWell(
+                  onTap: () {
+                    if (entry.kind == 'search') {
+                      context.read<ExplorerBloc>().add(
+                        ChangeSearchQuery(entry.title),
+                      );
+                      context.read<LibraryCubit>().search(entry.title);
+                    } else if (entry.evidence != null) {
+                      UrlLauncherUtils.openSource(
+                        context,
+                        entry.evidence!,
+                        context.read<ResearchRepository>().apiClient,
+                      );
+                    } else if (entry.study != null) {
+                      EvidenceDialog.show(
+                        context,
+                        entry.study!,
+                        context.read<ResearchRepository>().apiClient,
+                      );
+                    }
+                  },
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${entry.kind == 'search' ? 'Search: ' : ''}${entry.title}',
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 12,
+                        ),
                       ),
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      item['due']!,
-                      style: const TextStyle(
-                        color: Color(0xFFE8B6A5),
-                        fontSize: 10,
+                      Text(
+                        '${entry.at.toLocal().toString().substring(0, 16)}${entry.evidence?.pdfPage == null ? '' : ' · p${entry.evidence!.pdfPage}'}',
+                        style: const TextStyle(
+                          color: Color(0xFFE8B6A5),
+                          fontSize: 10,
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 );
               },
             ),
           ),
         ],
       ),
-    );
-  }
+    ),
+  );
 }

@@ -8,17 +8,20 @@ class ExplanationSection extends Equatable {
   final String heading;
   final String text;
   final List<String> evidenceIds;
+  final List<String> figureIds;
 
   const ExplanationSection({
     required this.heading,
     required this.text,
     required this.evidenceIds,
+    this.figureIds = const [],
   });
 
   factory ExplanationSection.fromJson(Json json) => ExplanationSection(
     heading: json['heading'] as String,
     text: json['text'] as String,
     evidenceIds: _parseStrings(json['evidenceIds']),
+    figureIds: _parseStrings(json['figureIds']),
   );
 
   @override
@@ -52,4 +55,3 @@ class Explanation extends Equatable {
   @override
   List<Object?> get props => [mode, status, sections, sources];
 }
-

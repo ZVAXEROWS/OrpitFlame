@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "query": "what is FOMA?",
+      "topStudy": "FLEX"
+    },
+    {
+      "query": "How does smoke particle size change as it ages in microgravity?",
+      "topStudy": "SAME"
+    },
+    {
+      "query": "What materials and conditions were used in SAME-R?",
+      "topStudy": "SAME-R"
+    },
+    {
+      "query": "What happens if the equipment used to dispense liquid is dirty?",
+      "topStudy": "FLEX"
+    },
+    {
+      "query": "How does a burning drop go out?",
+      "topStudy": "FLEX"
+    },
+    {
+      "query": "Does moving air make a gas jet produce more soot?",
+      "topStudy": "SPICE"
+    },
+    {
+      "query": "What happens when plastic catches alight in weightlessness?",
+      "topStudy": "BASS-II"
+    },
+    {
+      "query": "putting out a fire",
+      "topStudy": "BASS-II"
+    },
+    {
+      "query": "extinguish flames",
+      "topStudy": "FLEX"
+    },
+    {
+      "query": "flammablity of plastcs",
+      "topStudy": "BASS-II"
+    },
+    {
+      "query": "What time is dinner?",
+      "topStudy": null
+    },
+    {
+      "query": "Who won the football game yesterday?",
+      "topStudy": null
+    },
+    {
+      "query": "zzxxyy qqqvvv",
+      "topStudy": null
+    }
+  ],
+  "geminiCalled": false
+}

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:orbitflame/data/models/models.dart';
 import 'package:orbitflame/data/repositories/research_repository.dart';
@@ -75,7 +76,11 @@ class MockResearchRepository implements ResearchRepository {
   }
 }
 
-Study createSampleStudy(String id, String shortName, {String fuelFamily = 'solid'}) {
+Study createSampleStudy(
+  String id,
+  String shortName, {
+  String fuelFamily = 'solid',
+}) {
   return Study(
     id: id,
     shortName: shortName,
@@ -103,7 +108,40 @@ Study createSampleStudy(String id, String shortName, {String fuelFamily = 'solid
   );
 }
 
+class DelayedComparisonRepository extends MockResearchRepository {
+  final pending = Completer<Explanation>();
+  @override
+  Future<Explanation> explainComparison({
+    required List<String> investigationIds,
+    required String researchTopic,
+  }) => pending.future;
+}
+
 void main() {
+  test('changing comparison invalidates an in-flight explanation', () async {
+    final repo = DelayedComparisonRepository();
+    final bloc = ComparisonBloc(repository: repo);
+    bloc.add(
+      const ExplainComparison(
+        investigationIds: ['s1', 's2'],
+        researchTopic: 'all',
+      ),
+    );
+    await Future<void>.delayed(Duration.zero);
+    bloc.add(
+      const CompareStudies(
+        investigationIds: ['s1', 's3'],
+        researchTopic: 'all',
+      ),
+    );
+    await Future<void>.delayed(Duration.zero);
+    repo.pending.complete(repo.mockExplanation);
+    await Future<void>.delayed(Duration.zero);
+    expect(bloc.state.explanation, isNull);
+    expect(bloc.state.answering, isFalse);
+    await bloc.close();
+  });
+
   group('NavigationCubit Tests', () {
     test('initial page is 0', () {
       final cubit = NavigationCubit();
@@ -142,15 +180,21 @@ void main() {
       bloc.add(ToggleStudySelection(s1));
       await expectLater(
         bloc.stream,
-        emits(predicate<SelectionState>((state) =>
-            state.count == 1 && state.isSelected('s1'))),
+        emits(
+          predicate<SelectionState>(
+            (state) => state.count == 1 && state.isSelected('s1'),
+          ),
+        ),
       );
 
       bloc.add(ToggleStudySelection(s1));
       await expectLater(
         bloc.stream,
-        emits(predicate<SelectionState>((state) =>
-            state.count == 0 && !state.isSelected('s1'))),
+        emits(
+          predicate<SelectionState>(
+            (state) => state.count == 0 && !state.isSelected('s1'),
+          ),
+        ),
       );
     });
 
@@ -167,9 +211,13 @@ void main() {
 
       await expectLater(
         bloc.stream,
-        emitsThrough(predicate<SelectionState>((state) =>
-            state.count == 3 &&
-            state.noticeMessage == 'Select up to three investigations.')),
+        emitsThrough(
+          predicate<SelectionState>(
+            (state) =>
+                state.count == 3 &&
+                state.noticeMessage == 'Select up to three investigations.',
+          ),
+        ),
       );
     });
 
@@ -205,17 +253,25 @@ void main() {
 
     test('LoadInvestigations populates studies and catalog', () async {
       final study = createSampleStudy('s1', 'BASS');
-      final ranked = RankedStudy(study: study, topicMatch: true, reasons: const ['Matches topic']);
+      final ranked = RankedStudy(
+        study: study,
+        topicMatch: true,
+        reasons: const ['Matches topic'],
+      );
       mockRepo.mockInvestigations = [ranked];
 
       bloc.add(const LoadInvestigations());
 
       await expectLater(
         bloc.stream,
-        emitsThrough(predicate<ExplorerState>((state) =>
-            !state.loading &&
-            state.studies.length == 1 &&
-            state.catalog.length == 1)),
+        emitsThrough(
+          predicate<ExplorerState>(
+            (state) =>
+                !state.loading &&
+                state.studies.length == 1 &&
+                state.catalog.length == 1,
+          ),
+        ),
       );
     });
 
@@ -224,8 +280,9 @@ void main() {
 
       await expectLater(
         bloc.stream,
-        emitsThrough(predicate<ExplorerState>((state) =>
-            state.topic == 'suppression')),
+        emitsThrough(
+          predicate<ExplorerState>((state) => state.topic == 'suppression'),
+        ),
       );
     });
 
@@ -236,10 +293,14 @@ void main() {
 
       await expectLater(
         bloc.stream,
-        emitsThrough(predicate<ExplorerState>((state) =>
-            state.topic == 'all' &&
-            state.fuelFamily.isEmpty &&
-            state.searchQuery.isEmpty)),
+        emitsThrough(
+          predicate<ExplorerState>(
+            (state) =>
+                state.topic == 'all' &&
+                state.fuelFamily.isEmpty &&
+                state.searchQuery.isEmpty,
+          ),
+        ),
       );
     });
   });
@@ -262,24 +323,32 @@ void main() {
 
       await expectLater(
         bloc.stream,
-        emits(predicate<AssistantState>((state) =>
-            state.answerError ==
-            'Please enter a question of at least eight characters.')),
+        emits(
+          predicate<AssistantState>(
+            (state) =>
+                state.answerError ==
+                'Please enter a question of at least eight characters.',
+          ),
+        ),
       );
     });
 
     test('valid question gets answered', () async {
-      bloc.add(const AskQuestion(
-        question: 'What is microgravity combustion?',
-        investigationIds: ['s1'],
-      ));
+      bloc.add(
+        const AskQuestion(
+          question: 'What is microgravity combustion?',
+          investigationIds: ['s1'],
+        ),
+      );
 
       await expectLater(
         bloc.stream,
-        emitsThrough(predicate<AssistantState>((state) =>
-            !state.answering && state.answer != null)),
+        emitsThrough(
+          predicate<AssistantState>(
+            (state) => !state.answering && state.answer != null,
+          ),
+        ),
       );
     });
   });
 }
-

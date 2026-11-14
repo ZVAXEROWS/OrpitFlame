@@ -1,322 +1,339 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/design_icon.dart';
+import '../../../core/utils/url_launcher_utils.dart';
+import '../../../viewmodels/library/library_cubit.dart';
+import '../../../data/repositories/research_repository.dart';
+import '../../widgets/library_actions.dart';
+import '../../widgets/evidence_dialog.dart';
 
 class TopHeroSection extends StatelessWidget {
   const TopHeroSection({super.key});
-
   @override
-  Widget build(BuildContext context) {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        return SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          physics: const BouncingScrollPhysics(),
-          child: IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                _buildSavedPapersCard(),
-                Expanded(
-                  flex: 3,
-                  child: _buildDocumentReorderingCard(
-                    num: "1",
-                    content:
-                        'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla, mattis ligula consectetur, ultrices mauris.',
-                    from: "12",
-                    to: "97",
-                    description: 'Document\nReordering for E...',
-                  ),
-                ),
-                Expanded(
-                  child: _buildDocumentReorderingCard(
-                    cardColor: AppColors.darkTerracotta,
-                    num: '2',
-                    content:
-                        'Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi. Aliquam in hendr...',
-                    from: '12',
-                    to: '97',
-                  ),
-                ),
-                Expanded(
-                  child: _buildDocumentReorderingCard(
-                    cardColor: AppColors.droplet,
-                    num: '3',
-                    content:
-                        'Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi. Aliquam in hendr...',
-                    from: '12',
-                    to: '97',
-                  ),
-                ),
-                _buildHighlightsCard(),
-              ],
-            ),
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _buildArrowButton({bool isLight = false}) => Container(
-    width: 28,
-    height: 28,
-    decoration: BoxDecoration(
-      shape: BoxShape.circle,
-      border: Border.all(
-        color: isLight ? AppColors.line : Colors.white.withValues(alpha: 0.35),
-        width: 1.2,
-      ),
-    ),
-    child: Icon(
-      Icons.arrow_outward,
-      size: 14,
-      color: isLight ? AppColors.ink : Colors.white,
-    ),
-  );
-
-  Widget _buildSavedPapersCard() => Container(
-    width: 220,
-    padding: const EdgeInsets.all(20),
-    decoration: const BoxDecoration(
-      color: AppColors.darkTerracotta,
-      borderRadius: BorderRadius.horizontal(left: Radius.circular(18)),
-    ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          children: [
-            const Expanded(
-              child: Text(
-                'Saved Papers',
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: 15,
-                  fontWeight: FontWeight.w600,
-                ),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
+  Widget build(BuildContext context) => BlocBuilder<LibraryCubit, LibraryState>(
+    builder: (context, library) => LayoutBuilder(
+      builder: (context, c) {
+        final api = context.read<ResearchRepository>().apiClient;
+        final available = (c.maxWidth - 28).clamp(850.0, 1600.0);
+        final savedWidth = available * .21;
+        final gap = available * .02;
+        final groupWidth = available - savedWidth - gap;
+        final firstWidth = groupWidth * .45;
+        final smallWidth = groupWidth * .14;
+        final restWidth = groupWidth * .27;
+        final cards = <Widget>[
+          Container(
+            width: savedWidth,
+            padding: const EdgeInsets.all(20),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [Color(0xFF5F1B00), Color(0xFFD5451B)],
               ),
+              borderRadius: BorderRadius.circular(19),
             ),
-            const SizedBox(width: 8),
-            _buildArrowButton(),
-          ],
-        ),
-        const SizedBox(height: 6),
-        const Text(
-          '8',
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 42,
-            fontWeight: FontWeight.w800,
-            height: 1.1,
-          ),
-        ),
-        const SizedBox(height: 14),
-        ...List.generate(
-          3,
-          (_) => const Padding(
-            padding: EdgeInsets.only(bottom: 6),
-            child: Text(
-              '• Lorem ipsum dolor sit amet conse...',
-              style: TextStyle(
-                color: Color(0xFFF0A78F),
-                fontStyle: FontStyle.italic,
-                fontSize: 10,
-                decoration: TextDecoration.underline,
-                decorationColor: Color(0xFFF0A78F),
-              ),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-            ),
-          ),
-        ),
-      ],
-    ),
-  );
-
-  Widget _buildDocumentReorderingCard({
-    required String num,
-    String? description,
-    required String content,
-    required String from,
-    required String to,
-    Color cardColor = AppColors.espresso,
-  }) => SizedBox(
-    width: 235,
-    child: ColoredBox(
-      color: cardColor,
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              spacing: 8,
+            child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                Row(
+                  children: [
+                    const Expanded(
+                      child: Text(
+                        'Saved Papers',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(color: Colors.white, fontSize: 15),
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: 'Open saved papers',
+                      constraints: const BoxConstraints.tightFor(
+                        width: 32,
+                        height: 32,
+                      ),
+                      padding: EdgeInsets.zero,
+                      onPressed: () => showBookmarks(context),
+                      icon: const Icon(
+                        Icons.arrow_outward,
+                        color: Colors.white,
+                        size: 18,
+                      ),
+                    ),
+                  ],
+                ),
                 Text(
-                  num,
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontSize: 34,
-                    fontWeight: FontWeight.w700,
-                    height: 1.0,
+                  '${library.bookmarks.length}',
+                  style: const TextStyle(
+                    fontSize: 42,
+                    color: Color(0xFFFFD7CC),
                   ),
                 ),
-                if (description != null)
-                  Expanded(
-                    child: Text(
-                      description,
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 15,
-                        fontWeight: FontWeight.w600,
-                        height: 1.25,
+                const SizedBox(height: 8),
+                ...library.bookmarks
+                    .take(3)
+                    .map(
+                      (paper) => InkWell(
+                        onTap: () => EvidenceDialog.show(context, paper, api),
+                        child: Padding(
+                          padding: const EdgeInsets.only(bottom: 6),
+                          child: Text(
+                            '• ${paper.title}',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                              color: Color(0xFFFFC1A2),
+                              fontSize: 11,
+                              decoration: TextDecoration.underline,
+                            ),
+                          ),
+                        ),
                       ),
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
+                    ),
+                if (library.bookmarks.isEmpty)
+                  const Text(
+                    'Bookmark a paper to read it later.',
+                    maxLines: 3,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: Color(0xFFFFC1A2),
+                      fontSize: 12,
+                      height: 1.5,
                     ),
                   ),
               ],
             ),
-            const SizedBox(height: 14),
-            Text(
-              content,
-              style: const TextStyle(
-                color: Color(0xFFD6C2B8),
-                fontSize: 10.5,
-                height: 1.5,
-              ),
-              maxLines: 4,
-              overflow: TextOverflow.ellipsis,
-            ),
-            const Spacer(),
-            const SizedBox(height: 10),
-            Text(
-              'Page $from of $to',
-              style: TextStyle(color: Color(0xFFA58D82), fontSize: 10),
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
-
-  Widget _buildHighlightsCard() => Container(
-    width: 220,
-    padding: const EdgeInsets.all(20),
-    decoration: const BoxDecoration(
-      color: Colors.white,
-      borderRadius: BorderRadius.horizontal(right: Radius.circular(18)),
-    ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          children: [
-            const Expanded(
-              child: Text(
-                'Highlights',
-                style: TextStyle(
-                  color: AppColors.ink,
-                  fontSize: 15,
-                  fontWeight: FontWeight.w600,
+          ),
+          ...List.generate(3, (i) {
+            final item = library.highlights.length > i
+                ? library.highlights[i]
+                : null;
+            return InkWell(
+              onTap: item == null
+                  ? () => showHighlights(context)
+                  : () => UrlLauncherUtils.openSource(context, item, api),
+              borderRadius: BorderRadius.circular(19),
+              child: Container(
+                width: i == 0 ? firstWidth : smallWidth,
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: [
+                    const Color(0xFF5F1B00),
+                    const Color(0xFF8E2900),
+                    const Color(0xFFBA3200),
+                  ][i],
+                  borderRadius: BorderRadius.circular(19),
                 ),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          '${i + 1}',
+                          style: TextStyle(
+                            color: i == 0
+                                ? const Color(0xFFFFD7CC)
+                                : const Color(0xFFEA6B39),
+                            fontSize: i == 0 ? 38 : 30,
+                          ),
+                        ),
+                        SizedBox(width: i == 0 ? 8 : 4),
+                        if (i != 0) ...[
+                          const Spacer(),
+                          const DesignIcon('imgGroup7', size: 18),
+                        ],
+                        if (i == 0)
+                          Expanded(
+                            child: Text(
+                              item?.title ??
+                                  (i == 0
+                                      ? 'Your latest highlight'
+                                      : 'Highlight'),
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: Color(0xFFFFD7CC),
+                                fontSize: 16,
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                    const SizedBox(height: 12),
+                    Expanded(
+                      child: Text(
+                        item?.text ??
+                            'Save a line, paragraph or page from a report.',
+                        maxLines: i == 0 ? 6 : 5,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Color(0xFFFFD7CC),
+                          fontSize: 11,
+                          height: 1.5,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      item?.location ?? 'Original sources, exact locations',
+                      style: const TextStyle(
+                        color: Color(0xFFFFBBA2),
+                        fontSize: 9,
+                      ),
+                    ),
+                  ],
+                ),
               ),
+            );
+          }),
+          Container(
+            width: restWidth,
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(19),
             ),
-            const SizedBox(width: 8),
-            _buildArrowButton(isLight: true),
-          ],
-        ),
-        const SizedBox(height: 4),
-        const Text(
-          '10',
-          style: TextStyle(
-            color: AppColors.ink,
-            fontSize: 34,
-            fontWeight: FontWeight.w800,
-            height: 1.1,
-          ),
-        ),
-        const SizedBox(height: 10),
-        _buildHighlightItem(
-          '4',
-          'Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et....',
-          'lorem ipsum 2014.pdf',
-          'Page 12 of 97',
-        ),
-        const SizedBox(height: 8),
-        _buildHighlightItem(
-          '5',
-          'Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et....',
-          'lorem ipsum 2022.pdf',
-          'Page 45 of 146',
-        ),
-      ],
-    ),
-  );
-
-  Widget _buildHighlightItem(
-    String num,
-    String text,
-    String file,
-    String page,
-  ) => Row(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: [
-      Container(
-        padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-        decoration: BoxDecoration(
-          border: Border.all(color: AppColors.line),
-          borderRadius: BorderRadius.circular(4),
-        ),
-        child: Text(
-          num,
-          style: const TextStyle(
-            fontSize: 9,
-            fontWeight: FontWeight.bold,
-            color: AppColors.muted,
-          ),
-        ),
-      ),
-      const SizedBox(width: 6),
-      Expanded(
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              text,
-              style: const TextStyle(
-                fontSize: 9.5,
-                color: AppColors.ink,
-                height: 1.3,
-              ),
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-            ),
-            const SizedBox(height: 2),
-            Row(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Expanded(
-                  child: Text(
-                    file,
-                    style: const TextStyle(fontSize: 8, color: AppColors.muted),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
+                Row(
+                  children: [
+                    const Expanded(
+                      child: Text(
+                        'Highlights',
+                        style: TextStyle(
+                          color: AppColors.espresso,
+                          fontSize: 16,
+                        ),
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: 'Open all highlights',
+                      constraints: const BoxConstraints.tightFor(
+                        width: 32,
+                        height: 32,
+                      ),
+                      padding: EdgeInsets.zero,
+                      onPressed: () => showHighlights(context),
+                      icon: const DesignIcon('imgGroup8', size: 18),
+                    ),
+                  ],
+                ),
+                Text(
+                  '${library.highlights.length}',
+                  style: const TextStyle(
+                    fontSize: 36,
+                    color: AppColors.espresso,
                   ),
                 ),
-                const SizedBox(width: 4),
-                Text(
-                  page,
-                  style: const TextStyle(fontSize: 8, color: AppColors.muted),
+                Expanded(
+                  child: library.highlights.isEmpty
+                      ? const Text(
+                          'Select text in a report to start your collection.',
+                          style: TextStyle(
+                            fontSize: 11,
+                            color: AppColors.muted,
+                          ),
+                        )
+                      : ListView.builder(
+                          itemCount: (library.highlights.length - 3).clamp(
+                            0,
+                            library.highlights.length,
+                          ),
+                          itemBuilder: (context, index) {
+                            final e = library.highlights[index + 3];
+                            return ListTile(
+                              dense: true,
+                              contentPadding: EdgeInsets.zero,
+                              leading: Text(
+                                '${index + 4}',
+                                style: const TextStyle(
+                                  fontSize: 10,
+                                  color: AppColors.terracotta,
+                                ),
+                              ),
+                              title: Text(
+                                e.text,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(fontSize: 10),
+                              ),
+                              subtitle: Text(
+                                e.location,
+                                style: const TextStyle(fontSize: 9),
+                              ),
+                              onTap: () =>
+                                  UrlLauncherUtils.openSource(context, e, api),
+                            );
+                          },
+                        ),
                 ),
               ],
             ),
-          ],
-        ),
-      ),
-    ],
+          ),
+        ];
+        return Container(
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(
+            color: const Color(0xFFF7F7F7),
+            borderRadius: BorderRadius.circular(20),
+          ),
+          child: SizedBox(
+            height: 230,
+            child: SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  cards.first,
+                  SizedBox(width: gap),
+                  SizedBox(
+                    width: groupWidth,
+                    child: Stack(
+                      fit: StackFit.expand,
+                      children: [
+                        for (var i = 0; i < 4; i++)
+                          Positioned(
+                            left: i == 0
+                                ? 0
+                                : groupWidth * (.45 + (i - 1) * .14),
+                            top: 0,
+                            bottom: 0,
+                            right: 0,
+                            child: Container(
+                              decoration: BoxDecoration(
+                                color: [
+                                  const Color(0xFF5F1B00),
+                                  const Color(0xFF8E2900),
+                                  const Color(0xFFBA3200),
+                                  Colors.white,
+                                ][i],
+                                borderRadius: BorderRadius.circular(19),
+                              ),
+                              alignment: Alignment.centerLeft,
+                              child: SizedBox(
+                                width: i == 0
+                                    ? firstWidth
+                                    : i == 3
+                                    ? restWidth
+                                    : smallWidth,
+                                height: double.infinity,
+                                child: cards[i + 1],
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
+    ),
   );
 }

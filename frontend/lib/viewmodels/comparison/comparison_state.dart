@@ -33,8 +33,7 @@ class ComparisonState extends Equatable {
           ? null
           : (comparisonError ?? this.comparisonError),
       answering: answering ?? this.answering,
-      explanation:
-          clearExplanation ? null : (explanation ?? this.explanation),
+      explanation: clearExplanation ? null : (explanation ?? this.explanation),
     );
   }
 
@@ -47,4 +46,3 @@ class ComparisonState extends Equatable {
     explanation,
   ];
 }
-

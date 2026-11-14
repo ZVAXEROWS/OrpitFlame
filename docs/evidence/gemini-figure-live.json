@@ -1,0 +1,1559 @@
+{
+  "mode": "ai_rag",
+  "status": "Gemini answer grounded in retrieved evidence. Inspect cited passages and original figure pages.",
+  "sections": [
+    {
+      "heading": "Figure 2 Overview and Description",
+      "text": "Figure 2 displays the smoke point luminous flame length (LSP) plotted with respect to coflow velocity (ua) for various fuels and burner diameters. The lines shown on the plot represent fits for each pairing of fuel and burner diameter. The data illustrate that an increase in coflow velocity increases the smoke point luminous flame length.",
+      "evidenceIds": [
+        "spice:p8:c1",
+        "spice:p8:c2"
+      ],
+      "figureIds": [
+        "spice-p8-b10"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "spice:p6:c2",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "location": "PDF page 6",
+      "text": "This effect was small and did not prevent clear measurement of flame length. Figure 1 shows images for representative flames near their smoke points. Two sequences are shown, and in both the smoke point occurs between the third and fourth flames. In the top sequence, coflow velocity decreases from left to right at constant fuel flow rate. This increases luminous flame length and reduces the smoke point leading to soot emission. The luminous length decreases in the fourth image owing to incomplete combustion. In the bottom sequence fuel flow rate is increased at constant coflow velocity, increasing flame length as expected. As seen in Fig. 1, luminous length is more sensitive to changes in fuel flow rate than to changes in coflow velocity. Table 1.",
+      "documentId": "spice",
+      "pdfPage": 6,
+      "regions": [
+        {
+          "x": 437.26,
+          "y": 556.85,
+          "width": 102.68000000000006,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 570.65,
+          "width": 265.67,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 590.45,
+          "width": 368.47999999999996,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 445.23,
+          "y": 590.45,
+          "width": 94.84999999999991,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 604.25,
+          "width": 412.13,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 489.41,
+          "y": 604.25,
+          "width": 50.61999999999995,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 618.05,
+          "width": 394.68,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 470.69,
+          "y": 618.05,
+          "width": 69.34999999999997,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 631.85,
+          "width": 394.26000000000005,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 471.46,
+          "y": 631.85,
+          "width": 68.50000000000006,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 645.65,
+          "width": 348.38,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 424.64,
+          "y": 645.65,
+          "width": 115.34000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 659.45,
+          "width": 450.67999999999995,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 526.67,
+          "y": 659.45,
+          "width": 13.340000000000032,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 673.25,
+          "width": 57.05000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 132.71,
+          "y": 673.25,
+          "width": 407.33000000000004,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 687.05,
+          "width": 78.07,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 130.68,
+          "y": 133.03,
+          "width": 32.829999999999984,
+          "height": 11.090000000000003
+        }
+      ],
+      "figures": [
+        {
+          "id": "spice-p6-b6",
+          "documentId": "spice",
+          "pdfPage": 6,
+          "caption": "Figure 1 shows images for representative flames near their smoke points. Two sequences are shown, and in both the smoke point occurs between the third and fourth flames. In the top sequence, coflow velocity decreases from left to right at constant fuel flow rate. This increases luminous flame length and reduces the smoke point leading to soot emission. The luminous length decreases in the fourth image owing to incomplete combustion. In the bottom sequence fuel flow rate is increased at constant coflow velocity, increasing flame length as expected. As seen in Fig. 1, luminous length is more sensitive to changes in fuel flow rate than to changes in coflow velocity.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "spice-p6-b6.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    },
+    {
+      "id": "spice:p8:c1",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "location": "PDF page 8",
+      "text": "6 the lower density of ethylene. In Fig. 3 the smoke point flame lengths are plotted with respect to f m& / Zst. This is motivated by Eq. (3). This choice of axes yields a reasonably good single correlation of the luminous lengths of all fuels. Although this plot is for conditions at smoke points, data for flames not at their smoke points are expected to generally follow this correlation. This plot does not account for the decrease of flame length with increased coflow velocity (see Fig. 1). These results are similar to those of Lin and Faeth [25] in that the proportionality between LSP and f m& / Zst increases for flames with low ua / uf velocity ratios (see Eqs. 1 and 2). This effect on lengths is observed for propylene, propane, and ethylene flames with the smallest burner, for which ua / uf < 0.08. 4. Conclusions Smoke points of microgravity gas-jet diffusion flames were observed. Conditions emphasized small burners and effects of coflow velocity. These flames allow extensive control of residence time, which is important in smoke point phenomena. The major conclusions are as follows. 1. An increase in coflow velocity increases the smoke point length. 2. A decrease in burner diameter increases the smoke point length. 3. These two effects can be explained qualitatively by considering residence times; increased fuel and/or coflow velocities yield increased smoke point lengths. Figure 2. Smoke point luminous flame length (LSP) plotted with respect to coflow velocity (ua).",
+      "documentId": "spice",
+      "pdfPage": 8,
+      "regions": [
+        {
+          "x": 303,
+          "y": 742.55,
+          "width": 6,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 72.35,
+          "width": 142.28,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 92.15,
+          "width": 36.370000000000005,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 115.71,
+          "y": 92.15,
+          "width": 133.23000000000002,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 105.95,
+          "width": 177.1,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 84.06,
+          "y": 128.16,
+          "width": 1.9500000000000028,
+          "height": 7.759999999999991
+        },
+        {
+          "x": 73.8,
+          "y": 120.7,
+          "width": 44.82000000000001,
+          "height": 16.11
+        },
+        {
+          "x": 128.89,
+          "y": 120.71,
+          "width": 120.12,
+          "height": 13.279999999999987
+        },
+        {
+          "x": 72,
+          "y": 138.77,
+          "width": 36.34,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 112.12,
+          "y": 138.77,
+          "width": 136.9,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 152.57,
+          "width": 176.97,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 166.37,
+          "width": 177.05,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 180.17,
+          "width": 177.04,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 193.97,
+          "width": 176.95000000000002,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 207.77,
+          "width": 177.06,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 221.51,
+          "width": 177.02,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 235.31,
+          "width": 177.02,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 249.11,
+          "width": 177.17,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 262.91,
+          "width": 45.349999999999994,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 130.77,
+          "y": 262.91,
+          "width": 33.349999999999994,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 177.55,
+          "y": 262.91,
+          "width": 38.69999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 229.67,
+          "y": 262.91,
+          "width": 19.330000000000013,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 276.71,
+          "width": 19.039999999999992,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 94.05,
+          "y": 276.71,
+          "width": 13.019999999999996,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 111.99,
+          "y": 276.71,
+          "width": 137.12,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 290.51,
+          "width": 177.01,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 304.3,
+          "width": 177,
+          "height": 13.930000000000007
+        },
+        {
+          "x": 84.06,
+          "y": 326.56,
+          "width": 1.9500000000000028,
+          "height": 7.779999999999973
+        },
+        {
+          "x": 73.8,
+          "y": 319.02,
+          "width": 175.19,
+          "height": 16.220000000000027
+        },
+        {
+          "x": 72,
+          "y": 337.08,
+          "width": 167.78,
+          "height": 13.95999999999998
+        },
+        {
+          "x": 243.02,
+          "y": 337.13,
+          "width": 6,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 350.93,
+          "width": 37.540000000000006,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 116.74,
+          "y": 350.93,
+          "width": 132.17000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 364.73,
+          "width": 177.01999999999998,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 378.53,
+          "width": 17.349999999999994,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 102.12,
+          "y": 378.53,
+          "width": 40.650000000000006,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 155.55,
+          "y": 378.53,
+          "width": 31.939999999999998,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 200.26,
+          "y": 378.53,
+          "width": 21.360000000000014,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 234.4,
+          "y": 378.53,
+          "width": 14.609999999999985,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 392.33,
+          "width": 39.25999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 131.28,
+          "y": 392.33,
+          "width": 34.33000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 185.64,
+          "y": 392.33,
+          "width": 14,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 219.65,
+          "y": 392.33,
+          "width": 29.340000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 406.08,
+          "width": 63.31999999999999,
+          "height": 13.95999999999998
+        },
+        {
+          "x": 72,
+          "y": 432.05,
+          "width": 9,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 432.05,
+          "width": 62.03999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 462.77,
+          "width": 183.5,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 476.51,
+          "width": 43.349999999999994,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 128.19,
+          "y": 476.51,
+          "width": 31.909999999999997,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 172.94,
+          "y": 476.51,
+          "width": 23.319999999999993,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 209.11,
+          "y": 476.51,
+          "width": 46.34,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 490.31,
+          "width": 183.34,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 504.11,
+          "width": 150.64,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 226.72,
+          "y": 504.11,
+          "width": 28.659999999999997,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 517.91,
+          "width": 183.46,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 531.71,
+          "width": 183.39000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 545.51,
+          "width": 125.53,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 203.18,
+          "y": 545.51,
+          "width": 52.25,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 559.31,
+          "width": 129.23000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 573.11,
+          "width": 9,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 573.11,
+          "width": 165.45,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 586.91,
+          "width": 159.53,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 600.71,
+          "width": 9,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 600.71,
+          "width": 165.35,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 614.51,
+          "width": 159.53,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 628.31,
+          "width": 9,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 628.31,
+          "width": 28.680000000000007,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 133.38,
+          "y": 628.31,
+          "width": 18.00999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 166.03,
+          "y": 628.31,
+          "width": 32.00999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 212.74,
+          "y": 628.31,
+          "width": 16.670000000000016,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 244.11,
+          "y": 628.31,
+          "width": 11.330000000000013,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 642.11,
+          "width": 46.639999999999986,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 160.03,
+          "y": 642.11,
+          "width": 59.97,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 243.4,
+          "y": 642.11,
+          "width": 12,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 655.91,
+          "width": 56.09,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 163.43,
+          "y": 655.91,
+          "width": 45.28999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 226.13,
+          "y": 655.91,
+          "width": 29.30000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 669.71,
+          "width": 165.42000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 683.51,
+          "width": 165.42000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 697.31,
+          "width": 65.36000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 258,
+          "y": 338.53,
+          "width": 36.829999999999984,
+          "height": 11.089999999999975
+        },
+        {
+          "x": 297.97,
+          "y": 338.53,
+          "width": 251.89999999999998,
+          "height": 11.829999999999984
+        },
+        {
+          "x": 258,
+          "y": 349.99,
+          "width": 94.19,
+          "height": 11.829999999999984
+        }
+      ],
+      "figures": [
+        {
+          "id": "spice-p8-b10",
+          "documentId": "spice",
+          "pdfPage": 8,
+          "caption": "Figure 2. Smoke point luminous flame length (LSP) plotted with respect to coflow velocity (ua). The lines shown are fits for each pairing of fuel and burner diameter.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "spice-p8-b10.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        },
+        {
+          "id": "spice-p8-b11",
+          "documentId": "spice",
+          "pdfPage": 8,
+          "caption": "Figure 3. Smoke point luminous flame length plotted with respect to fuel mass flow rate divided by stoichiometric mixture fraction. A linear fit that intersects the origin is shown.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "spice-p8-b11.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    },
+    {
+      "id": "spice:p8:c2",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "location": "PDF page 8",
+      "text": "3. These two effects can be explained qualitatively by considering residence times; increased fuel and/or coflow velocities yield increased smoke point lengths. Figure 2. Smoke point luminous flame length (LSP) plotted with respect to coflow velocity (ua). The lines shown are fits for each pairing of fuel and burner diameter. Figure 3. Smoke point luminous flame length plotted with respect to fuel mass flow rate divided by stoichiometric mixture fraction. A linear fit that intersects the origin is shown.",
+      "documentId": "spice",
+      "pdfPage": 8,
+      "regions": [
+        {
+          "x": 72,
+          "y": 628.31,
+          "width": 9,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 628.31,
+          "width": 28.680000000000007,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 133.38,
+          "y": 628.31,
+          "width": 18.00999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 166.03,
+          "y": 628.31,
+          "width": 32.00999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 212.74,
+          "y": 628.31,
+          "width": 16.670000000000016,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 244.11,
+          "y": 628.31,
+          "width": 11.330000000000013,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 642.11,
+          "width": 46.639999999999986,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 160.03,
+          "y": 642.11,
+          "width": 59.97,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 243.4,
+          "y": 642.11,
+          "width": 12,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 655.91,
+          "width": 56.09,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 163.43,
+          "y": 655.91,
+          "width": 45.28999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 226.13,
+          "y": 655.91,
+          "width": 29.30000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 669.71,
+          "width": 165.42000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 683.51,
+          "width": 165.42000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 697.31,
+          "width": 65.36000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 258,
+          "y": 338.53,
+          "width": 36.829999999999984,
+          "height": 11.089999999999975
+        },
+        {
+          "x": 297.97,
+          "y": 338.53,
+          "width": 251.89999999999998,
+          "height": 11.829999999999984
+        },
+        {
+          "x": 258,
+          "y": 349.99,
+          "width": 94.19,
+          "height": 11.829999999999984
+        },
+        {
+          "x": 355.2,
+          "y": 349.99,
+          "width": 194.58999999999997,
+          "height": 11.089999999999975
+        },
+        {
+          "x": 258,
+          "y": 361.51,
+          "width": 83.09999999999997,
+          "height": 11.089999999999975
+        },
+        {
+          "x": 264.42,
+          "y": 675.37,
+          "width": 36.94999999999993,
+          "height": 11.090000000000032
+        },
+        {
+          "x": 304.69,
+          "y": 675.37,
+          "width": 241.38000000000005,
+          "height": 11.090000000000032
+        },
+        {
+          "x": 264.42,
+          "y": 686.89,
+          "width": 269.56,
+          "height": 11.090000000000032
+        },
+        {
+          "x": 538.8,
+          "y": 686.89,
+          "width": 7.230000000000018,
+          "height": 11.090000000000032
+        },
+        {
+          "x": 264.42,
+          "y": 698.35,
+          "width": 173.45999999999998,
+          "height": 11.090000000000032
+        }
+      ],
+      "figures": [
+        {
+          "id": "spice-p8-b10",
+          "documentId": "spice",
+          "pdfPage": 8,
+          "caption": "Figure 2. Smoke point luminous flame length (LSP) plotted with respect to coflow velocity (ua). The lines shown are fits for each pairing of fuel and burner diameter.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "spice-p8-b10.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        },
+        {
+          "id": "spice-p8-b11",
+          "documentId": "spice",
+          "pdfPage": 8,
+          "caption": "Figure 3. Smoke point luminous flame length plotted with respect to fuel mass flow rate divided by stoichiometric mixture fraction. A linear fit that intersects the origin is shown.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "spice-p8-b11.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    },
+    {
+      "id": "spice:p1:c1",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "location": "PDF page 1",
+      "text": "Smoke Point In Coflow Experiment \u201cSPICE\u201d Microgravity Science Glovebox Increment 19-20 (30 Day Report) Investigators: David Urban NASA GRC, Peter Sunderland: Univ. Maryland Project Scientist: Zengguang Yuan, National Center for Space Exploration Research Project Manager: Robert Hawersaat NASA GRC I. Introduction A. Hypothesis The hypothesis of the SPICE investigation is that smoke point behavior will be observed for co-flowing flames and that it will show dependence on nozzle diameter and coflow velocity. B. Objectives of Investigation The objective of the SPICE experiment is to find the laminar smoke-point properties of nonbuoyant jet diffusion flames (i.e., the properties of the largest laminar jet diffusion flames that do not emit soot) for several fuels under different nozzle diameter/ co-flow velocity configurations. Luminous flame shape measurements would also be made to verify models of the flame shapes under co-flow conditions. C. Previous Mission Experience N/A D. Background/History of Project (Optional) The SPICE experiment was an outgrowth of the Laminar Soot Processes Experiment (LSP) which flew on STS 83, 94, and 107. SPICE utilized the design heritage and modified the hardware from the Enclosed Laminar Flames Experiment (ELF) which flew in the Middeck Glovebox on STS 87. II. Methods/Research Operations A. Discussion of Method/Protocol Most tests were conducted by setting the coflow velocity, igniting the flame, and adjusting the fuel flow rate. Approximate smoke points were identified in the video by the flight crew and simultaneously by the ground support crew in Cleveland. Typical burn times were 60 s, and after each two such burns the MSG contents were flushed with ISS cabin air.",
+      "documentId": "spice",
+      "pdfPage": 1,
+      "regions": [
+        {
+          "x": 199.44,
+          "y": 72.62,
+          "width": 213.11999999999995,
+          "height": 15.480000000000004
+        },
+        {
+          "x": 278.34,
+          "y": 88.7,
+          "width": 55.29000000000002,
+          "height": 15.480000000000004
+        },
+        {
+          "x": 225.66,
+          "y": 104.69,
+          "width": 160.58,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 220.98,
+          "y": 118.49,
+          "width": 169.96,
+          "height": 13.279999999999987
+        },
+        {
+          "x": 123.36,
+          "y": 132.17,
+          "width": 315.52,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 441.87,
+          "y": 132.17,
+          "width": 46.670000000000016,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 101.88,
+          "y": 145.97,
+          "width": 408.34000000000003,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 188.16,
+          "y": 159.77,
+          "width": 235.51000000000002,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 90,
+          "y": 188.4,
+          "width": 7.019999999999996,
+          "height": 12.150000000000006
+        },
+        {
+          "x": 117,
+          "y": 187.49,
+          "width": 65.35,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 117,
+          "y": 215.03,
+          "width": 11.669999999999987,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 144.04,
+          "y": 215.03,
+          "width": 56.72999999999999,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 144,
+          "y": 228.83,
+          "width": 377.96000000000004,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 171,
+          "y": 242.63,
+          "width": 351.04999999999995,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 171,
+          "y": 256.43,
+          "width": 263.72,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 117,
+          "y": 284.03,
+          "width": 11.009999999999991,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144.04,
+          "y": 284.03,
+          "width": 136.66000000000005,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 297.83,
+          "width": 376.99,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 311.63,
+          "width": 362.32,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 325.43,
+          "width": 375.98,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 339.23,
+          "width": 328.34000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 353.03,
+          "width": 342.3,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 366.83,
+          "width": 269.35,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 117,
+          "y": 394.43,
+          "width": 11.659999999999997,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144.02,
+          "y": 394.43,
+          "width": 147.97,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 408.11,
+          "width": 20.639999999999986,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 117,
+          "y": 435.77,
+          "width": 11.669999999999987,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144.04,
+          "y": 435.77,
+          "width": 212.35,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 449.51,
+          "width": 378,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 463.31,
+          "width": 276.74,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 429.74,
+          "y": 463.31,
+          "width": 92.24000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 477.11,
+          "width": 378.28,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 490.91,
+          "width": 327.61,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 518.63,
+          "width": 12.36,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 117,
+          "y": 518.63,
+          "width": 155.72000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 117,
+          "y": 546.23,
+          "width": 11.659999999999997,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144.02,
+          "y": 546.23,
+          "width": 156.58,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 559.91,
+          "width": 377.97,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 573.71,
+          "width": 154.81,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 302.23,
+          "y": 573.71,
+          "width": 219.73000000000002,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 587.51,
+          "width": 378.05000000000007,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 601.31,
+          "width": 51.72,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 200.04,
+          "y": 601.31,
+          "width": 322.01,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 144,
+          "y": 615.11,
+          "width": 242.91999999999996,
+          "height": 13.279999999999973
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "spice:p4:c2",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "location": "PDF page 4",
+      "text": "The radiative quenching effect causes a visible tip opening in nonbuoyant smoke points of flames of relatively long residence time [22]. A recent 2.5 s drop tower study by Jeon et al. [24] found that for small coflow velocities the soot volume fraction increases with coflow velocity. This was attributed to an increase in temperature. Lin and Faeth [7,25] studied the effects of coflow velocity on weakly-buoyant flames near the smoke point. They observed flames in normal gravity, but at low pressures to reduce the effects of gravity. They found that increasing the coflow velocity reduced soot volume fractions and increased the smoke point length. This was attributed to decreased flame residence time and modified soot pathlines. Refs. [7 and 24] both showed that luminous flame lengths decrease with increasing coflow velocity. Their burner diameters, 7 and 10 mm, respectively, were much larger than those considered here. Faeth and co-workers [25\u201327] applied the flame shape analyses of Spalding [28] and Mahalingam et al. [29] to nonbuoyant gas-jet flames to obtain ( Lf \u2013 Lo ) / d = Cf Re Sc / 16 Zst , (1) and ( Lf \u2013 Lo ) / d = 3 Cf Re Sc / 32 Zst , (2) for coflowing and non-coflowing cases, respectively, where Lf is luminous flame length, Lo is a virtual origin correction, d is burner diameter, Cf is an empirical coefficient, Re is the jet Reynolds number, Sc is the Schmidt number, and Zst is the stoichiometric mixture fraction.",
+      "documentId": "spice",
+      "pdfPage": 4,
+      "regions": [
+        {
+          "x": 420.9,
+          "y": 311.15,
+          "width": 119.09000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 324.95,
+          "width": 468.03999999999996,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 338.75,
+          "width": 95.65,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 358.55,
+          "width": 468.13,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 372.35,
+          "width": 254.95,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 335.24,
+          "y": 372.35,
+          "width": 204.82000000000005,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 386.15,
+          "width": 60.27000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 137.73,
+          "y": 386.15,
+          "width": 402.3299999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 399.95,
+          "width": 143.76999999999998,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 220.16,
+          "y": 399.95,
+          "width": 319.9200000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 413.75,
+          "width": 149.57,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 227.56,
+          "y": 413.75,
+          "width": 312.43,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 427.55,
+          "width": 273.29,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 349.44,
+          "y": 427.55,
+          "width": 190.64000000000004,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 441.35,
+          "width": 214.38,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 290.52,
+          "y": 441.35,
+          "width": 249.42000000000007,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 455.09,
+          "width": 255.90000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 334.76,
+          "y": 455.09,
+          "width": 205.06000000000006,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 468.89,
+          "width": 281.45,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 488.69,
+          "width": 467.99,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 502.49,
+          "width": 297.28,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 233.76,
+          "y": 522.29,
+          "width": 156.54000000000002,
+          "height": 13.919999999999959
+        },
+        {
+          "x": 526.02,
+          "y": 522.29,
+          "width": 13.970000000000027,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 542.09,
+          "width": 17.340000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 229.26,
+          "y": 561.89,
+          "width": 165.54000000000002,
+          "height": 13.919999999999959
+        },
+        {
+          "x": 526.02,
+          "y": 561.89,
+          "width": 13.970000000000027,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 581.69,
+          "width": 467.99,
+          "height": 13.919999999999959
+        },
+        {
+          "x": 72,
+          "y": 595.49,
+          "width": 468.01,
+          "height": 13.919999999999959
+        },
+        {
+          "x": 72,
+          "y": 609.29,
+          "width": 445.63,
+          "height": 13.919999999999959
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "spice:p6:c1",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "location": "PDF page 6",
+      "text": "4 attempted with methane, but could not be obtained before the flames impinged on the plate at the end of the duct. Also shown in Table 1 are the ranges of various parameters for which microgravity smoke points were observed. 3. Results and Discussion Some smoke points, propane and ethylene in particular, were identified by the onset of gradual (rather than sharp) dimming and reddening of the luminous flame tip in the downstream direction. Rounding of the tip also was associated with the smoke point. For conditions sufficiently above the smoke point, quenched soot could be seen leaving the flame. The brightest flames did not always display significant reddening or darkening near their tips, except well above the smoke point. This occurred for the pure propylene and propylene mixtures, and the smoke point was identified by the rapid transition to an open-tipped, soot emitting flame. The flames generally reached steady conditions within 5 s of ignition or a change in flow rate of fuel or air. Flames of propylene and propylene mixtures were generally more luminous than those of methane, ethylene, and propane, attributed to their higher propensity to form soot. The smoke point transition was more abrupt in the propylene-based fuels than for propane or ethylene. Periodic flame motion was observed in some flames, especially those with high coflow, long length, and low fuel velocity, and is attributed to non-uniform coflow. This effect was small and did not prevent clear measurement of flame length. Figure 1 shows images for representative flames near their smoke points.",
+      "documentId": "spice",
+      "pdfPage": 6,
+      "regions": [
+        {
+          "x": 303,
+          "y": 742.55,
+          "width": 6,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 72.35,
+          "width": 468.02,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 86.15,
+          "width": 85.12,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 163.6,
+          "y": 86.15,
+          "width": 376.4,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 99.95,
+          "width": 204.34000000000003,
+          "height": 13.280000000000001
+        },
+        {
+          "x": 72,
+          "y": 359.57,
+          "width": 9,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 90,
+          "y": 359.57,
+          "width": 116.72999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 385.25,
+          "width": 467.98,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 399.05,
+          "width": 467.97,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 412.85,
+          "width": 45.72,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 124.55,
+          "y": 412.85,
+          "width": 335.14,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 466.53,
+          "y": 412.85,
+          "width": 73.49000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 426.65,
+          "width": 400.91,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 476.11,
+          "y": 426.65,
+          "width": 63.91999999999996,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 440.45,
+          "width": 468.0799999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 454.25,
+          "width": 115.6,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 192.04,
+          "y": 454.25,
+          "width": 347.99,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 468.05,
+          "width": 427.65000000000003,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 487.85,
+          "width": 468.03999999999996,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 501.65,
+          "width": 54.44999999999999,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 131.5,
+          "y": 501.65,
+          "width": 408.53999999999996,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 515.45,
+          "width": 445.57000000000005,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 521.4,
+          "y": 515.45,
+          "width": 18.659999999999968,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 529.25,
+          "width": 467.99,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 543.05,
+          "width": 43.68000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 118.69,
+          "y": 543.05,
+          "width": 421.36999999999995,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 556.85,
+          "width": 362.13,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 437.26,
+          "y": 556.85,
+          "width": 102.68000000000006,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 570.65,
+          "width": 265.67,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 72,
+          "y": 590.45,
+          "width": 368.47999999999996,
+          "height": 13.279999999999973
+        }
+      ],
+      "figures": [
+        {
+          "id": "spice-p6-b6",
+          "documentId": "spice",
+          "pdfPage": 6,
+          "caption": "Figure 1 shows images for representative flames near their smoke points. Two sequences are shown, and in both the smoke point occurs between the third and fourth flames. In the top sequence, coflow velocity decreases from left to right at constant fuel flow rate. This increases luminous flame length and reduces the smoke point leading to soot emission. The luminous length decreases in the fourth image owing to incomplete combustion. In the bottom sequence fuel flow rate is increased at constant coflow velocity, increasing flame length as expected. As seen in Fig. 1, luminous length is more sensitive to changes in fuel flow rate than to changes in coflow velocity.",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "spice-p6-b6.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    }
+  ]
+}

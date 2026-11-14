@@ -34,3 +34,9 @@ class ClearNoticeMessage extends SelectionEvent {
   const ClearNoticeMessage();
 }
 
+class SetStudySelection extends SelectionEvent {
+  final List<Study> studies;
+  const SetStudySelection(this.studies);
+  @override
+  List<Object?> get props => [studies];
+}

@@ -7,6 +7,7 @@ export 'core/widgets/tag.dart';
 
 // Top-level aliases for backwards compatibility
 import 'core/theme/app_colors.dart';
+
 const ink = AppColors.ink;
 const muted = AppColors.muted;
 const orange = AppColors.orange;

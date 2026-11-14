@@ -20,18 +20,16 @@ class AssistantBloc extends Bloc<AssistantEvent, AssistantState> {
   ) async {
     final trimmed = event.question.trim();
     if (trimmed.length < 8) {
-      emit(state.copyWith(
-        answerError: 'Please enter a question of at least eight characters.',
-      ));
+      emit(
+        state.copyWith(
+          answerError: 'Please enter a question of at least eight characters.',
+        ),
+      );
       return;
     }
 
     final version = ++_requestVersion;
-    emit(state.copyWith(
-      answering: true,
-      clearAnswer: true,
-      clearError: true,
-    ));
+    emit(state.copyWith(answering: true, clearAnswer: true, clearError: true));
 
     try {
       final result = await _repository.askQuestion(
@@ -40,27 +38,17 @@ class AssistantBloc extends Bloc<AssistantEvent, AssistantState> {
       );
 
       if (version == _requestVersion) {
-        emit(state.copyWith(
-          answer: result,
-          answering: false,
-        ));
+        emit(state.copyWith(answer: result, answering: false));
       }
     } catch (failure) {
       if (version == _requestVersion) {
-        emit(state.copyWith(
-          answerError: '$failure',
-          answering: false,
-        ));
+        emit(state.copyWith(answerError: '$failure', answering: false));
       }
     }
   }
 
-  void _onClearAnswer(
-    ClearAnswer event,
-    Emitter<AssistantState> emit,
-  ) {
+  void _onClearAnswer(ClearAnswer event, Emitter<AssistantState> emit) {
     _requestVersion++;
     emit(const AssistantState());
   }
 }
-

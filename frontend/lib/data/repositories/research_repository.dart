@@ -30,4 +30,3 @@ abstract class ResearchRepository {
 
   Future<List<FlexRecord>> getFlexExperiments();
 }
-

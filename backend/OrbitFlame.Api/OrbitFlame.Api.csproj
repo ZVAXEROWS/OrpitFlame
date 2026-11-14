@@ -6,10 +6,8 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <Content Include="../../data/knowledge.json" Link="Data/knowledge.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <Content Include="../../research/sources/flex_report.pdf" Link="Data/Documents/flex_report.pdf" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <Content Include="../../research/sources/bass_ii_report.pdf" Link="Data/Documents/bass_ii_report.pdf" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <Content Include="../../research/sources/spice_postflight.pdf" Link="Data/Documents/spice_postflight.pdf" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Update="appsettings.Local.json;**/.env;**/.env.*" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+    <None Update="appsettings.Local.json;**/.env;**/.env.*" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
     <Content Include="../../data/investigations.json" Link="Data/investigations.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="../../research/data/flex_verified_sample.json" Link="Data/flex_verified_sample.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>

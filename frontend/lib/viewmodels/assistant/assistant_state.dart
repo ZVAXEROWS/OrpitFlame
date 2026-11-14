@@ -6,11 +6,7 @@ class AssistantState extends Equatable {
   final Explanation? answer;
   final String? answerError;
 
-  const AssistantState({
-    this.answering = false,
-    this.answer,
-    this.answerError,
-  });
+  const AssistantState({this.answering = false, this.answer, this.answerError});
 
   AssistantState copyWith({
     bool? answering,
@@ -29,4 +25,3 @@ class AssistantState extends Equatable {
   @override
   List<Object?> get props => [answering, answer, answerError];
 }
-

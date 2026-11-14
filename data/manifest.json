@@ -1,0 +1,120 @@
+{
+  "documents": [
+    {
+      "id": "flex",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "investigationIds": [
+        "PSI-69"
+      ],
+      "sourceUrl": "https://ntrs.nasa.gov/citations/20150023456",
+      "fileName": "flex_report.pdf",
+      "bootstrapSource": "research/sources/flex_report.pdf",
+      "printedPageOffset": 6
+    },
+    {
+      "id": "bass-ii",
+      "title": "Combustion of Solids in Microgravity \u2014 BASS-II",
+      "investigationIds": [
+        "PSI-25"
+      ],
+      "sourceUrl": "https://ntrs.nasa.gov/citations/20160000593",
+      "fileName": "bass_ii_report.pdf",
+      "bootstrapSource": "research/sources/bass_ii_report.pdf"
+    },
+    {
+      "id": "spice",
+      "title": "SPICE 30-day postflight report and attached research paper",
+      "investigationIds": [
+        "PSI-107"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+      "fileName": "spice_postflight.pdf",
+      "bootstrapSource": "research/sources/spice_postflight.pdf"
+    },
+    {
+      "id": "combustion-guide",
+      "title": "NASA \u2014 Combustion in Reduced Gravity",
+      "investigationIds": [],
+      "sourceUrl": "https://www.nasa.gov/wp-content/uploads/2016/05/np-2015-10-034-jsc_combustion_in_reduced_gravity-iss-mini-book-011116-508.pdf",
+      "fileName": "combustion_guide.pdf",
+      "bootstrapSource": "research/sources/combustion_primer.pdf"
+    },
+    {
+      "id": "spice-thesis",
+      "title": "Smoke Points of Microgravity and Normal Gravity Coflow Diffusion Flames \u2014 Dotson thesis",
+      "investigationIds": [
+        "PSI-107"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-107/download?file=PSI-107_Reports_SMOKE%20POINTS%20OF%20MICROGRAVITY%20AND%20%20NORMAL%20GRAVITY%20COFLOW%20DIFFUSION%20%20FLAMES_DotsonThesis.pdf&version=1",
+      "fileName": "spice_thesis.pdf",
+      "bootstrapSource": "research/sources/spice_thesis.pdf"
+    },
+    {
+      "id": "same-b4f62faae6f061e1e413",
+      "title": "Reports SAME Final Science Report.pdf",
+      "investigationIds": [
+        "PSI-102"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-102/download?file=PSI-102_Reports_SAME_Final+Science+Report.pdf&version=2",
+      "fileName": "same-b4f62faae6f061e1e413.pdf"
+    },
+    {
+      "id": "same-2c17fb927e3f2d80adef",
+      "title": "Science Documents SAME Baseline Concept Description Doc.pdf",
+      "investigationIds": [
+        "PSI-102",
+        "PSI-101"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-102/download?file=PSI-102_Science+Documents_SAME_Baseline+Concept+Description+Doc.pdf&version=2",
+      "fileName": "same-2c17fb927e3f2d80adef.pdf"
+    },
+    {
+      "id": "same-46974ca56a2cc63d0543",
+      "title": "Reference Data SAME Crew Interface Description.pdf",
+      "investigationIds": [
+        "PSI-102"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-102/download?file=PSI-102_Reference+Data_SAME_Crew+Interface+Description.pdf&version=2",
+      "fileName": "same-46974ca56a2cc63d0543.pdf"
+    },
+    {
+      "id": "same-d9f56443f74d92a0a371",
+      "title": "Science Documents SAME Operations Manual 007.pdf",
+      "investigationIds": [
+        "PSI-102",
+        "PSI-101"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-102/download?file=PSI-102_Science+Documents_SAME_Operations+Manual_007.pdf&version=2",
+      "fileName": "same-d9f56443f74d92a0a371.pdf"
+    },
+    {
+      "id": "same-22e6536199479507d635",
+      "title": "Reference Data SAME Software Description Document.pdf",
+      "investigationIds": [
+        "PSI-102",
+        "PSI-101"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-102/download?file=PSI-102_Reference+Data_SAME_Software+Description+Document.pdf&version=2",
+      "fileName": "same-22e6536199479507d635.pdf"
+    },
+    {
+      "id": "same-bea035d88fbebf5c2d84",
+      "title": "Reference Data SAME Software Req Document.pdf",
+      "investigationIds": [
+        "PSI-102",
+        "PSI-101"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-102/download?file=PSI-102_Reference+Data_SAME_Software+Req+Document.pdf&version=2",
+      "fileName": "same-bea035d88fbebf5c2d84.pdf"
+    },
+    {
+      "id": "same-9cc54b8ea1b2472c1dd2",
+      "title": "Reports SAME-R Final Report.pdf",
+      "investigationIds": [
+        "PSI-101"
+      ],
+      "sourceUrl": "https://psi.nasa.gov/geode-py/ws/studies/PSI-101/download?file=PSI-101_Reports_SAME-R_Final+Report.pdf&version=1",
+      "fileName": "same-9cc54b8ea1b2472c1dd2.pdf"
+    }
+  ]
+}

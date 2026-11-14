@@ -1,10 +1,11 @@
 import 'dart:math' as math;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/error_box.dart';
 import '../../core/widgets/panel.dart';
 import '../../data/repositories/research_repository.dart';
+import '../../data/models/models.dart';
 import '../../viewmodels/viewmodels.dart';
 import '../widgets/explanation_card.dart';
 
@@ -26,6 +27,15 @@ class ComparisonView extends StatelessWidget {
                   'Compare investigations',
                   'Understand differences in research scope before interpreting results.',
                 ),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: OutlinedButton.icon(
+                    onPressed: () => _chooseStudies(context),
+                    icon: const Icon(Icons.tune),
+                    label: const Text('Choose / replace papers'),
+                  ),
+                ),
+                const SizedBox(height: 12),
                 if (selectionState.count < 2)
                   _buildEmptySelectionPrompt(context)
                 else ...[
@@ -50,7 +60,11 @@ class ComparisonView extends StatelessWidget {
                       style: TextStyle(color: AppColors.muted, fontSize: 12),
                     ),
                     const SizedBox(height: 22),
-                    _buildExplainButton(context, selectionState, comparisonState),
+                    _buildExplainButton(
+                      context,
+                      selectionState,
+                      comparisonState,
+                    ),
                     const SizedBox(height: 20),
                     if (comparisonState.explanation != null)
                       ExplanationCard(
@@ -65,6 +79,58 @@ class ComparisonView extends StatelessWidget {
         );
       },
     );
+  }
+
+  Future<void> _chooseStudies(BuildContext context) async {
+    final initial = context.read<SelectionBloc>().state.studiesList;
+    final catalog = context.read<ExplorerBloc>().state.catalog;
+    final chosen = {for (final s in initial) s.id: s};
+    final result = await showDialog<List<Study>>(
+      context: context,
+      builder: (dialogContext) => StatefulBuilder(
+        builder: (context, setDialogState) => AlertDialog(
+          title: Text('Compare papers (${chosen.length}/3)'),
+          content: SizedBox(
+            width: 550,
+            height: 350,
+            child: ListView(
+              children: catalog
+                  .map(
+                    (s) => CheckboxListTile(
+                      title: Text(s.shortName),
+                      subtitle: Text(s.title),
+                      value: chosen.containsKey(s.id),
+                      onChanged: chosen.length >= 3 && !chosen.containsKey(s.id)
+                          ? null
+                          : (checked) => setDialogState(() {
+                              if (checked == true) {
+                                chosen[s.id] = s;
+                              } else {
+                                chosen.remove(s.id);
+                              }
+                            }),
+                    ),
+                  )
+                  .toList(),
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext),
+              child: const Text('Cancel'),
+            ),
+            FilledButton(
+              onPressed: () =>
+                  Navigator.pop(dialogContext, chosen.values.toList()),
+              child: const Text('Apply selection'),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (result != null && context.mounted) {
+      context.read<SelectionBloc>().add(SetStudySelection(result));
+    }
   }
 
   void _retryComparison(BuildContext context, SelectionState selectionState) {
@@ -126,20 +192,11 @@ class ComparisonView extends StatelessWidget {
     children: selectionState.studiesList
         .map(
           (s) => InputChip(
+            onPressed: () =>
+                context.read<SelectionBloc>().add(ToggleStudySelection(s)),
             label: Text(s.shortName),
             onDeleted: () {
               context.read<SelectionBloc>().add(ToggleStudySelection(s));
-              final updatedIds = List<String>.from(selectionState.studyIds)
-                ..remove(s.id);
-              if (updatedIds.length >= 2) {
-                final topic = context.read<ExplorerBloc>().state.topic;
-                context.read<ComparisonBloc>().add(
-                  CompareStudies(
-                    investigationIds: updatedIds,
-                    researchTopic: topic,
-                  ),
-                );
-              }
             },
           ),
         )
@@ -205,43 +262,49 @@ class ComparisonView extends StatelessWidget {
                   ],
                 ),
               ),
-              ...((comparison['rows'] as List? ?? []).cast<Map<String, dynamic>>()).map(
-                (r) => Container(
-                  padding: const EdgeInsets.all(20),
-                  decoration: const BoxDecoration(
-                    border: Border(top: BorderSide(color: AppColors.line)),
-                  ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      SizedBox(
-                        width: 155,
-                        child: Text(
-                          (r['label'] ?? '') as String,
-                          style: const TextStyle(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
+              ...((comparison['rows'] as List? ?? [])
+                      .cast<Map<String, dynamic>>())
+                  .map(
+                    (r) => Container(
+                      padding: const EdgeInsets.all(20),
+                      decoration: const BoxDecoration(
+                        border: Border(top: BorderSide(color: AppColors.line)),
                       ),
-                      ...((r['values'] as List? ?? []).cast<List<dynamic>>()).map(
-                        (v) => Expanded(
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(horizontal: 12),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          SizedBox(
+                            width: 155,
                             child: Text(
-                              v.join('\n'),
+                              (r['label'] ?? '') as String,
                               style: const TextStyle(
                                 fontSize: 12,
-                                height: 1.7,
+                                fontWeight: FontWeight.w600,
                               ),
                             ),
                           ),
-                        ),
+                          ...((r['values'] as List? ?? [])
+                                  .cast<List<dynamic>>())
+                              .map(
+                                (v) => Expanded(
+                                  child: Padding(
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 12,
+                                    ),
+                                    child: Text(
+                                      v.join('\n'),
+                                      style: const TextStyle(
+                                        fontSize: 12,
+                                        height: 1.7,
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                        ],
                       ),
-                    ],
+                    ),
                   ),
-                ),
-              ),
             ],
           ),
         ),
@@ -275,4 +338,3 @@ class ComparisonView extends StatelessWidget {
     label: const Text('Explain this comparison'),
   );
 }
-

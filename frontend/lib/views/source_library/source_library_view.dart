@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/url_launcher_utils.dart';
@@ -52,7 +52,7 @@ class SourceLibraryView extends StatelessWidget {
                                 ),
                                 const SizedBox(height: 5),
                                 Text(
-                                  doc.investigationIds.join(' · '),
+                                  doc.investigationIds.isEmpty ? 'General research context' : doc.investigationIds.join(' · '),
                                   style: const TextStyle(
                                     color: AppColors.muted,
                                     fontSize: 12,
@@ -88,10 +88,12 @@ class SourceLibraryView extends StatelessWidget {
                 ),
                 if (libraryState.documents.isEmpty && !libraryState.loading)
                   ErrorBox(
-                    message: libraryState.error ?? 'Report library is not available yet.',
-                    onRetry: () => context
-                        .read<SourceLibraryBloc>()
-                        .add(const LoadDocuments()),
+                    message:
+                        libraryState.error ??
+                        'Report library is not available yet.',
+                    onRetry: () => context.read<SourceLibraryBloc>().add(
+                      const LoadDocuments(),
+                    ),
                   ),
                 const SizedBox(height: 16),
                 ...explorerState.catalog.map(
@@ -114,6 +116,25 @@ class SourceLibraryView extends StatelessWidget {
                                 child: const Text('View provenance'),
                               ),
                             ],
+                          ),
+                          TextButton.icon(
+                            onPressed: () => UrlLauncherUtils.openSource(
+                              context,
+                              Evidence(
+                                id: 'dataset:${s.id}',
+                                title: '${s.shortName} source table',
+                                url: s.evidence.first.url,
+                                location: 'Source table',
+                                text: '',
+                                datasetId: s.id,
+                              ),
+                              api,
+                            ),
+                            icon: const Icon(
+                              Icons.table_chart_outlined,
+                              size: 18,
+                            ),
+                            label: const Text('Browse source table'),
                           ),
                           Text(
                             'DOI ${s.doi}',
@@ -165,4 +186,3 @@ class SourceLibraryView extends StatelessWidget {
     ),
   );
 }
-

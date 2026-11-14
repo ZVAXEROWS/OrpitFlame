@@ -1,0 +1,1330 @@
+{
+  "mode": "ai_rag",
+  "status": "Gemini answer grounded in retrieved evidence. Inspect cited passages and original figure pages.",
+  "sections": [
+    {
+      "heading": "Fuel Needle Contamination Cause in FLEX",
+      "text": "During the assembly of the MDCA hardware, a conformal coating was applied to the fuel-dispensing needles in two layers: a primer (Dow Corning 1204) and a conformal coat (Dow Corning 3140 RTV (MIL-A-46146) coating). Subsequent testing showed that this coating can both dissolve and flake off in both methanol and heptane, resulting in deployed fuel droplets containing an unknown amount of the conformal coating.",
+      "evidenceIds": [
+        "flex:p22:c4"
+      ],
+      "figureIds": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "flex:p22:c4",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 22 / printed page 16",
+      "text": "The detailed data plots in Appendix B show two different measurements of flame diameter, one from the LLUV camera and the other from the color camera. For almost all of the tests, the diameter measured by the LLUV is larger than that measured by the color camera. The flame diameters from the color camera are typically about three-fourths of those from the LLUV camera. This discrepancy is not unusual and is a result of the LLUV being sensitive to the OH\u2022 chemiluminescence, which typically peaks outside of the visible flame. For heptane tests, where there is significant soot luminosity (which is not visible in the LLUV, but dominates the color camera), the discrepancy is even larger because the peak of the soot luminosity is typically inside the blue flame envelope. 5.2 Fuel Needle Contamination During the assembly of the MDCA hardware, a conformal coating was applied to the fuel-dispensing needles. The product was applied in two layers, a primer (Dow Corning 1204) and a conformal coat (Dow Corning 3140 RTV (MIL\u2013A\u201346146) coating). Subsequent testing showed that the coating can both dissolve and \u201cflake\u201d off in both methanol and heptane. When this occurred, the deployed fuel droplet was clearly not pure but contained an unknown amount of the conformal coating. Once this problem was discovered, the mitigation was to prepare and fly new uncoated needles. All tests subsequent to these (to be reported in the future) will not have contamination. From extensive testing, careful analysis of the experimental data, comparison with space-based data from uncontaminated",
+      "documentId": "flex",
+      "pdfPage": 22,
+      "regions": [
+        {
+          "x": 326.15,
+          "y": 360.84,
+          "width": 242.68000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.79,
+          "y": 372.84,
+          "width": 251.96999999999997,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.79,
+          "y": 384.96,
+          "width": 145.67000000000002,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 465,
+          "y": 384.96,
+          "width": 103.63999999999999,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.79,
+          "y": 397.08,
+          "width": 251.87999999999994,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.78,
+          "y": 409.09,
+          "width": 126.09000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 446.26,
+          "y": 409.09,
+          "width": 122.38,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.78,
+          "y": 421.21,
+          "width": 251.85000000000002,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.77,
+          "y": 433.21,
+          "width": 60.940000000000055,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 380.73,
+          "y": 433.21,
+          "width": 187.91999999999996,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.77,
+          "y": 446.09,
+          "width": 252,
+          "height": 13.170000000000016
+        },
+        {
+          "x": 316.8,
+          "y": 458.09,
+          "width": 201.68,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 521.16,
+          "y": 458.09,
+          "width": 47.620000000000005,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.8,
+          "y": 470.21,
+          "width": 251.87000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.79,
+          "y": 482.33,
+          "width": 251.89000000000004,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.79,
+          "y": 494.34,
+          "width": 252.14999999999992,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.79,
+          "y": 506.46,
+          "width": 216.56,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 316.8,
+          "y": 530.21,
+          "width": 15,
+          "height": 16
+        },
+        {
+          "x": 352.8,
+          "y": 530.21,
+          "width": 140.70999999999998,
+          "height": 16
+        },
+        {
+          "x": 326.16,
+          "y": 552.29,
+          "width": 242.63999999999993,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 564.41,
+          "width": 201.45999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 520.44,
+          "y": 564.41,
+          "width": 48.370000000000005,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 576.41,
+          "width": 251.97999999999996,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 588.53,
+          "width": 252.07,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.78,
+          "y": 600.65,
+          "width": 35.14999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 355.07,
+          "y": 600.65,
+          "width": 213.65000000000003,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.8,
+          "y": 612.65,
+          "width": 224.70999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 544.9,
+          "y": 612.65,
+          "width": 23.82000000000005,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 624.77,
+          "width": 251.93,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 636.78,
+          "width": 228.07999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 547.66,
+          "y": 636.78,
+          "width": 21.100000000000023,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 648.9,
+          "width": 251.82999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 661.02,
+          "width": 105.82,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 425.87,
+          "y": 661.02,
+          "width": 142.88,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 673.02,
+          "width": 224.83999999999997,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 547.06,
+          "y": 673.02,
+          "width": 21.789999999999964,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 685.14,
+          "width": 251.98999999999995,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.79,
+          "y": 697.14,
+          "width": 251.94,
+          "height": 13.090000000000032
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "flex:p5:c1",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 5",
+      "text": "NASA/TP\u20142015-216046 iii Contents Executive Summary ................................................................................................................................................... 1 1.0 Introduction ....................................................................................................................................................... 2 2.0 Experiment Setup .............................................................................................................................................. 2 2.1 Experimental Hardware ........................................................................................................................... 2 2.2 Experiment Diagnostics ........................................................................................................................... 4 2.3 Experimental Procedures ......................................................................................................................... 4 2.4 Experiment Data Downlink and Format .................................................................................................. 7 3.0 Data Analysis .................................................................................................................................................... 7 3.1 HiBMS Image Analysis ........................................................................................................................... 7 3.1.1 Procedure ...................................................................................................................................... 7 3.1.2 Error Analysis ............................................................................................................................... 8 3.2 LLUV Image Analysis ............................................................................................................................. 8 3.2.1 Procedure ..................................................................................................................................... 8 3.2.2 Error Analysis ............................................................................................................................... 8 3.3 Multi-User Droplet Combustion Apparatus Color Camera Analysis ...................................................... 9 3.3.1 Procedure ...................................................................................................................................... 9 3.3.2 Error Analysis ............................................................................................................................... 9 4.0 Experimental Results ........................................................................................................................................ 9 4.1 Test Matrix\u2014March 2009 through December 2011 ................................................................................ 9 4.2 Analyzed Data ....................................................................................................................................... 16 5.0 Observations and Discussion .......................................................................................................................... 16 5.1 General Observations ............................................................................................................................. 16 5.2 Fuel Needle Contamination ................................................................................................................... 16 6.0 Conclusions ..................................................................................................................................................... 17 Appendix A.\u2014Detailed Experimental Results ....................................................................................................... 19 A.1 Summary Data ..................................................................................................................................... 19 A.2 Experiment Results ................................................................................................................................ 20 Appendix B.\u2014Droplet and Flame Sizes ................................................................................................................ 29 References .............................................................................................................................................................. 305",
+      "documentId": "flex",
+      "pdfPage": 5,
+      "regions": [
+        {
+          "x": 43.2,
+          "y": 743.45,
+          "width": 105.05999999999999,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 301.92,
+          "y": 743.45,
+          "width": 8.29000000000002,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 279.12,
+          "y": 70.43,
+          "width": 53.69999999999999,
+          "height": 18.72
+        },
+        {
+          "x": 81.36,
+          "y": 95.09,
+          "width": 452.83000000000004,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 95.09,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 81.36,
+          "y": 106.61,
+          "width": 452.83000000000004,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 106.61,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 81.36,
+          "y": 118.01,
+          "width": 452.83000000000004,
+          "height": 13.08999999999999
+        },
+        {
+          "x": 534.48,
+          "y": 118.01,
+          "width": 4.980000000000018,
+          "height": 13.08999999999999
+        },
+        {
+          "x": 103.92,
+          "y": 129.53,
+          "width": 12.540000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 126.96,
+          "y": 129.53,
+          "width": 407.2300000000001,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 129.53,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 103.92,
+          "y": 141.05,
+          "width": 12.540000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 126.96,
+          "y": 141.05,
+          "width": 407.2300000000001,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 141.05,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 103.92,
+          "y": 152.57,
+          "width": 12.540000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 126.96,
+          "y": 152.57,
+          "width": 407.2300000000001,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 152.57,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 103.92,
+          "y": 164.09,
+          "width": 12.540000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 126.96,
+          "y": 164.09,
+          "width": 407.25000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 164.09,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 81.36,
+          "y": 175.61,
+          "width": 452.84000000000003,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.49,
+          "y": 175.61,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 103.92,
+          "y": 187.01,
+          "width": 12.540000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 126.96,
+          "y": 187.01,
+          "width": 407.2300000000001,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 187.01,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 127.32,
+          "y": 198.53,
+          "width": 406.86000000000007,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 198.53,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 127.32,
+          "y": 210.05,
+          "width": 406.87000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.49,
+          "y": 210.05,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 103.92,
+          "y": 221.57,
+          "width": 12.540000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 126.96,
+          "y": 221.57,
+          "width": 407.2300000000001,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.48,
+          "y": 221.57,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 127.32,
+          "y": 233.09,
+          "width": 406.87000000000006,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 534.49,
+          "y": 233.09,
+          "width": 4.980000000000018,
+          "height": 13.090000000000003
+        },
+        {
+          "x": 127.32,
+          "y": 244.61,
+          "width": 406.86000000000007,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 534.48,
+          "y": 244.61,
+          "width": 4.980000000000018,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 256.01,
+          "width": 12.540000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 126.96,
+          "y": 256.01,
+          "width": 407.24000000000007,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 534.48,
+          "y": 256.01,
+          "width": 4.980000000000018,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 127.32,
+          "y": 267.53,
+          "width": 406.86000000000007,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 534.48,
+          "y": 267.53,
+          "width": 4.980000000000018,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 127.32,
+          "y": 279.05,
+          "width": 406.87000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 534.49,
+          "y": 279.05,
+          "width": 4.980000000000018,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 81.36,
+          "y": 290.57,
+          "width": 452.83000000000004,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 534.48,
+          "y": 290.57,
+          "width": 4.980000000000018,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 302.09,
+          "width": 12.540000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 126.96,
+          "y": 302.09,
+          "width": 407.24000000000007,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 534.48,
+          "y": 302.09,
+          "width": 4.980000000000018,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 313.61,
+          "width": 12.540000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 126.96,
+          "y": 313.61,
+          "width": 402.19,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 313.61,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 81.36,
+          "y": 325.01,
+          "width": 447.79999999999995,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.57,
+          "y": 325.01,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 336.53,
+          "width": 12.540000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 126.96,
+          "y": 336.53,
+          "width": 402.19,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 336.53,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 348.05,
+          "width": 12.540000000000006,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 126.96,
+          "y": 348.05,
+          "width": 402.2,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 348.05,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 81.36,
+          "y": 359.57,
+          "width": 447.78999999999996,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 359.57,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 81.36,
+          "y": 371.09,
+          "width": 447.79999999999995,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.55,
+          "y": 371.09,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 382.49,
+          "width": 425.22999999999996,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 382.49,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 103.92,
+          "y": 394.01,
+          "width": 425.22999999999996,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 394.01,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 81.36,
+          "y": 405.53,
+          "width": 447.79999999999995,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 529.56,
+          "y": 405.53,
+          "width": 10.019999999999982,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 81.36,
+          "y": 417.05,
+          "width": 442.75,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 524.52,
+          "y": 417.05,
+          "width": 15.059999999999945,
+          "height": 13.089999999999975
+        }
+      ],
+      "figures": []
+    },
+    {
+      "id": "flex:p11:c2",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 11 / printed page 5",
+      "text": "(1) Activate the CIR. The CIR operators activated the rack and performed all housekeeping necessary for test-point operations. (2) Operate the FOMA. The CIR operators operated the FOMA to fill the CIR chamber to the appropriate ambient pressure and gas composition. During these operations, the CIR and ground computers recorded in detail the pressure history during the fill and evacuation procedures so that the actual chamber composition could be computed a posteriori. (3) Activate the MDCA. Once the ambient environment was set, the MDCA was activated. The MDCA console operator at the TSC then performed all necessary housekeeping on the MDCA to prepare for test-point operations. All commands to and from the MDCA passed through the CIR computers. (4) Open the fuel valve and purge line. Typically, all the fuel in the fuel lines between the reservoir and needle tip had evaporated. The MDCA operator then slowly dispensed fuel (advances the linear stepper motor attached to the fuel syringe containing the fuel) until fuel visually appeared from the fuel needle. (5) Perform the test-point operation. (a) Dispense the fuel droplet. The MDCA operator slowly dispensed fuel to form a droplet of the appropriate size. In theory, the operator could just advance the stepper motor the theoretical amount to dispense the fuel volume for a given droplet size. In practice, however, the MDCA operator used the stepper motor counts as a guide and estimated the appropriate droplet size (with consultation from the science team).",
+      "documentId": "flex",
+      "pdfPage": 11,
+      "regions": [
+        {
+          "x": 52.53,
+          "y": 322.22,
+          "width": 92.37,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 147.44,
+          "y": 322.41,
+          "width": 147.66000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.16,
+          "y": 334.17,
+          "width": 251.91,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 345.94,
+          "width": 44.13000000000001,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 52.54,
+          "y": 357.39,
+          "width": 107.02000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 163.42,
+          "y": 357.58,
+          "width": 131.74000000000004,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 369.34,
+          "width": 251.91000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.19,
+          "y": 380.92,
+          "width": 120.33000000000001,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 165.59,
+          "y": 381.11,
+          "width": 129.65,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.19,
+          "y": 392.87,
+          "width": 252.05,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 404.63,
+          "width": 251.89,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 416.39,
+          "width": 215.25,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 52.53,
+          "y": 427.85,
+          "width": 109.04999999999998,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 166.05,
+          "y": 428.04,
+          "width": 129.01,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 439.8,
+          "width": 134.97999999999996,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 179.98,
+          "y": 439.8,
+          "width": 115.18000000000004,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 451.56,
+          "width": 251.86,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.18,
+          "y": 463.33,
+          "width": 177.92,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 224.61,
+          "y": 463.33,
+          "width": 70.49000000000001,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.17,
+          "y": 475.09,
+          "width": 226.89,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 52.54,
+          "y": 486.54,
+          "width": 170.33,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 226.05,
+          "y": 486.73,
+          "width": 68.97000000000003,
+          "height": 13.089999999999975
+        },
+        {
+          "x": 43.16,
+          "y": 498.3,
+          "width": 252.05999999999997,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 43.16,
+          "y": 510.26,
+          "width": 46.42,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 93.58,
+          "y": 510.26,
+          "width": 201.59000000000003,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.16,
+          "y": 522.02,
+          "width": 251.89000000000001,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.16,
+          "y": 533.78,
+          "width": 251.89000000000001,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.16,
+          "y": 545.55,
+          "width": 28.539999999999992,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.52,
+          "y": 557.24,
+          "width": 158.71,
+          "height": 13.279999999999973
+        },
+        {
+          "x": 71.11,
+          "y": 568.76,
+          "width": 132.46999999999997,
+          "height": 13.280000000000086
+        },
+        {
+          "x": 207.78,
+          "y": 568.95,
+          "width": 87.45000000000002,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.51,
+          "y": 580.71,
+          "width": 242.65000000000003,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.52,
+          "y": 592.48,
+          "width": 17.970000000000006,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 74.12,
+          "y": 592.48,
+          "width": 220.99,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.52,
+          "y": 604.24,
+          "width": 242.62000000000003,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.52,
+          "y": 616,
+          "width": 90.91999999999999,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 149.47,
+          "y": 616,
+          "width": 145.67,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.52,
+          "y": 627.65,
+          "width": 242.67999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.52,
+          "y": 639.41,
+          "width": 242.71,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 326.12,
+          "y": 71.09,
+          "width": 74.13,
+          "height": 13.090000000000003
+        }
+      ],
+      "figures": [
+        {
+          "id": "flex-p11-b18",
+          "documentId": "flex",
+          "pdfPage": 11,
+          "caption": "Figure 4 shows sequence (1) to (6) as recorded by the HiBMs, LLUV, and MDCA color cameras. Figure 4(a) (HiBMs and MDCA color cameras only) shows the droplet stretched between the fuel needles just before the automated sequence was run. Figure 4(b) (HiBMs only) shows the droplet immediately after the deployment needles had retracted. The",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "flex-p11-b18.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    },
+    {
+      "id": "flex:p122:c1",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 122 / printed page 116",
+      "text": "NASA/TP\u20142015-216046 116 Figure 92.\u2014Test FLEX\u2212088. Free-floating methanol droplet burning in a 0.25/0.60/0.15 O2/N2/CO2, 0.70-atm ambient environment. The droplet deployed and ignited with almost no residual motion. It remained within the High-Bit-Depth Multispectral (HiBMs) field of view (FOV) for the entire test. The droplet burned cleanly with a brighter-than-usual blue flame during the entire test. Near the end of the test, the droplet deformed (becoming football shaped). Then the droplet disrupted coincident with flame extinction. The droplet shattered at the end of the test, indicating that it was probably compromised by contamination from the conformal coating on the needle.",
+      "documentId": "flex",
+      "pdfPage": 122,
+      "regions": [
+        {
+          "x": 44.04,
+          "y": 743.45,
+          "width": 105.06,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 299.39,
+          "y": 743.45,
+          "width": 15.060000000000002,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 111.6,
+          "y": 450.79,
+          "width": 114.94,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 228.96,
+          "y": 450.79,
+          "width": 276.58000000000004,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 119.76,
+          "y": 461.23,
+          "width": 124.52999999999999,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 246.83,
+          "y": 461.23,
+          "width": 257.14,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 119.76,
+          "y": 471.55,
+          "width": 384.34,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 119.76,
+          "y": 481.87,
+          "width": 341.84999999999997,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 464.15,
+          "y": 481.87,
+          "width": 34.400000000000034,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 119.76,
+          "y": 492.2,
+          "width": 258.82,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 381.12,
+          "y": 492.2,
+          "width": 104.96000000000004,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 119.76,
+          "y": 502.64,
+          "width": 126.57999999999997,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 248.88,
+          "y": 502.64,
+          "width": 256.13,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 119.76,
+          "y": 512.96,
+          "width": 330.22,
+          "height": 11.980000000000018
+        }
+      ],
+      "figures": [
+        {
+          "id": "flex-p122-b3",
+          "documentId": "flex",
+          "pdfPage": 122,
+          "caption": "Figure 92.\u2014Test FLEX\u2212088. Free-floating methanol droplet burning in a 0.25/0.60/0.15 O2/N2/CO2,",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "flex-p122-b3.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    },
+    {
+      "id": "flex:p108:c1",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 108 / printed page 102",
+      "text": "NASA/TP\u20142015-216046 102 Figure 78.\u2014Test FLEX\u2212074. Fiber-supported heptane droplet burning in a 0.15/0.85 O2/N2, 1.0-atm ambient environment. The droplet oscillated significantly on the fiber after deployment and throughout the burn. The oscillations caused the droplet to become misshapen and caused large errors and scatter in the droplet size measurements. This was a very short burn and, although there was not a large disruption, the oscillations compromised the test data.",
+      "documentId": "flex",
+      "pdfPage": 108,
+      "regions": [
+        {
+          "x": 44.04,
+          "y": 743.45,
+          "width": 105.06,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 299.39,
+          "y": 743.45,
+          "width": 15.060000000000002,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 102.6,
+          "y": 446.35,
+          "width": 114.94,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 219.96,
+          "y": 446.35,
+          "width": 278.82000000000005,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 110.76,
+          "y": 456.67,
+          "width": 86.61999999999999,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 199.92,
+          "y": 456.67,
+          "width": 314.7400000000001,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 110.76,
+          "y": 466.99,
+          "width": 35.61999999999999,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 148.92,
+          "y": 466.99,
+          "width": 344.24,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 110.76,
+          "y": 477.43,
+          "width": 164.74,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 278.04,
+          "y": 477.43,
+          "width": 226.64999999999998,
+          "height": 11.980000000000018
+        },
+        {
+          "x": 110.76,
+          "y": 487.76,
+          "width": 236.74,
+          "height": 11.980000000000018
+        }
+      ],
+      "figures": [
+        {
+          "id": "flex-p108-b3",
+          "documentId": "flex",
+          "pdfPage": 108,
+          "caption": "Figure 78.\u2014Test FLEX\u2212074. Fiber-supported heptane droplet burning in a 0.15/0.85 O2/N2, 1.0-atm",
+          "region": {
+            "x": 0,
+            "y": 0,
+            "width": 612,
+            "height": 792
+          },
+          "fileName": "flex-p108-b3.png",
+          "kind": "original_page_with_figure",
+          "reviewStatus": "caption_detected; inspect_original_page"
+        }
+      ]
+    },
+    {
+      "id": "flex:p7:c2",
+      "title": "NASA/TP-2015-216046 \u2014 FLEX",
+      "url": "https://ntrs.nasa.gov/citations/20150023456",
+      "location": "PDF page 7 / printed page 1",
+      "text": "The intent is not to interpret the experimental results but rather to make them available to the entire scientific community for possible future interpretations. The apparatus for the FLEX experiments was transported to the ISS and installed late in 2009. It includes canisters for fuel storage, two opposed-needle syringes for injecting fuel to form a droplet, two opposed hot-wire igniters for initiating combus- tion, and a long, fine fiber that can be used to tether the droplet and move it at a programmable low velocity through the gas in the chamber. The combustion history is recorded photograph- ically, with a visible-light color camera that views the entire field, a backlit camera that highlights the droplet to determine its diameter accurately as a function of time during burning, and a camera with a filter centered at 310 nm, intended to record emissions from excited hydroxyl radicals produced in the flame (Low Light Level Ultra-Violet, LLUV), thereby providing a measure of the flame diameter. Although the ISS crew must change the fuel canisters and the gas bottles needed to establish the atmosphere in the combustion chamber, each droplet- burning experiment is run remotely from the Telescience Support Center at the NASA Glenn Research Center in",
+      "documentId": "flex",
+      "pdfPage": 7,
+      "regions": [
+        {
+          "x": 89.28,
+          "y": 653.46,
+          "width": 205.96,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.21,
+          "y": 665.59,
+          "width": 251.84,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.2,
+          "y": 677.71,
+          "width": 183.91000000000003,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 52.56,
+          "y": 689.71,
+          "width": 242.7,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 43.2,
+          "y": 701.83,
+          "width": 136.51999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 182.51,
+          "y": 701.83,
+          "width": 112.56,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.8,
+          "y": 521.71,
+          "width": 252.19,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 533.83,
+          "width": 251.95999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 545.96,
+          "width": 252.02000000000004,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 557.96,
+          "width": 252.06,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 570.08,
+          "width": 52.29000000000002,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 372.36,
+          "y": 570.08,
+          "width": 196.41000000000008,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 582.08,
+          "width": 252.12999999999994,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 594.2,
+          "width": 251.85000000000008,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 606.32,
+          "width": 251.95,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 618.33,
+          "width": 252.04000000000002,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 630.45,
+          "width": 251.98999999999995,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 642.57,
+          "width": 251.97999999999996,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.8,
+          "y": 654.57,
+          "width": 129.45,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 450.12,
+          "y": 654.57,
+          "width": 118.58000000000004,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 666.69,
+          "width": 251.96999999999997,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 678.69,
+          "width": 251.95999999999998,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 690.81,
+          "width": 251.96999999999997,
+          "height": 13.090000000000032
+        },
+        {
+          "x": 316.81,
+          "y": 702.94,
+          "width": 252.06,
+          "height": 13.090000000000032
+        }
+      ],
+      "figures": []
+    }
+  ]
+}

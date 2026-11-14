@@ -27,9 +27,7 @@ class ResearchRepositoryImpl implements ResearchRepository {
 
     final result = await _apiClient.get('/api/investigations', queryParams);
     final rawList = result['investigations'] as List? ?? [];
-    return rawList
-        .map((s) => RankedStudy.fromJson(s as Json))
-        .toList();
+    return rawList.map((s) => RankedStudy.fromJson(s as Json)).toList();
   }
 
   @override
@@ -77,9 +75,6 @@ class ResearchRepositoryImpl implements ResearchRepository {
   Future<List<FlexRecord>> getFlexExperiments() async {
     final result = await _apiClient.get('/api/experiments/flex');
     final rawRecords = result['records'] as List? ?? [];
-    return rawRecords
-        .map((r) => FlexRecord.fromJson(r as Json))
-        .toList();
+    return rawRecords.map((r) => FlexRecord.fromJson(r as Json)).toList();
   }
 }
-

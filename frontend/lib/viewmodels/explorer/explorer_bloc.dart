@@ -37,28 +37,20 @@ class ExplorerBloc extends Bloc<ExplorerEvent, ExplorerState> {
       final updatedCatalog = state.isDefaultFilter
           ? rows.map((s) => s.study).toList()
           : (state.catalog.isNotEmpty
-              ? state.catalog
-              : rows.map((s) => s.study).toList());
+                ? state.catalog
+                : rows.map((s) => s.study).toList());
 
-      emit(state.copyWith(
-        loading: false,
-        studies: rows,
-        catalog: updatedCatalog,
-      ));
+      emit(
+        state.copyWith(loading: false, studies: rows, catalog: updatedCatalog),
+      );
     } catch (failure) {
       if (version == _requestVersion) {
-        emit(state.copyWith(
-          loading: false,
-          error: '$failure',
-        ));
+        emit(state.copyWith(loading: false, error: '$failure'));
       }
     }
   }
 
-  void _onChangeTopic(
-    ChangeTopic event,
-    Emitter<ExplorerState> emit,
-  ) {
+  void _onChangeTopic(ChangeTopic event, Emitter<ExplorerState> emit) {
     if (state.topic != event.topic) {
       emit(state.copyWith(topic: event.topic));
       add(const LoadInvestigations());
@@ -83,17 +75,15 @@ class ExplorerBloc extends Bloc<ExplorerEvent, ExplorerState> {
     add(const LoadInvestigations());
   }
 
-  void _onResetFilters(
-    ResetFilters event,
-    Emitter<ExplorerState> emit,
-  ) {
-    emit(state.copyWith(
-      topic: 'all',
-      fuelFamily: '',
-      searchQuery: '',
-      material: '',
-    ));
+  void _onResetFilters(ResetFilters event, Emitter<ExplorerState> emit) {
+    emit(
+      state.copyWith(
+        topic: 'all',
+        fuelFamily: '',
+        searchQuery: '',
+        material: '',
+      ),
+    );
     add(const LoadInvestigations());
   }
 }
-

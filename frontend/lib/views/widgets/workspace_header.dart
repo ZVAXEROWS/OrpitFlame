@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/tag.dart';
 
@@ -18,6 +18,7 @@ class WorkspaceHeader extends StatelessWidget {
     'Research assistant',
     'Source library',
     'FLEX measurements',
+    'Safety Insights',
   ];
 
   @override
@@ -61,4 +62,3 @@ class WorkspaceHeader extends StatelessWidget {
     );
   }
 }
-

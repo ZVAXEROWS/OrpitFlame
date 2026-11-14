@@ -35,7 +35,7 @@ class ApiClient {
 
   Future<Json> _request(Future<http.Response> Function() send) async {
     try {
-      final response = await send().timeout(const Duration(seconds: 40));
+      final response = await send().timeout(const Duration(seconds: 90));
       if (response.statusCode == 429) {
         throw ApiException('Too many requests. Please wait a minute.');
       }
@@ -67,4 +67,3 @@ class ApiClient {
 
   void close() => _client.close();
 }
-

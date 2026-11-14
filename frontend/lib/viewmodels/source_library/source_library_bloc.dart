@@ -20,17 +20,15 @@ class SourceLibraryBloc extends Bloc<SourceLibraryEvent, SourceLibraryState> {
 
     try {
       final response = await _repository.getDocuments();
-      emit(state.copyWith(
-        loading: false,
-        documents: response.documents,
-        passages: response.passages,
-      ));
+      emit(
+        state.copyWith(
+          loading: false,
+          documents: response.documents,
+          passages: response.passages,
+        ),
+      );
     } catch (failure) {
-      emit(state.copyWith(
-        loading: false,
-        error: '$failure',
-      ));
+      emit(state.copyWith(loading: false, error: '$failure'));
     }
   }
 }
-

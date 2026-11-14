@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/url_launcher_utils.dart';
 import '../../core/widgets/panel.dart';
@@ -42,6 +42,13 @@ class ExplanationCard extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 12),
+        const Padding(
+          padding: EdgeInsets.only(bottom: 10),
+          child: Text(
+            'AI runs on a free plan. Request limits or temporary delays may apply; source documents remain available.',
+            style: TextStyle(color: AppColors.muted, fontSize: 11),
+          ),
+        ),
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
@@ -68,6 +75,53 @@ class ExplanationCard extends StatelessWidget {
                   section.text,
                   style: const TextStyle(height: 1.8, fontSize: 13),
                 ),
+                ...section.figureIds.map((id) {
+                  final figures = explanation.sources
+                      .expand((s) => s.figures)
+                      .where((f) => f['id'] == id);
+                  if (figures.isEmpty) return const SizedBox.shrink();
+                  final figure = figures.first;
+                  return Padding(
+                    padding: const EdgeInsets.only(top: 12),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Image.network(
+                          api.uri('/api/figures/$id/image').toString(),
+                          height: 260,
+                          fit: BoxFit.contain,
+                          errorBuilder: (_, _, _) =>
+                              const Text('Figure preview unavailable'),
+                        ),
+                        Text(
+                          '${figure['caption']} · PDF p${figure['pdfPage']}',
+                          style: const TextStyle(fontSize: 11),
+                        ),
+                        TextButton(
+                          onPressed: () => UrlLauncherUtils.openSource(
+                            context,
+                            Evidence(
+                              id: id,
+                              title: figure['caption'],
+                              url: explanation.sources
+                                  .firstWhere(
+                                    (s) => s.documentId == figure['documentId'],
+                                  )
+                                  .url,
+                              location: 'PDF page ${figure['pdfPage']}',
+                              text: figure['caption'],
+                              documentId: figure['documentId'],
+                              pdfPage: figure['pdfPage'],
+                              regions: [figure['region'] as Json],
+                            ),
+                            api,
+                          ),
+                          child: const Text('Open original figure page'),
+                        ),
+                      ],
+                    ),
+                  );
+                }),
                 const SizedBox(height: 9),
                 Wrap(
                   spacing: 8,
@@ -117,4 +171,3 @@ class ExplanationCard extends StatelessWidget {
     ),
   );
 }
-

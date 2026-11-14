@@ -1,0 +1,868 @@
+[
+  {
+    "case": {
+      "id": "in-041",
+      "kind": "table_lookup",
+      "question": "In the SAME source CSV row 8, what is the recorded Sample Material? Preserve the source value and units; say if it is missing.",
+      "expectedPatterns": [
+        "Lampwick:\\ same\\ conditions\\ as\\ 1\\-4"
+      ],
+      "expectedAnchor": {
+        "datasetId": "PSI-102",
+        "sourceRow": 8
+      },
+      "goldQuote": "Sample Material: Lampwick: same conditions as 1-4"
+    },
+    "response": {
+      "mode": "ai_rag",
+      "status": "Groq (openai/gpt-oss-120b) answer with validated source IDs and verbatim support quotes. Inspect the cited sources.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "text": "Lampwick: same conditions as 1-4",
+          "evidenceIds": [
+            "dataset:PSI-102:csv:8:c1"
+          ],
+          "figureIds": [],
+          "supports": [
+            {
+              "evidenceId": "dataset:PSI-102:csv:8:c1",
+              "quote": "Sample Material  : Lampwick: same conditions as 1-4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "dataset:PSI-102:csv:8:c1",
+          "title": "SAME — PSI source table",
+          "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-102",
+          "location": "Source table · row 8",
+          "text": "Source CSV row 8. Sample #: 7; Sample Material  : Lampwick: same conditions as 1-4; Air Flow (cm/s): Not listed; Weight loss rate (mg/min): Not listed; Aging Duration (minutes): Not listed.",
+          "documentId": null,
+          "pdfPage": null,
+          "regions": [],
+          "figures": [],
+          "datasetId": "PSI-102",
+          "sourceRow": 8,
+          "assetId": null
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "in-065",
+      "kind": "report_question",
+      "question": "Which two configuration variables did the SPICE hypothesis expect smoke-point behavior to depend on?",
+      "expectedPatterns": [
+        "nozzle diameter",
+        "coflow|co-flow"
+      ],
+      "expectedAnchor": {
+        "documentId": "spice",
+        "pdfPage": 1
+      },
+      "goldQuote": "dependence on nozzle diameter and coflow velocity"
+    },
+    "response": {
+      "mode": "ai_rag",
+      "status": "Groq (openai/gpt-oss-120b) answer with validated source IDs and verbatim support quotes. Inspect the cited sources.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "text": "The SPICE hypothesis expected smoke‑point behavior to depend on nozzle diameter and coflow velocity.",
+          "evidenceIds": [
+            "spice:p1:c1"
+          ],
+          "figureIds": [],
+          "supports": [
+            {
+              "evidenceId": "spice:p1:c1",
+              "quote": "the hypothesis of the SPICE investigation is that smoke point behavior will be observed for co-flowing flames and that it will show dependence on nozzle diameter and coflow velocity."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "spice:p1:c1",
+          "title": "SPICE 30-day postflight report and attached research paper",
+          "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+          "location": "PDF page 1",
+          "text": "Smoke Point In Coflow Experiment “SPICE” Microgravity Science Glovebox Increment 19-20 (30 Day Report) Investigators: David Urban NASA GRC, Peter Sunderland: Univ. Maryland Project Scientist: Zengguang Yuan, National Center for Space Exploration Research Project Manager: Robert Hawersaat NASA GRC I. Introduction A. Hypothesis The hypothesis of the SPICE investigation is that smoke point behavior will be observed for co-flowing flames and that it will show dependence on nozzle diameter and coflow velocity. B. Objectives of Investigation The objective of the SPICE experiment is to find the laminar smoke-point properties of nonbuoyant jet diffusion flames (i.e., the properties of the largest laminar jet diffusion flames that do not emit soot) for several fuels under different nozzle diameter/ co-flow velocity configurations. Luminous flame shape measurements would also be made to verify models of the flame shapes under co-flow conditions. C.",
+          "documentId": "spice",
+          "pdfPage": 1,
+          "regions": [
+            {
+              "x": 199.44,
+              "y": 72.62,
+              "width": 213.11999999999995,
+              "height": 15.480000000000004
+            },
+            {
+              "x": 278.34,
+              "y": 88.7,
+              "width": 55.29000000000002,
+              "height": 15.480000000000004
+            },
+            {
+              "x": 225.66,
+              "y": 104.69,
+              "width": 160.58,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 220.98,
+              "y": 118.49,
+              "width": 169.96,
+              "height": 13.279999999999987
+            },
+            {
+              "x": 123.36,
+              "y": 132.17,
+              "width": 315.52,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 441.87,
+              "y": 132.17,
+              "width": 46.670000000000016,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 101.88,
+              "y": 145.97,
+              "width": 408.34000000000003,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 188.16,
+              "y": 159.77,
+              "width": 235.51000000000002,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 90,
+              "y": 188.4,
+              "width": 7.019999999999996,
+              "height": 12.150000000000006
+            },
+            {
+              "x": 117,
+              "y": 187.49,
+              "width": 65.35,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 117,
+              "y": 215.03,
+              "width": 11.669999999999987,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144.04,
+              "y": 215.03,
+              "width": 56.72999999999999,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 228.83,
+              "width": 377.96000000000004,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 171,
+              "y": 242.63,
+              "width": 351.04999999999995,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 171,
+              "y": 256.43,
+              "width": 263.72,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 117,
+              "y": 284.03,
+              "width": 11.009999999999991,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144.04,
+              "y": 284.03,
+              "width": 136.66000000000005,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144,
+              "y": 297.83,
+              "width": 376.99,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144,
+              "y": 311.63,
+              "width": 362.32,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144,
+              "y": 325.43,
+              "width": 375.98,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144,
+              "y": 339.23,
+              "width": 328.34000000000003,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144,
+              "y": 353.03,
+              "width": 342.3,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 144,
+              "y": 366.83,
+              "width": 269.35,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 117,
+              "y": 394.43,
+              "width": 11.659999999999997,
+              "height": 13.279999999999973
+            }
+          ],
+          "figures": [],
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        },
+        {
+          "id": "spice-thesis:p76:c1",
+          "title": "Smoke Points of Microgravity and Normal Gravity Coflow Diffusion Flames — Dotson thesis",
+          "url": "https://psi.nasa.gov/geode-py/ws/studies/PSI-107/download?file=PSI-107_Reports_SMOKE%20POINTS%20OF%20MICROGRAVITY%20AND%20%20NORMAL%20GRAVITY%20COFLOW%20DIFFUSION%20%20FLAMES_DotsonThesis.pdf&version=1",
+          "location": "PDF page 76",
+          "text": "66 however, given the results shown and the hypotheses presented, a more defined experimental procedure could be developed to directly influence and measure residence times, formation rates, and oxidation rates as they relate to the smoke point and sooting phenomena.",
+          "documentId": "spice-thesis",
+          "pdfPage": 76,
+          "regions": [
+            {
+              "x": 309,
+              "y": 730.16,
+              "width": 11.949999999999989,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 73.76,
+              "width": 413.95000000000005,
+              "height": 11.900000000000006
+            },
+            {
+              "x": 108,
+              "y": 101.36,
+              "width": 413.88,
+              "height": 11.900000000000006
+            },
+            {
+              "x": 108,
+              "y": 128.96,
+              "width": 413.94999999999993,
+              "height": 11.900000000000006
+            },
+            {
+              "x": 108,
+              "y": 156.56,
+              "width": 116.85,
+              "height": 11.900000000000006
+            }
+          ],
+          "figures": [],
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        },
+        {
+          "id": "spice-thesis:p64:c2",
+          "title": "Smoke Points of Microgravity and Normal Gravity Coflow Diffusion Flames — Dotson thesis",
+          "url": "https://psi.nasa.gov/geode-py/ws/studies/PSI-107/download?file=PSI-107_Reports_SMOKE%20POINTS%20OF%20MICROGRAVITY%20AND%20%20NORMAL%20GRAVITY%20COFLOW%20DIFFUSION%20%20FLAMES_DotsonThesis.pdf&version=1",
+          "location": "PDF page 64",
+          "text": "from a transport-limited regime for soot oxidation to a kinetics-limited regime. It would then follow that for the substantially higher flow rates in the present results that a decrease in smoke point would be caused by a decrease in residence time within the soot oxidation region of the flame. Alternatively this could be explained by some kind of cooling effect in the soot oxidizing region. That is by introducing far more air than what is required to oxidize the soot. Additional experimentation would be required to verify either of these hypotheses. Figure 4.10 shows that despite the buoyant nature of these flames, their flame lengths correlate with mass flow rate. There is noticeable variance in the propylene data and this is believed to be due to the fuel flow rates measured at the bottom end of the rotameter. The manufacture recommends taking flow measurements near the upper",
+          "documentId": "spice-thesis",
+          "pdfPage": 64,
+          "regions": [
+            {
+              "x": 108,
+              "y": 377.36,
+              "width": 401.25,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 514.8,
+              "y": 377.36,
+              "width": 7.029999999999973,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 404.96,
+              "width": 413.95000000000005,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 432.56,
+              "width": 413.88,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 460.16,
+              "width": 217.89,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 329.04,
+              "y": 460.16,
+              "width": 193.03000000000003,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 487.76,
+              "width": 281.73,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 394.08,
+              "y": 487.76,
+              "width": 127.80000000000001,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 515.36,
+              "width": 244.05,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 355.56,
+              "y": 515.36,
+              "width": 166.51000000000005,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 542.96,
+              "width": 228.45,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 598.16,
+              "width": 413.95000000000005,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 625.76,
+              "width": 145.04999999999998,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 256.8,
+              "y": 625.76,
+              "width": 265.15000000000003,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 653.36,
+              "width": 414,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 108,
+              "y": 680.96,
+              "width": 48.81,
+              "height": 11.899999999999977
+            },
+            {
+              "x": 161.52,
+              "y": 680.96,
+              "width": 360.48,
+              "height": 11.899999999999977
+            }
+          ],
+          "figures": [
+            {
+              "id": "spice-thesis-p9-b2",
+              "documentId": "spice-thesis",
+              "pdfPage": 9,
+              "caption": "Figure 4.7. Variation of normal gravity smoke point with coflow velocity for normal gravity flames obtained with the SPICE module………………………….…50 Figure 4.8. Normal gravity smoke point luminous flame length plotted with respect to fuel mass flow over stroichiometric mixture fraction. Linear fit forced to intersect the origin is also shown………………………………………….…51 Figure 4.9. Variation of smoke point length with increase in coflow velocity for unconfined coflow burner flames……………………………………….…...53 Figure 4.10. Smoke point length plotted against fuel mass flow rate over stoichiometric mixture fraction. A linear fit, forced to intersect the origin, is shown also…………………………………………………………………....55 Figure 4.11. Virtual origin corrected smoke point flame lengths plotted against fuel mass flow over stoichiometric mixture fraction for both normal gravity smoke point tests. Linear fits shown also for purely aesthetic reasons. Virtual origins are 0.5 and 1.88 for SPICE and unconfined smoke points, respectively…….56 Figure 4.12. Fuel mass flow at smoke point condition versus coflow velocity. Normal gravity smoke point data from a variety of sources…………………….……57 Figure 4.13. Flame residence time for SPICE microgravity smoke points estimated with simplified Schlichting predication for nonreacting jets in coflow……...58 Figure 4.14. Ratio of estimated soot formation time to soot oxidation time (residence time ratio) for SPICE microgravity flames……………………………….….59 Figure 4.15. Centerline velocity decay of 50 cm/s (mean velocity) air jet in a uniform air coflow of various velocities………………………………………….…...62 Figure 4.16. Velocity contour map for COMSOL simulation of 50 cm/s mean velocity jet in a 100 cm/s uniform coflow. Burner geometry has been included and is shown in white in the flow field. The entire flow field is shown on the left and a close-up of the flow field near the jet exit is shown on the right……….….63 Figure 6.1. Pixel number to length scale distance correlation for all images obtained from Nikon still camera for normal gravity flames obtained with the SPICE module…………………………………………………………………….….68 Figure 6.2. Correlation between rotameter reading and volumetric flow rate for fuel gases propylene, propane, and ethylene………………………………….…..69 Figure 6.3. Stills of smoke point flames and measurements for ethylene. Ruler image taken for reference is also shown……………………………………….……72 Figure 6.4. Stills of smoke point flames and measurements for propane. Ruler image taken for reference is also shown………………………………………….…73 Figure 6.5. Stills of smoke points and measurements for 50% propylene. Ruler image taken for reference is also shown………………………………………….…74 Figure 6.6. Stills of smoke points and measurements for 75% propylene, 1.6 mm burner. Ruler image taken for reference is also shown……………………....75 Figure 6.7. Stills of smoke points and measurements for additional 75% propylene, 1.6 mm burner points. Ruler image taken for reference is also shown............75 Figure 6.8. Stills of smoke points and measurements for 75% propylene, 0.762 mm burner. Rule image taken for reference is also shown…………………….…76 Figure 6.9. Stills of smoke points and measurements for propylene, 1.6 mm burner. Rule image taken for reference is also shown…………………………….…76",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p9-b2.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            },
+            {
+              "id": "spice-thesis-p51-b21",
+              "documentId": "spice-thesis",
+              "pdfPage": 51,
+              "caption": "Figure 4.1 shows images for representative flames near their smoke points. Two",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p51-b21.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            },
+            {
+              "id": "spice-thesis-p52-b11",
+              "documentId": "spice-thesis",
+              "pdfPage": 52,
+              "caption": "Figure 4.1. Color still camera images of 75% C3H6 flames with (top) decreasing coflow velocity at a constant fuel flow rate, and (bottom) increasing fuel flow rate at a constant coflow velocity. Images were taken at f/11 with a shutter speed of 3.1 ms (except the 4th top and 3rd bottom pictures, which involved a shutter speed of 1.3 ms).",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p52-b11.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            },
+            {
+              "id": "spice-thesis-p53-b11",
+              "documentId": "spice-thesis",
+              "pdfPage": 53,
+              "caption": "Figure 4.2 reveals that smoke points of nonbuoyant coflow flames increase with",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p53-b11.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            }
+          ],
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        },
+        {
+          "id": "spice-thesis:p66:c2",
+          "title": "Smoke Points of Microgravity and Normal Gravity Coflow Diffusion Flames — Dotson thesis",
+          "url": "https://psi.nasa.gov/geode-py/ws/studies/PSI-107/download?file=PSI-107_Reports_SMOKE%20POINTS%20OF%20MICROGRAVITY%20AND%20%20NORMAL%20GRAVITY%20COFLOW%20DIFFUSION%20%20FLAMES_DotsonThesis.pdf&version=1",
+          "location": "PDF page 66",
+          "text": "Figure 4.11. Virtual origin corrected smoke point flame lengths plotted against fuel mass flow over stoichiometric mixture fraction for both normal gravity smoke point tests. Linear fits shown also for purely aesthetic reasons. Virtual origins are 0.5 and 1.88 for SPICE and unconfined smoke points, respectively. gL u Fr 2 2 = ,",
+          "documentId": "spice-thesis",
+          "pdfPage": 66,
+          "regions": [
+            {
+              "x": 147.36,
+              "y": 658.33,
+              "width": 54.329999999999984,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 207.72,
+              "y": 658.33,
+              "width": 272.65,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 147.36,
+              "y": 669.85,
+              "width": 332.88,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 147.36,
+              "y": 681.37,
+              "width": 110.25,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 260.76,
+              "y": 681.37,
+              "width": 219.57,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 147.36,
+              "y": 692.89,
+              "width": 332.97,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 147.36,
+              "y": 704.29,
+              "width": 53.00999999999999,
+              "height": 9.950000000000045
+            },
+            {
+              "x": 143.04,
+              "y": 78.38,
+              "width": 12.879999999999995,
+              "height": 12.170000000000002
+            },
+            {
+              "x": 139.8,
+              "y": 61.22,
+              "width": 6.0800000000000125,
+              "height": 12.170000000000002
+            },
+            {
+              "x": 110.4,
+              "y": 68.9,
+              "width": 12.170000000000002,
+              "height": 12.170000000000002
+            },
+            {
+              "x": 136.2,
+              "y": 78.48,
+              "width": 6.0800000000000125,
+              "height": 12.170000000000002
+            },
+            {
+              "x": 147,
+              "y": 59.77,
+              "width": 3.5500000000000114,
+              "height": 7.100000000000001
+            },
+            {
+              "x": 125.88,
+              "y": 68.81,
+              "width": 6.6699999999999875,
+              "height": 12.170000000000002
+            },
+            {
+              "x": 158.64,
+              "y": 69.32,
+              "width": 2.969999999999999,
+              "height": 11.900000000000006
+            }
+          ],
+          "figures": [
+            {
+              "id": "spice-thesis-p9-b2",
+              "documentId": "spice-thesis",
+              "pdfPage": 9,
+              "caption": "Figure 4.7. Variation of normal gravity smoke point with coflow velocity for normal gravity flames obtained with the SPICE module………………………….…50 Figure 4.8. Normal gravity smoke point luminous flame length plotted with respect to fuel mass flow over stroichiometric mixture fraction. Linear fit forced to intersect the origin is also shown………………………………………….…51 Figure 4.9. Variation of smoke point length with increase in coflow velocity for unconfined coflow burner flames……………………………………….…...53 Figure 4.10. Smoke point length plotted against fuel mass flow rate over stoichiometric mixture fraction. A linear fit, forced to intersect the origin, is shown also…………………………………………………………………....55 Figure 4.11. Virtual origin corrected smoke point flame lengths plotted against fuel mass flow over stoichiometric mixture fraction for both normal gravity smoke point tests. Linear fits shown also for purely aesthetic reasons. Virtual origins are 0.5 and 1.88 for SPICE and unconfined smoke points, respectively…….56 Figure 4.12. Fuel mass flow at smoke point condition versus coflow velocity. Normal gravity smoke point data from a variety of sources…………………….……57 Figure 4.13. Flame residence time for SPICE microgravity smoke points estimated with simplified Schlichting predication for nonreacting jets in coflow……...58 Figure 4.14. Ratio of estimated soot formation time to soot oxidation time (residence time ratio) for SPICE microgravity flames……………………………….….59 Figure 4.15. Centerline velocity decay of 50 cm/s (mean velocity) air jet in a uniform air coflow of various velocities………………………………………….…...62 Figure 4.16. Velocity contour map for COMSOL simulation of 50 cm/s mean velocity jet in a 100 cm/s uniform coflow. Burner geometry has been included and is shown in white in the flow field. The entire flow field is shown on the left and a close-up of the flow field near the jet exit is shown on the right……….….63 Figure 6.1. Pixel number to length scale distance correlation for all images obtained from Nikon still camera for normal gravity flames obtained with the SPICE module…………………………………………………………………….….68 Figure 6.2. Correlation between rotameter reading and volumetric flow rate for fuel gases propylene, propane, and ethylene………………………………….…..69 Figure 6.3. Stills of smoke point flames and measurements for ethylene. Ruler image taken for reference is also shown……………………………………….……72 Figure 6.4. Stills of smoke point flames and measurements for propane. Ruler image taken for reference is also shown………………………………………….…73 Figure 6.5. Stills of smoke points and measurements for 50% propylene. Ruler image taken for reference is also shown………………………………………….…74 Figure 6.6. Stills of smoke points and measurements for 75% propylene, 1.6 mm burner. Ruler image taken for reference is also shown……………………....75 Figure 6.7. Stills of smoke points and measurements for additional 75% propylene, 1.6 mm burner points. Ruler image taken for reference is also shown............75 Figure 6.8. Stills of smoke points and measurements for 75% propylene, 0.762 mm burner. Rule image taken for reference is also shown…………………….…76 Figure 6.9. Stills of smoke points and measurements for propylene, 1.6 mm burner. Rule image taken for reference is also shown…………………………….…76",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p9-b2.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            },
+            {
+              "id": "spice-thesis-p51-b21",
+              "documentId": "spice-thesis",
+              "pdfPage": 51,
+              "caption": "Figure 4.1 shows images for representative flames near their smoke points. Two",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p51-b21.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            },
+            {
+              "id": "spice-thesis-p52-b11",
+              "documentId": "spice-thesis",
+              "pdfPage": 52,
+              "caption": "Figure 4.1. Color still camera images of 75% C3H6 flames with (top) decreasing coflow velocity at a constant fuel flow rate, and (bottom) increasing fuel flow rate at a constant coflow velocity. Images were taken at f/11 with a shutter speed of 3.1 ms (except the 4th top and 3rd bottom pictures, which involved a shutter speed of 1.3 ms).",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p52-b11.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            },
+            {
+              "id": "spice-thesis-p53-b11",
+              "documentId": "spice-thesis",
+              "pdfPage": 53,
+              "caption": "Figure 4.2 reveals that smoke points of nonbuoyant coflow flames increase with",
+              "region": {
+                "x": 0,
+                "y": 0,
+                "width": 612,
+                "height": 792
+              },
+              "fileName": "spice-thesis-p53-b11.png",
+              "kind": "original_page_with_figure",
+              "reviewStatus": "caption_detected; inspect_original_page"
+            }
+          ],
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        },
+        {
+          "id": "catalog:PSI-107:1",
+          "title": "Smoke Point In Co-flow Experiment",
+          "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+          "location": "Reviewed investigation metadata",
+          "text": "Smoke Point In Co-flow Experiment (SPICE). Studies smoke-point behavior and luminous flame shape in nonbuoyant gas-jet diffusion flames with air coflow.",
+          "documentId": null,
+          "pdfPage": null,
+          "regions": [],
+          "figures": [],
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        },
+        {
+          "id": "spice:p2:c1",
+          "title": "SPICE 30-day postflight report and attached research paper",
+          "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-107",
+          "location": "PDF page 2",
+          "text": "III. Results A. List of Preflight, In-flight, Postflight Anomalies SPICE operated very successfully with the only significant anomaly being the accumulation of soot in the outlet screen which changed the flow behavior in the duct. This was corrected by a crew member using the vacuum to clean the outlet screen on June 15. B. Completeness/Quality of Data During Increment 18 SPICE conducted 108 test points completing its nominal test matrix. During Increments 19/20 SPICE conducted 155 additional test points the provided improved resolution of the smoke points and allowed us to explore further limits in the parameter space. C. Status of Data Analysis: The data from the down linked video have been analyzed for flame length and smoke point flow rate. These have resulted in a meeting apper and a draft journal paper. More work will be conducted with analysis of the digital luminance data from the Nikon. D. Preliminary Research Findings: See attached paper below",
+          "documentId": "spice",
+          "pdfPage": 2,
+          "regions": [
+            {
+              "x": 90,
+              "y": 72.47,
+              "width": 17,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 116.96,
+              "y": 72.47,
+              "width": 37.32000000000001,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 117,
+              "y": 100.07,
+              "width": 11.669999999999987,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144.03,
+              "y": 100.07,
+              "width": 242.32000000000002,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 113.75,
+              "width": 378.12,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 127.55,
+              "width": 378.06000000000006,
+              "height": 13.279999999999987
+            },
+            {
+              "x": 144,
+              "y": 141.35,
+              "width": 41.50999999999999,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 191.77,
+              "y": 141.35,
+              "width": 330.36,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 155.15,
+              "width": 119,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 117,
+              "y": 169.07,
+              "width": 11.009999999999991,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144.03,
+              "y": 169.07,
+              "width": 153.30000000000004,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 182.75,
+              "width": 377.86,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 196.55,
+              "width": 56.25,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 205.47,
+              "y": 196.55,
+              "width": 316.48,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 210.35,
+              "width": 378.1,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 144,
+              "y": 224.15,
+              "width": 215.56,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 99,
+              "y": 237.95,
+              "width": 11.64,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 117,
+              "y": 237.95,
+              "width": 405.30999999999995,
+              "height": 13.280000000000001
+            },
+            {
+              "x": 117,
+              "y": 251.75,
+              "width": 210.15999999999997,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 333.48,
+              "y": 251.75,
+              "width": 188.51,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 117,
+              "y": 265.55,
+              "width": 122.57,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 246.3,
+              "y": 265.55,
+              "width": 275.82,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 117,
+              "y": 279.35,
+              "width": 152.95,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 117,
+              "y": 306.96,
+              "width": 12,
+              "height": 13.389999999999986
+            },
+            {
+              "x": 144,
+              "y": 307.13,
+              "width": 164.01999999999998,
+              "height": 13.279999999999973
+            },
+            {
+              "x": 147,
+              "y": 320.81,
+              "width": 122.27999999999997,
+              "height": 13.279999999999973
+            }
+          ],
+          "figures": [],
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "in-099",
+      "kind": "catalog_scope",
+      "question": "Does the BASS source CSV provide numerical flame-spread-rate measurements, or a test/sample index?",
+      "expectedPatterns": [
+        "(?:index|not.*(?:flame.spread|numerical))"
+      ],
+      "expectedAnchor": {
+        "investigationId": "PSI-26"
+      },
+      "goldQuote": "The downloaded CSV is a test/sample index, not a numerical flame-spread dataset."
+    },
+    "response": {
+      "mode": "ai_rag",
+      "status": "Groq (openai/gpt-oss-120b) answer with validated source IDs and verbatim support quotes. Inspect the cited sources.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "text": "The BASS source CSV is a test/sample index and does not contain numerical flame‑spread‑rate measurements.",
+          "evidenceIds": [
+            "catalog:PSI-26:facts"
+          ],
+          "figureIds": [],
+          "supports": [
+            {
+              "evidenceId": "catalog:PSI-26:facts",
+              "quote": "The downloaded CSV is a test/sample index, not a numerical flame-spread dataset."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "catalog:PSI-26:facts",
+          "title": "BASS — reviewed investigation metadata",
+          "url": "https://psi.nasa.gov/physci/repo/data/investigations/PSI-26",
+          "location": "Reviewed investigation scope and data limitations",
+          "text": "Burning and Suppression of Solids. Studies how solid materials burn and are suppressed in microgravity, including the effects of flow and specimen configuration. Materials: SIBAL; PMMA; Nomex; Ultem. Fuel family: solid. Measurements: Flame spread; Flame geometry; Extinction behavior. CSV fields: Date; GMT day number; As-run test number; Test number; Sample number; Fuel sample material. Source rows: 122 (not independent-test counts). Limitations: The downloaded CSV is a test/sample index, not a numerical flame-spread dataset. Detailed conditions and measured results require additional source linkage.",
+          "documentId": null,
+          "pdfPage": null,
+          "regions": null,
+          "figures": null,
+          "datasetId": null,
+          "sourceRow": null,
+          "assetId": null
+        }
+      ]
+    }
+  }
+]

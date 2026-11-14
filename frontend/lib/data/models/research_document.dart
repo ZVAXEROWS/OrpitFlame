@@ -32,10 +32,7 @@ class DocumentsResponse extends Equatable {
   final List<ResearchDocument> documents;
   final int passages;
 
-  const DocumentsResponse({
-    required this.documents,
-    required this.passages,
-  });
+  const DocumentsResponse({required this.documents, required this.passages});
 
   factory DocumentsResponse.fromJson(Json json) => DocumentsResponse(
     documents: (json['documents'] as List? ?? [])
@@ -47,4 +44,3 @@ class DocumentsResponse extends Equatable {
   @override
   List<Object?> get props => [documents, passages];
 }
-

@@ -41,4 +41,3 @@ class ChangeSearchQuery extends ExplorerEvent {
 class ResetFilters extends ExplorerEvent {
   const ResetFilters();
 }
-

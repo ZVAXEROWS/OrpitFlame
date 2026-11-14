@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../core/theme/app_colors.dart';
 
 class FooterText extends StatelessWidget {
@@ -10,4 +10,3 @@ class FooterText extends StatelessWidget {
     style: TextStyle(color: AppColors.muted, fontSize: 10, height: 1.7),
   );
 }
-

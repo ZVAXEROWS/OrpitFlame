@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/theme/app_colors.dart';
 import '../../viewmodels/viewmodels.dart';
@@ -33,18 +33,24 @@ class SelectionBar extends StatelessWidget {
                 children: [
                   Text(
                     '${selectionState.count}/3 selected',
-                    style: const TextStyle(color: AppColors.muted, fontSize: 12),
+                    style: const TextStyle(
+                      color: AppColors.muted,
+                      fontSize: 12,
+                    ),
                   ),
                   ...selectionState.studiesList.map(
                     (s) => InputChip(
+                      onPressed: () => context.read<SelectionBloc>().add(
+                        ToggleStudySelection(s),
+                      ),
                       label: Text(
                         s.shortName,
                         style: const TextStyle(fontSize: 11),
                       ),
                       onDeleted: () {
-                        context
-                            .read<SelectionBloc>()
-                            .add(ToggleStudySelection(s));
+                        context.read<SelectionBloc>().add(
+                          ToggleStudySelection(s),
+                        );
                       },
                     ),
                   ),
@@ -55,14 +61,13 @@ class SelectionBar extends StatelessWidget {
                     ? null
                     : () {
                         context.read<NavigationCubit>().setPage(1);
-                        final topic =
-                            context.read<ExplorerBloc>().state.topic;
+                        final topic = context.read<ExplorerBloc>().state.topic;
                         context.read<ComparisonBloc>().add(
-                              CompareStudies(
-                                investigationIds: selectionState.studyIds,
-                                researchTopic: topic,
-                              ),
-                            );
+                          CompareStudies(
+                            investigationIds: selectionState.studyIds,
+                            researchTopic: topic,
+                          ),
+                        );
                       },
                 icon: const Icon(Icons.compare_arrows, size: 18),
                 label: const Text('Compare selected'),
@@ -74,4 +79,3 @@ class SelectionBar extends StatelessWidget {
     );
   }
 }
-

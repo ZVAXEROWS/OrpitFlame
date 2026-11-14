@@ -10,6 +10,6 @@ String familyLabel(String family) => switch (family) {
   'solid' => 'Solid fuel',
   'droplet' => 'Liquid droplets',
   'gas_jet' => 'Gas diffusion flame',
+  'heated_materials' => 'Overheated materials',
   _ => family,
 };
-
