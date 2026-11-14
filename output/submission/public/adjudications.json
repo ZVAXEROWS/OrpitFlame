@@ -1,0 +1,40 @@
+{
+  "method": "Manual review of automated fact-pattern failures. Raw answers and automated grades remain intact. Accept only when the wording preserves the expected fact and the supplied citation/quote supports it. This is not a full scientific entailment review of every sentence.",
+  "cases": {
+    "in-041": {
+      "accepted": false,
+      "reason": "The source material field includes 'Lampwick: same conditions as 1-4'. The answer shortened it to Lampwick despite the explicit request to preserve the source value.",
+      "responseSha256": "e1be6fe0a63c2ee5040d7f3cdae997d657e3635823dfe158cd2496c2aee784a4"
+    },
+    "in-056": [
+      {
+        "accepted": true,
+        "reason": "The answer says the new fuel-needle hardware had not been coated, which is equivalent to new uncoated needles. It cites flex:p22:c10 and quotes the exact mitigation sentence.",
+        "responseSha256": "e01614e0becdc4624066423fe52518dd136c116951179f5d577b1905a715046f"
+      },
+      {
+        "accepted": true,
+        "responseSha256": "486abfbd3c12a13667b1f70da8f9d0865f268b2e10846ae2b8a7bf3c5041743f",
+        "reason": "The 120B answer says new uncoated fuel-dispensing needles, which preserves the expected uncoated needles mitigation and adds a correct description. The exact original mitigation sentence is quoted from flex:p22:c10."
+      }
+    ],
+    "in-070": {
+      "accepted": true,
+      "acceptableCitedSourceIds": [
+        "same-b4f62faae6f061e1e413:p36:c1"
+      ],
+      "reason": "The answer states the expected objective and cites the same verbatim objective sentence on page 36 of the SAME report compilation, instead of its earlier occurrence on page 11. The fixed gold locator was too narrow; the alternative original source is valid.",
+      "responseSha256": "9e15dedd163db8380a200d911219e7866e9f5b4e75617fb604e779a9aac0910f"
+    },
+    "in-052": {
+      "accepted": true,
+      "responseSha256": "41f0a0a2105793668fa8deba1ca9ad543e256d1b4eed1dcebaa0da9d72083e81",
+      "reason": "The answer lists gas bottles, valves, pressure transducers and mass-flow controllers. The hyphenated compound mass-flow is equivalent to the fixed expected phrase mass flow; the complete original sentence is quoted from flex:p9:c1."
+    },
+    "in-063": {
+      "accepted": true,
+      "responseSha256": "f2b2fc057e49e7d8ae74e3e769c327b7022edbf556c39ad9efb4aba301b9ae36",
+      "reason": "Exchangeable solid samples is the expected exchangeable samples with a correct material-category qualifier. The exact original mounting statement is quoted from bass-ii:p8:c1."
+    }
+  }
+}

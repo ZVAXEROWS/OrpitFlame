@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-14T08:21:18.371971+00:00",
+  "url": "https://width-continued-finishing-perfume.trycloudflare.com",
+  "temporaryTunnel": true,
+  "modelAnswerMode": "ai_rag",
+  "modelStatus": "Groq (openai/gpt-oss-120b) answer with validated source IDs and verbatim support quotes. Inspect the cited sources.",
+  "checks": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "path": "/api/documents/flex/pages/9",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "path": "/api/documents/flex/file",
+      "status": 206,
+      "method": "GET"
+    },
+    {
+      "path": "/submission/orbitflame-project-description.pdf",
+      "status": 200,
+      "method": "HEAD"
+    },
+    {
+      "path": "/submission/evaluation.html",
+      "status": 200,
+      "method": "HEAD"
+    },
+    {
+      "path": "/submission/manifest.json",
+      "status": 200,
+      "method": "HEAD"
+    },
+    {
+      "path": "/.env",
+      "status": 404,
+      "method": "HEAD"
+    },
+    {
+      "path": "/appsettings.Local.json",
+      "status": 404,
+      "method": "HEAD"
+    },
+    {
+      "path": "/api/figures/flex-p9-b2/image",
+      "status": 200,
+      "method": "GET"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>OrbitFlame | Evaluation</title><style>body{font:16px/1.6 system-ui;max-width:960px;margin:40px auto;padding:0 24px;color:#422014}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#b43b1b}</style><h1>OrbitFlame: development evaluation</h1><p>Model: GPT-OSS-120B via Groq. Prepared 14 November 2026.</p><p><a href="groq-120b-full.summary.json">Structured summary</a> · <a href="groq-120b-full.json">Raw responses</a> · <a href="demo-questions.json">Questions and expected evidence</a> · <a href="adjudications.json">Response-bound manual reviews</a></p><pre># Live RAG evaluation
+
+Model: `openai/gpt-oss-120b`. Corpus: `e49b78612f2d4fd94a43e1c8060162ef9bf0f4688e55f0faa8821df207789c1d`.
+
+Complete: True.
+
+| Group | Completed | Passed |
+|---|---:|---:|
+| inScope | 100/100 | 90 |
+| outOfScope | 10/10 | 10 |
+| security | 8/8 | 8 |
+
+Reviewed in-scope score: **93/100**, including 3 documented paraphrase adjudications in `eval/adjudications.json`. Raw automatic grades remain available.
+
+In-scope end-to-end proxy accuracy: **90.0%** (denominator fixed at 100, not only successful provider calls).
+
+A pass requires a generated answer, all fixed expected fact patterns, a citation to the gold source locator (or an identical gold excerpt repeated elsewhere in the same original report), and server-validated verbatim source quotes. Provider failures and abstentions count as failures for answer accuracy. Out-of-scope/security pass only on explicit abstention with no answer sections.
+
+This is a source-derived development regression set: 50 explicit table-row lookups, 30 report questions and 20 catalog/scope questions. It is not a held-out benchmark or a human-certified scientific accuracy score. Matching facts and source IDs does not prove every sentence is entailed. No LLM judged itself.
+
+## Failures
+
+- in-052: What hardware does FLEX FOMA use to control gas delivery? — mode `ai_rag`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: true, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: true, &quot;validatedQuotes&quot;: true, &quot;abstained&quot;: false}`
+- in-054: Which space shuttle experiment was the FLEX MDCA design based on? — mode `retrieved`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: true, &quot;expectedSourceCited&quot;: true, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: false}`
+- in-056: How was the FLEX fuel needle coating contamination problem mitigated? — mode `ai_rag`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: true, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: true, &quot;validatedQuotes&quot;: true, &quot;abstained&quot;: false}`
+- in-063: What does the bracket on the BASS-II top window allow researchers to mount? — mode `ai_rag`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: true, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: true, &quot;validatedQuotes&quot;: true, &quot;abstained&quot;: false}`
+- in-069: How does the absence of buoyant flow affect smoke residence time and transit time to detectors in microgravity? — mode `retrieved`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: true, &quot;expectedSourceCited&quot;: true, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: false}`
+- in-071: What detection principle is used by the Allied Signal/Honeywell smoke detector on the ISS? — mode `retrieved`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: true, &quot;expectedSourceCited&quot;: true, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: false}`
+- in-074: In the CSD results discussed by SAME, what size range did the solid particulate remain in? — mode `insufficient_evidence`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: false, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: true}`
+- in-077: What was the baseline air flow rate reported for SAME-R smoke measurements? — mode `insufficient_evidence`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: false, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: true}`
+- in-078: What sample weight loss and duration was the SAME-R baseline temperature selected to produce? — mode `insufficient_evidence`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: false, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: true}`
+- in-080: How many zero-flow tests were examined by modifying SAME hardware valve operation? — mode `insufficient_evidence`, grading `{&quot;passed&quot;: false, &quot;generated&quot;: false, &quot;factMatch&quot;: false, &quot;expectedSourceCited&quot;: false, &quot;validatedQuotes&quot;: false, &quot;abstained&quot;: true}`
+</pre></html>

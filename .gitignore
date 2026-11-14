@@ -30,3 +30,6 @@ data/indexes/
 data/cache/
 
 data/raw/same/
+
+# Intermediate submission PDF renders.
+/tmp/pdfs/
