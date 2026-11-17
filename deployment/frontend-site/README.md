@@ -2,17 +2,17 @@
 
 Public frontend: https://orbitflame.carefreehoop8.chatgpt.site/
 
-Current temporary backend origin: see `api-config.json`.
-The configured permanent-backend fallback is https://orbitflame.runasp.net.
-That host still serves its default placeholder as of the last check.
-The temporary backend depends on the local API, Cloudflare connector, computer,
-and internet connection staying online. The frontend address stays unchanged.
+Independent backend: https://orbitflame.vercel.app
+
+The API, prepared corpus, MiniLM query worker/model, and private Groq provider
+settings run on Vercel. The submitted frontend keeps its existing Sites address.
+The local computer and the previous temporary tunnel are not required.
 
 Build the Flutter frontend with `API_BASE_URL` set to the backend origin:
 
 ```sh
 cd frontend
-../.runtime/flutter/bin/flutter build web --release --dart-define=API_BASE_URL=https://orbitflame.runasp.net --dart-define=RUNTIME_API_CONFIG=true --no-pub
+../.runtime/flutter/bin/flutter build web --release --dart-define=API_BASE_URL=https://orbitflame.vercel.app --dart-define=RUNTIME_API_CONFIG=true --no-pub
 ```
 
 Stage `frontend/build/web/` as this site's `dist/` and copy
@@ -27,6 +27,7 @@ private environment settings belong in either `dist/` or the public PDF.
 
 The backend must expose `/api/health`, `/api/investigations`, and the remaining
 application routes. Deploy `appsettings.Production.json` with the backend to
-allow its public hostname and this frontend's CORS origin. The backend must
+allow this frontend's CORS origin. Container environment settings allow
+the Vercel hostname. The backend must
 also include its knowledge files, embeddings worker/model, and private provider
 configuration. A frontend deployment does not deploy those backend resources.

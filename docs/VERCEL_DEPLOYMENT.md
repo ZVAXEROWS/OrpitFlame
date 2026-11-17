@@ -1,6 +1,6 @@
 # OrbitFlame container deployment
 
-Target project name: `orbitflame`. The preferred alias is `orbitflame.vercel.app`, subject to availability. No permanent Vercel deployment has been completed yet: the connected Vercel account must grant access to team `zvaxerows-projects` before project creation and deployment are possible.
+Production API: https://orbitflame.vercel.app. Project `orbitflame` is deployed in the authenticated `domindo` Vercel team. The submitted frontend remains https://orbitflame.carefreehoop8.chatgpt.site and uses this API through its runtime configuration. The local API was stopped to verify independence.
 
 The root Dockerfile uses Vercel's Container runtime to retain the existing ASP.NET Core API and local Python SentenceTransformer worker. It serves the compiled Flutter frontend and API from one origin. This is independent of the laptop and does not proxy through the temporary tunnel.
 
@@ -25,8 +25,8 @@ The serverless container can scale down and cold-start later; its domain remains
 
 Verify public access without Vercel Authentication, API health and `embeddingStatus=ready`, semantic ranking, a Groq answer with validated citations, original source-page and figure rendering, and the public PDF URL. Verify that the chosen Vercel plan/Container runtime accepts the image and that source PDF downloads comply with the platform's response-size/range behavior. Large original files need special attention under Function response limits; an API health response alone does not prove the full document flow.
 
-After a successful live deployment, replace the temporary tunnel URLs in the project-description PDF and submission links, regenerate and review the PDF, and redeploy the documentation. Until then the existing tunnel remains a temporary demo only.
+The PDF and submission links use the fixed Sites frontend URL. Keep that address unchanged when updating the backend. `vercel.json` redirects the two original PDFs above the response-size allowance directly to NASA; source-page images remain served by the API.
 
 ## Verification completed locally
 
-Backend compilation and API regression checks pass after making the page cache configurable. Build preparation was exercised against the complete local prepared corpus: original PDF hashes, corpus/index consistency, page data, generated original figure previews, and the web/PDF bundle passed. A local Docker build was not possible because the user does not have permission to access the Docker daemon. The hosted image build still needs verification.
+Backend compilation and API regression checks pass after making the page cache configurable. Build preparation was exercised against the complete local prepared corpus: original PDF hashes, corpus/index consistency, page data, generated original figure previews, and the web/PDF bundle passed. The hosted image builds succeeded. Public checks passed for semantic query embeddings, a cited Groq answer, figure rendering, and CORS; the local API was then stopped for the independence check. The deployment is public and does not require Vercel sign-in.
